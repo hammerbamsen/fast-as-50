@@ -1,62 +1,62 @@
 {
- "generated": "2026-11-29T01:54:16Z",
+ "generated": "2026-11-29T08:20:18Z",
  "kennet": {
   "programId": "tds-2027",
   "seed": {
    "date": "2026-11-29",
    "ctl": 30.0,
-   "atl": 36.1
+   "atl": 35.8
   },
   "projection": [
    {
     "d": "2026-11-30",
     "ctl": 31.1,
-    "tsb": -10.8
+    "tsb": -10.5
    },
    {
     "d": "2026-12-01",
     "ctl": 30.4,
-    "tsb": -5.5
+    "tsb": -5.3
    },
    {
     "d": "2026-12-02",
     "ctl": 31.5,
-    "tsb": -10.3
+    "tsb": -10.1
    },
    {
     "d": "2026-12-03",
     "ctl": 32.5,
-    "tsb": -14.2
+    "tsb": -14.0
    },
    {
     "d": "2026-12-04",
     "ctl": 33.6,
-    "tsb": -17.4
+    "tsb": -17.3
    },
    {
     "d": "2026-12-05",
     "ctl": 34.6,
-    "tsb": -20.0
+    "tsb": -19.9
    },
    {
     "d": "2026-12-06",
     "ctl": 35.6,
-    "tsb": -22.2
+    "tsb": -22.1
    },
    {
     "d": "2026-12-07",
     "ctl": 36.7,
-    "tsb": -24.3
+    "tsb": -24.2
    },
    {
     "d": "2026-12-08",
     "ctl": 35.8,
-    "tsb": -16.5
+    "tsb": -16.4
    },
    {
     "d": "2026-12-09",
     "ctl": 36.9,
-    "tsb": -19.4
+    "tsb": -19.3
    },
    {
     "d": "2026-12-10",
@@ -71,7 +71,7 @@
    {
     "d": "2026-12-12",
     "ctl": 39.9,
-    "tsb": -25.2
+    "tsb": -25.1
    },
    {
     "d": "2026-12-13",
@@ -101,7 +101,7 @@
    {
     "d": "2026-12-18",
     "ctl": 44.3,
-    "tsb": -25.2
+    "tsb": -25.1
    },
    {
     "d": "2026-12-19",
@@ -141,7 +141,7 @@
    {
     "d": "2026-12-26",
     "ctl": 44.1,
-    "tsb": -3.3
+    "tsb": -3.2
    },
    {
     "d": "2026-12-27",
@@ -1460,7 +1460,15 @@
     "week": 12,
     "projEndCtl": null,
     "deviation": null,
-    "flags": []
+    "flags": [
+     {
+      "week": 12,
+      "rule": "low_readiness",
+      "level": "WARN",
+      "msg": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
+      "historic": false
+     }
+    ]
    },
    {
     "week": 13,
@@ -1730,6 +1738,13 @@
     "historic": true
    },
    {
+    "week": 12,
+    "rule": "low_readiness",
+    "level": "WARN",
+    "msg": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
+    "historic": false
+   },
+   {
     "week": 14,
     "rule": "ctl_ramp",
     "level": "WARN",
@@ -1802,7 +1817,7 @@
    "suggestion": null,
    "phase_guard": "Uge 48 er RECOVERY — missede pas her er ofte planlagt reduktion; ingen justering foreslås."
   },
-  "readiness": "HIGH"
+  "readiness": "LOW"
  },
- "inputsHash": "99fa691a3548d00b"
+ "inputsHash": "301093b2a3038d33"
 }
