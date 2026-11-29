@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-29 02:53",
+    "updated": "2026-11-29 09:19",
     "week": 12,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -28,7 +28,7 @@
       "color": "#27AE60"
     },
     "fat": {
-      "value": "22,4",
+      "value": "22,3",
       "unit": "%",
       "sub": "14d-snit · forventet 22,6",
       "color": "#27AE60"
@@ -40,15 +40,15 @@
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-6,1",
+      "value": "-5,8",
       "unit": "",
       "sub": "Form · CTL−ATL, frisk >0",
       "color": "#27AE60"
     },
     "sleep": {
-      "value": "6,8",
+      "value": "9,0",
       "unit": "t",
-      "sub": "Snit 7d 8,4t · mål 7t",
+      "sub": "Snit 7d 8,6t · mål 7t",
       "color": "#27AE60"
     },
     "runKm": {
@@ -58,7 +58,7 @@
       "color": "#7A6A58"
     },
     "hrv": {
-      "value": "40,2",
+      "value": "39,1",
       "unit": "ms",
       "sub": "Snit 7d",
       "color": "#7A6A58"
@@ -70,13 +70,13 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "247",
+      "value": "305",
       "unit": "TSS",
-      "sub": "247 af 605 planlagt TSS",
+      "sub": "305 af 605 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
-      "value": "61,6",
+      "value": "107,1",
       "unit": "km",
       "sub": "Cykel denne uge",
       "color": "#27AE60"
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Uge 48 er slut — RECOVERY-blokken er gennemført; næste uge starter BASE med Madeira-vandringer som nøglepas. {HL} Ugen gav 247 TSS mod planens 605 — men det er RECOVERY, og CTL er 30,0 mod målet 46,0; lavere TSS er rigtigt her. Du gennemførte 4 planlagte pas og tog tre ekstra vandreture på Mallorca.",
-  "coachHighlight": "Gennemfør dagens Z2-tur på 80 min i roligt tempo — og pak styrketøjet klar til mandag på Madeira.",
+  "coachSpeech": "Uge 48 er slut — RECOVERY-blok afsluttet. Næste uge (uge 49) starter BASE med Madeira-vandring som fundament. {HL} Uge 48 blev 305 TSS mod planlagte 605 — 50 % af målet. I en RECOVERY-blok er det ikke et efterslæb: lavere TSS er rigtigt.",
+  "coachHighlight": "Pak proteinrige snacks til Madeira-turen — nødder, pålæg, ost — så du rammer protein ved hvert måltid også på vandringsdage.",
   "weekFocus": "Spis til vedligehold, kør Z2, lav styrke hver dag det er planlagt",
   "today": [
     {
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -272,11 +272,18 @@
       "day": "Søn",
       "disc": "bike",
       "label": "FaF 1 Z2 - Grundtur 80",
-      "done": false,
+      "done": true,
       "planned_tss": 60,
       "planned_mins": 80,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 97,
+      "actual_tss": 58,
+      "actual_name": "FaF 1 Z2 - Grundtur 80",
+      "actual_mins": 81,
+      "actual_distance_m": 45497.55,
+      "intervals_compliance": 96.7
     }
   ],
   "ctlCurve": [
@@ -627,7 +634,11 @@
       "v": 72.9,
       "real": true
     },
-    null
+    {
+      "date": "2026-11-29",
+      "v": 72.7,
+      "real": true
+    }
   ],
   "hrvHistory": [
     {
@@ -1075,7 +1086,11 @@
       "v": 43.0,
       "real": true
     },
-    null
+    {
+      "date": "2026-11-29",
+      "v": 33.0,
+      "real": true
+    }
   ],
   "sleepHistory": [
     {
@@ -1523,7 +1538,11 @@
       "v": 6.8,
       "real": true
     },
-    null
+    {
+      "date": "2026-11-29",
+      "v": 9.0,
+      "real": true
+    }
   ],
   "tsbHistory": [
     {
@@ -1973,7 +1992,7 @@
     },
     {
       "date": "2026-11-29",
-      "v": -6.0,
+      "v": -5.8,
       "real": true
     }
   ],
@@ -2454,11 +2473,18 @@
           "day": "Søn",
           "disc": "bike",
           "label": "FaF 1 Z2 - Grundtur 80",
-          "done": false,
+          "done": true,
           "planned_tss": 60,
           "planned_mins": 80,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 97,
+          "actual_tss": 58,
+          "actual_name": "FaF 1 Z2 - Grundtur 80",
+          "actual_mins": 81,
+          "actual_distance_m": 45497.55,
+          "intervals_compliance": 96.7
         }
       ],
       "blockType": "RECOVERY",
@@ -2558,7 +2584,7 @@
         }
       ],
       "blockType": "BASE",
-      "focus": "Madeira: vandring, Z2 og styrke — volumen før intensitet"
+      "focus": "Madeira: vandring og ben — ikke watt"
     },
     "14": {
       "sessions": [
@@ -3019,12 +3045,12 @@
     }
   ],
   "train_mins": {
+    "bike": 263.0,
     "walk": 60.0,
     "strength": 29.0,
     "hike": 513.0,
-    "bike": 182.0,
     "planned": 925.0,
-    "actual_total": 784.0
+    "actual_total": 865.0
   },
   "fatHistory": [
     {
@@ -3360,21 +3386,39 @@
       "v": 21.7,
       "real": true
     },
-    null
+    {
+      "date": "2026-11-29",
+      "v": 22.0,
+      "real": true
+    }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 84 af 357 · Søndag · Uge 48</strong></p><p class=\"coach-sec coach-big\">Uge 48 er slut — RECOVERY-blokken er gennemført; næste uge starter BASE med Madeira-vandringer som nøglepas.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Ugen gav 247 TSS mod planens 605 — men det er RECOVERY, og CTL er 30,0 mod målet 46,0; lavere TSS er rigtigt her. Du gennemførte 4 planlagte pas og tog tre ekstra vandreture på Mallorca. Misset: styrke mandag, to cykelture tirsdag og torsdag samt styrke torsdag — de tæller som misset i en RECOVERY-uge, men ændrer ikke billedet. Ramp er 1,9 mod rampSoft 5,0 — ingen alarm. Næste uge er BASE (uge 13, meso 1/2, Preparation): kvote er 1 hårdt og 1 moderat; det moderate pas er intro 4×3 mandag — kun hvis HRV og hvilepuls er i leje, ellers kør Z2. Nøglepas er de tre vandreture på 180 min.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 73,0 kg mod forventet 72,6 kg — 0,5 kg over planen, men uge 2 af cut og status er 'på plan'. Fedt-snittet er 22,3 procentpoint; ændringen de seneste fire uger er -0,4 procentpoint, hvilket er under tærsklen på 0,5 — retningen er stabil. Protein ved hvert måltid er ugens ene kost-handling at holde fast i på Madeira.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>AF: 5 dage mod målet 6, ingen dage med 3+ genstande. Protein registreret 6 ud af 6 dage — det holder. Søvn-snit er 8,4 timer, men nattens søvn var 6,8 — sov til på Madeira de første nætter.</p>",
-  "coachAssessmentTs": "02:53",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 84 af 357 · Søndag · Uge 48</strong></p><p class=\"coach-sec coach-big\">Uge 48 er slut — RECOVERY-blok afsluttet. Næste uge (uge 49) starter BASE med Madeira-vandring som fundament.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Uge 48 blev 305 TSS mod planlagte 605 — 50 % af målet. I en RECOVERY-blok er det ikke et efterslæb: lavere TSS er rigtigt. CTL er 30,0 mod et mål på 46,0, og rampRate på 1,9 er langt under grænsen på 5,0 — kroppen er ikke overbelastet, men er heller ikke bygget op endnu. Gennemførte: to cykelture Z2 (88 og 94 min), vandring mandag (76 min) og styrke lørdag (29 min); misset: ekstra styrke mandag, tre lange cykelture tirsdag og torsdag samt styrke torsdag. Næste uge er uge 49, BASE / meso 1 af 2: nøglepas er tre vandringer à 180 min på Madeira, kvote er 1 hårdt + 1 moderat — intro 4×3 mandag tæller moderat, og den må kun køres som Z2 hvis HRV er under 47 eller hvilepuls over 47.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 73,0 kg mod forventet 72,6 kg — 0,5 kg over cut-korridoren. 28-dages ændringen er +1,1 kg, hvilket er over tærsklen på 0,3 kg, så retningen er opad — det er modsat cut-planen. Spis protein ved hvert måltid på Madeira og undgå de dage med 3+ genstande, der sætter muskelproteinsyntesen tilbage.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>AF: 5 dage mod et mål på 6 — tæt på, og ingen dage med 3+ genstande denne uge. Protein registreret 6 af 7 dage — hold det på Madeira. Søvn-snit på 8,6 timer er godt, men HRV på 33,0 ms og hvilepuls 51 viser at kroppen stadig er presset trods søvnen.</p>",
+  "coachAssessmentTs": "09:19",
   "commute_pairing_warnings": [],
   "warnings": [
     {
+      "type": "hrv",
+      "level": "warn",
+      "message": "HRV 33,0 ms — 16% under 7d-snit (39,1 ms). Kroppen er presset.",
+      "action": null,
+      "source": "rule"
+    },
+    {
       "type": "readiness",
-      "level": "info",
-      "message": "HRV er 43,0 — under gaten på 47. Intro 4×3 mandag kræver HRV 47-76 OG hvilepuls under ca. 47 tre dage i træk. Er det ikke opfyldt mandag morgen, kør passet som ren Z2.",
+      "level": "warn",
+      "message": "HRV 33,0 ms — 16 % under 7-dages snit (39,1 ms) og hvilepuls 51 mod snit 49,1. Kør intro 4×3 mandag som ren Z2 medmindre HRV er 47-76 OG hvilepuls under 47 tre dage i træk.",
+      "action": null,
+      "source": "ai"
+    },
+    {
+      "type": "cut",
+      "level": "warn",
+      "message": "7-dages snit 73,0 kg er 0,5 kg over forventet 72,6 kg, og retningen de seneste fire uger er +1,1 kg. Spis til vedligehold hvis restitutionssignalerne ikke bedres.",
       "action": null,
       "source": "ai"
     }
   ],
-  "tsb": -6.1,
+  "tsb": -5.8,
   "swimHistory": [
     {
       "week": 1,
@@ -3449,7 +3493,7 @@
       "cumulative": 3500.0
     }
   ],
-  "coachAssessmentLastActId": "i215621571",
+  "coachAssessmentLastActId": "i215938444",
   "weekFocusWeek": 12,
   "coachAssessmentPlanAtGen": "FaF 1 Z2 - Grundtur 80",
   "weightGoal": 69.5,
@@ -3703,12 +3747,12 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-11-29T01:54:13.990036",
-  "coachAssessmentTsFull": "2026-11-29T01:54:13",
-  "coachAssessmentWeightAtGen": 72.9,
+  "credentialsCheckedTs": "2026-11-29T08:20:15.947626",
+  "coachAssessmentTsFull": "2026-11-29T08:20:15",
+  "coachAssessmentWeightAtGen": 72.7,
   "coachAssessmentAfAtGen": 5,
   "event_structure_warnings": [],
-  "coachAssessmentFatAtGen": 21.7,
+  "coachAssessmentFatAtGen": 22.0,
   "zones": {
     "runThreshold": "4:16/km",
     "bikeFtpW": 257,
@@ -3802,7 +3846,7 @@
     "9": 153,
     "10": 114,
     "11": 226,
-    "12": 247
+    "12": 305
   },
   "racesUpcoming": [
     {
@@ -4575,7 +4619,11 @@
       "v": 49,
       "real": true
     },
-    null
+    {
+      "date": "2026-11-29",
+      "v": 51,
+      "real": true
+    }
   ],
   "blockType": "RECOVERY",
   "blockTypes": {
@@ -5227,7 +5275,7 @@
         "mesoWeek": "R",
         "ctlTarget": 46,
         "tssTarget": 440,
-        "tssActual": 247,
+        "tssActual": 305,
         "purpose": "Recovery: åbnere, Z2 80, 2 t søndag. Styrke 2 runder.",
         "note": null,
         "quota": {
@@ -5273,14 +5321,7 @@
         "keySessions": [
           "Vandring 3 t"
         ],
-        "flags": [
-          {
-            "level": "WARN",
-            "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.6 i uge 49 (blødt loft 5)",
-            "historic": false
-          }
-        ],
+        "flags": [],
         "races": [],
         "travel": "Madeira med Eva",
         "isCurrent": false,
@@ -9071,14 +9112,15 @@
                 "erg": true,
                 "purpose": "Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
                 "zwiftName": "FaF 1 Z2 - Grundtur 80",
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 81,
+                "actualTss": 58,
                 "note": "Uge 48: maks. 90 min Z2. Stop eller skru ned, hvis HRV falder i flere dage, pulsen er 10 slag over normalt ved samme indsats, eller du er træt dagen efter.",
                 "isKey": false,
                 "optional": false,
                 "start": "07:00",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               }
             ],
             "restNote": null,
@@ -10351,204 +10393,200 @@
       ],
       "projection": [
         {
-          "d": "2026-11-29",
-          "ctl": 30.3
-        },
-        {
           "d": "2026-11-30",
-          "ctl": 31.5
+          "ctl": 31.1
         },
         {
           "d": "2026-12-01",
-          "ctl": 30.7
+          "ctl": 30.4
         },
         {
           "d": "2026-12-02",
-          "ctl": 31.8
+          "ctl": 31.5
         },
         {
           "d": "2026-12-03",
-          "ctl": 32.9
+          "ctl": 32.5
         },
         {
           "d": "2026-12-04",
-          "ctl": 33.9
+          "ctl": 33.6
         },
         {
           "d": "2026-12-05",
-          "ctl": 34.9
-        },
-        {
-          "d": "2026-12-06",
-          "ctl": 35.9
-        },
-        {
-          "d": "2026-12-07",
-          "ctl": 37.0
-        },
-        {
-          "d": "2026-12-08",
-          "ctl": 36.1
-        },
-        {
-          "d": "2026-12-09",
-          "ctl": 37.1
-        },
-        {
-          "d": "2026-12-10",
-          "ctl": 38.2
-        },
-        {
-          "d": "2026-12-11",
-          "ctl": 39.2
-        },
-        {
-          "d": "2026-12-12",
-          "ctl": 40.1
-        },
-        {
-          "d": "2026-12-13",
-          "ctl": 41.1
-        },
-        {
-          "d": "2026-12-14",
-          "ctl": 41.8
-        },
-        {
-          "d": "2026-12-15",
-          "ctl": 42.5
-        },
-        {
-          "d": "2026-12-16",
-          "ctl": 43.2
-        },
-        {
-          "d": "2026-12-17",
-          "ctl": 43.9
-        },
-        {
-          "d": "2026-12-18",
-          "ctl": 44.5
-        },
-        {
-          "d": "2026-12-19",
-          "ctl": 45.2
-        },
-        {
-          "d": "2026-12-20",
-          "ctl": 45.8
-        },
-        {
-          "d": "2026-12-21",
-          "ctl": 45.9
-        },
-        {
-          "d": "2026-12-22",
-          "ctl": 46.1
-        },
-        {
-          "d": "2026-12-23",
-          "ctl": 46.2
-        },
-        {
-          "d": "2026-12-24",
-          "ctl": 45.1
-        },
-        {
-          "d": "2026-12-25",
-          "ctl": 44.0
-        },
-        {
-          "d": "2026-12-26",
-          "ctl": 44.2
-        },
-        {
-          "d": "2026-12-27",
-          "ctl": 44.4
-        },
-        {
-          "d": "2026-12-28",
-          "ctl": 44.9
-        },
-        {
-          "d": "2026-12-29",
-          "ctl": 45.3
-        },
-        {
-          "d": "2026-12-30",
-          "ctl": 45.7
-        },
-        {
-          "d": "2026-12-31",
-          "ctl": 46.1
-        },
-        {
-          "d": "2027-01-01",
-          "ctl": 46.5
-        },
-        {
-          "d": "2027-01-02",
-          "ctl": 46.9
-        },
-        {
-          "d": "2027-01-03",
-          "ctl": 47.3
-        },
-        {
-          "d": "2027-01-04",
-          "ctl": 46.2
-        },
-        {
-          "d": "2027-01-05",
-          "ctl": 45.1
-        },
-        {
-          "d": "2027-01-06",
-          "ctl": 44.0
-        },
-        {
-          "d": "2027-01-07",
-          "ctl": 42.9
-        },
-        {
-          "d": "2027-01-08",
-          "ctl": 41.9
-        },
-        {
-          "d": "2027-01-09",
-          "ctl": 40.9
-        },
-        {
-          "d": "2027-01-10",
-          "ctl": 39.9
-        },
-        {
-          "d": "2027-01-11",
-          "ctl": 39.0
-        },
-        {
-          "d": "2027-01-12",
-          "ctl": 38.1
-        },
-        {
-          "d": "2027-01-13",
-          "ctl": 37.2
-        },
-        {
-          "d": "2027-01-14",
-          "ctl": 36.3
-        },
-        {
-          "d": "2027-01-15",
-          "ctl": 35.4
-        },
-        {
-          "d": "2027-01-16",
           "ctl": 34.6
         },
         {
+          "d": "2026-12-06",
+          "ctl": 35.6
+        },
+        {
+          "d": "2026-12-07",
+          "ctl": 36.7
+        },
+        {
+          "d": "2026-12-08",
+          "ctl": 35.8
+        },
+        {
+          "d": "2026-12-09",
+          "ctl": 36.9
+        },
+        {
+          "d": "2026-12-10",
+          "ctl": 37.9
+        },
+        {
+          "d": "2026-12-11",
+          "ctl": 38.9
+        },
+        {
+          "d": "2026-12-12",
+          "ctl": 39.9
+        },
+        {
+          "d": "2026-12-13",
+          "ctl": 40.8
+        },
+        {
+          "d": "2026-12-14",
+          "ctl": 41.6
+        },
+        {
+          "d": "2026-12-15",
+          "ctl": 42.3
+        },
+        {
+          "d": "2026-12-16",
+          "ctl": 43.0
+        },
+        {
+          "d": "2026-12-17",
+          "ctl": 43.6
+        },
+        {
+          "d": "2026-12-18",
+          "ctl": 44.3
+        },
+        {
+          "d": "2026-12-19",
+          "ctl": 44.9
+        },
+        {
+          "d": "2026-12-20",
+          "ctl": 45.6
+        },
+        {
+          "d": "2026-12-21",
+          "ctl": 45.7
+        },
+        {
+          "d": "2026-12-22",
+          "ctl": 45.9
+        },
+        {
+          "d": "2026-12-23",
+          "ctl": 46.0
+        },
+        {
+          "d": "2026-12-24",
+          "ctl": 44.9
+        },
+        {
+          "d": "2026-12-25",
+          "ctl": 43.9
+        },
+        {
+          "d": "2026-12-26",
+          "ctl": 44.1
+        },
+        {
+          "d": "2026-12-27",
+          "ctl": 44.2
+        },
+        {
+          "d": "2026-12-28",
+          "ctl": 44.7
+        },
+        {
+          "d": "2026-12-29",
+          "ctl": 45.1
+        },
+        {
+          "d": "2026-12-30",
+          "ctl": 45.5
+        },
+        {
+          "d": "2026-12-31",
+          "ctl": 46.0
+        },
+        {
+          "d": "2027-01-01",
+          "ctl": 46.4
+        },
+        {
+          "d": "2027-01-02",
+          "ctl": 46.7
+        },
+        {
+          "d": "2027-01-03",
+          "ctl": 47.1
+        },
+        {
+          "d": "2027-01-04",
+          "ctl": 46.0
+        },
+        {
+          "d": "2027-01-05",
+          "ctl": 44.9
+        },
+        {
+          "d": "2027-01-06",
+          "ctl": 43.8
+        },
+        {
+          "d": "2027-01-07",
+          "ctl": 42.8
+        },
+        {
+          "d": "2027-01-08",
+          "ctl": 41.8
+        },
+        {
+          "d": "2027-01-09",
+          "ctl": 40.8
+        },
+        {
+          "d": "2027-01-10",
+          "ctl": 39.8
+        },
+        {
+          "d": "2027-01-11",
+          "ctl": 38.9
+        },
+        {
+          "d": "2027-01-12",
+          "ctl": 37.9
+        },
+        {
+          "d": "2027-01-13",
+          "ctl": 37.0
+        },
+        {
+          "d": "2027-01-14",
+          "ctl": 36.2
+        },
+        {
+          "d": "2027-01-15",
+          "ctl": 35.3
+        },
+        {
+          "d": "2027-01-16",
+          "ctl": 34.5
+        },
+        {
           "d": "2027-01-17",
-          "ctl": 33.7
+          "ctl": 33.6
         }
       ],
       "targets": [
@@ -10820,79 +10858,92 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-11-29T01:54:13Z",
-    "inputsHash": "591fd42b9e1bf8b4d7a79255076b8f20604aec89",
+    "generatedAt": "2026-11-29T08:20:15Z",
+    "inputsHash": "2b81b0e3f464132d8dd397a6e7c1366e97c82d17",
     "model": "claude-sonnet-4-6",
     "mode": "sunday",
     "oneThing": {
-      "action": "Gennemfør dagens Z2-tur på 80 min i roligt tempo — og pak styrketøjet klar til mandag på Madeira.",
-      "why": "Det er det eneste planlagte pas i dag, og en rolig afslutning på RECOVERY-ugen giver det bedste udgangspunkt for BASE-ugen."
+      "action": "Pak proteinrige snacks til Madeira-turen — nødder, pålæg, ost — så du rammer protein ved hvert måltid også på vandringsdage.",
+      "why": "7-dages snit er 0,5 kg over cut-planen og retningen er opad — protein ved hvert måltid er den ene kost-handling der holder cut på sporet uden at ramme restituti"
     },
     "training": {
-      "text": "Ugen gav 247 TSS mod planens 605 — men det er RECOVERY, og CTL er 30,0 mod målet 46,0; lavere TSS er rigtigt her. Du gennemførte 4 planlagte pas og tog tre ekstra vandreture på Mallorca. Misset: styrke mandag, to cykelture tirsdag og torsdag samt styrke torsdag — de tæller som misset i en RECOVERY-uge, men ændrer ikke billedet. Ramp er 1,9 mod rampSoft 5,0 — ingen alarm. Næste uge er BASE (uge 13, meso 1/2, Preparation): kvote er 1 hårdt og 1 moderat; det moderate pas er intro 4×3 mandag — kun hvis HRV og hvilepuls er i leje, ellers kør Z2. Nøglepas er de tre vandreture på 180 min.",
+      "text": "Uge 48 blev 305 TSS mod planlagte 605 — 50 % af målet. I en RECOVERY-blok er det ikke et efterslæb: lavere TSS er rigtigt. CTL er 30,0 mod et mål på 46,0, og rampRate på 1,9 er langt under grænsen på 5,0 — kroppen er ikke overbelastet, men er heller ikke bygget op endnu. Gennemførte: to cykelture Z2 (88 og 94 min), vandring mandag (76 min) og styrke lørdag (29 min); misset: ekstra styrke mandag, tre lange cykelture tirsdag og torsdag samt styrke torsdag. Næste uge er uge 49, BASE / meso 1 af 2: nøglepas er tre vandringer à 180 min på Madeira, kvote er 1 hårdt + 1 moderat — intro 4×3 mandag tæller moderat, og den må kun køres som Z2 hvis HRV er under 47 eller hvilepuls over 47.",
       "refs": [
-        247.0,
+        305.0,
         605.0,
+        50.0,
         30.0,
         46.0,
         1.9,
         5.0,
+        88.0,
+        94.0,
+        76.0,
+        29.0,
+        180.0,
+        47.0,
         1.0,
-        1.0,
-        180.0
+        1.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 73,0 kg mod forventet 72,6 kg — 0,5 kg over planen, men uge 2 af cut og status er 'på plan'. Fedt-snittet er 22,3 procentpoint; ændringen de seneste fire uger er -0,4 procentpoint, hvilket er under tærsklen på 0,5 — retningen er stabil. Protein ved hvert måltid er ugens ene kost-handling at holde fast i på Madeira.",
+      "text": "7-dages snit er 73,0 kg mod forventet 72,6 kg — 0,5 kg over cut-korridoren. 28-dages ændringen er +1,1 kg, hvilket er over tærsklen på 0,3 kg, så retningen er opad — det er modsat cut-planen. Spis protein ved hvert måltid på Madeira og undgå de dage med 3+ genstande, der sætter muskelproteinsyntesen tilbage.",
       "refs": [
         73.0,
         72.6,
         0.5,
-        22.3,
-        0.4,
-        0.5
+        1.1,
+        0.3
       ]
     },
     "habits": {
-      "text": "AF: 5 dage mod målet 6, ingen dage med 3+ genstande. Protein registreret 6 ud af 6 dage — det holder. Søvn-snit er 8,4 timer, men nattens søvn var 6,8 — sov til på Madeira de første nætter.",
+      "text": "AF: 5 dage mod et mål på 6 — tæt på, og ingen dage med 3+ genstande denne uge. Protein registreret 6 af 7 dage — hold det på Madeira. Søvn-snit på 8,6 timer er godt, men HRV på 33,0 ms og hvilepuls 51 viser at kroppen stadig er presset trods søvnen.",
       "refs": [
         5.0,
         6.0,
         6.0,
-        6.0,
-        8.4,
-        6.8
+        7.0,
+        8.6,
+        33.0,
+        51.0
       ]
     },
-    "bigPicture": "Uge 48 er slut — RECOVERY-blokken er gennemført; næste uge starter BASE med Madeira-vandringer som nøglepas.",
-    "weekFocus": "Madeira: vandring, Z2 og styrke — volumen før intensitet",
+    "bigPicture": "Uge 48 er slut — RECOVERY-blok afsluttet. Næste uge (uge 49) starter BASE med Madeira-vandring som fundament.",
+    "weekFocus": "Madeira: vandring og ben — ikke watt",
     "weekFocusFor": 13,
     "warnings": [
       {
+        "type": "hrv",
+        "level": "warn",
+        "message": "HRV 33,0 ms — 16% under 7d-snit (39,1 ms). Kroppen er presset.",
+        "action": null,
+        "source": "rule"
+      },
+      {
         "type": "readiness",
-        "level": "info",
-        "message": "HRV er 43,0 — under gaten på 47. Intro 4×3 mandag kræver HRV 47-76 OG hvilepuls under ca. 47 tre dage i træk. Er det ikke opfyldt mandag morgen, kør passet som ren Z2.",
+        "level": "warn",
+        "message": "HRV 33,0 ms — 16 % under 7-dages snit (39,1 ms) og hvilepuls 51 mod snit 49,1. Kør intro 4×3 mandag som ren Z2 medmindre HRV er 47-76 OG hvilepuls under 47 tre dage i træk.",
+        "action": null,
+        "source": "ai"
+      },
+      {
+        "type": "cut",
+        "level": "warn",
+        "message": "7-dages snit 73,0 kg er 0,5 kg over forventet 72,6 kg, og retningen de seneste fire uger er +1,1 kg. Spis til vedligehold hvis restitutionssignalerne ikke bedres.",
         "action": null,
         "source": "ai"
       }
     ],
     "error": null,
     "validationError": null,
-    "validationRejected": [
-      {
-        "errors": [
-          "oneThing.action: tal ikke i konteksten: 7,5"
-        ],
-        "oneThing.action": "Sov minimum 7,5 timer i nat — læg telefonen væk senest kl. 22."
-      }
-    ],
+    "validationRejected": null,
     "notes": null,
     "stale": false
   },
   "weekFocusNext": {
     "week": 13,
     "programId": "tds-2027",
-    "text": "Madeira: vandring, Z2 og styrke — volumen før intensitet"
+    "text": "Madeira: vandring og ben — ikke watt"
   },
   "strengthLog": {
     "from": "2026-11-01",
@@ -11014,7 +11065,7 @@
       "expectedKg": 72.6,
       "corridorKg": 0.5,
       "avg7": 73.0,
-      "avg7Date": "2026-11-28",
+      "avg7Date": "2026-11-29",
       "delta": 0.4,
       "status": "plan",
       "note": null,
@@ -11074,8 +11125,8 @@
       ]
     },
     "fat": {
-      "avg14": 22.4,
-      "avg14Change28d": -0.2,
+      "avg14": 22.3,
+      "avg14Change28d": -0.3,
       "expected": 22.6,
       "target": 20.5,
       "corridorPp": 0.5,
@@ -11084,7 +11135,7 @@
     },
     "ffm": {
       "now": 56.6,
-      "change28d": 0.8,
+      "change28d": 0.9,
       "target": 56.0,
       "status": "ok",
       "baseline": 56.4,
@@ -11113,8 +11164,8 @@
         },
         "ffm": {
           "level": null,
-          "value": 0.8,
-          "text": "+0,8 kg på 4 uger"
+          "value": 0.9,
+          "text": "+0,9 kg på 4 uger"
         },
         "strength": {
           "level": null,
@@ -11127,10 +11178,10 @@
         "recovery": {
           "level": null,
           "value": {
-            "rhr": 1.1,
-            "hrvPct": -5.1
+            "rhr": 1.2,
+            "hrvPct": -6.0
           },
-          "text": "hvilepuls +1 · HRV −5 % (14 dage)"
+          "text": "hvilepuls +1 · HRV −6 % (14 dage)"
         },
         "plateau": {
           "level": null,
@@ -11460,23 +11511,23 @@
     }
   },
   "weekTss": {
-    "actual": 247,
+    "actual": 305,
     "planned": 605
   },
   "martinMail": {
     "week": 12,
     "isoWeek": 48,
     "lines": [
-      "Uge 48: TSS 247 af 605 (41 %) · CTL 30,0 (mål 46) · TSB −6,1",
-      "Vægt 7d 73,0 kg · fedt 14d 22,4 % · på plan mod glidepath (72,6)",
-      "HRV 7d 40 (28d 39) · hvilepuls 49 · søvn 7d 8,5 t",
+      "Uge 48: TSS 305 af 605 (50 %) · CTL 30,0 (mål 46) · TSB −5,8",
+      "Vægt 7d 73,0 kg · fedt 14d 22,3 % · på plan mod glidepath (72,6)",
+      "HRV 7d 39 (28d 39) · hvilepuls 49 · søvn 7d 8,6 t",
       "AF 5/7 · protein 3/3 6/7 · aftensult —/7",
       "Styrke 1/2 · check-in —",
       "Cut-tjek: ok — På plan — fortsæt",
       "Næste uge (49, BASE): TSS-mål 460 · hårde/lange dage: ons 2/12 Vandring 3 t 180 min, fre 4/12 Vandring 3 t 180 min, søn 6/12 Vandring 3 t 180 min",
-      "Planændringer siden sidst: 1 — se martin_signals.md"
+      "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-11-29T01:53:21Z"
+    "generatedAt": "2026-11-29T08:19:44Z"
   },
   "proposals": [],
   "ftp": {
@@ -11595,7 +11646,7 @@
   "fitnessLive": {
     "date": "2026-11-29",
     "ctl": 30.0,
-    "atl": 36.1
+    "atl": 35.8
   },
   "vo2": {
     "weeks": [
