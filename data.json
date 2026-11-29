@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-29 10:54",
+    "updated": "2026-11-29 14:41",
     "week": 12,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Uge 48 er slut — RECOVERY-blok afsluttet med 50% af planlagt TSS; næste uge starter BASE med Madeira som aerob fundament. {HL} Uge 48 (RECOVERY): 305 TSS mod planlagt 605 — 50% leveret. I en RECOVERY-blok er det ikke et efterslæb; vandringerne på Mallorca (307 min + 130 min ekstra) holdt kroppen i gang.",
-  "coachHighlight": "Tjek HRV og hvilepuls i morgen tidlig inden du beslutter om mandagens cykel kører som Intro 4×3 eller ren Z2.",
+  "coachSpeech": "Søndag — afslut uge 48 stærkt. {HL} Godt: Søvn på 8,6 timer er solid. Fokus: Vægt på 72,7 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 5 AF-dage i 7 afsluttede dage — 1 mangler i 0 dage tilbage. Keep moving forward. 📊 Store billede: CTL 30,0 er 16.0 point BAG ugeplanen (planmål uge 48: 46). Vægten har taget på 0.5 kg over de seneste 89 dage (72,2 → 72,7 kg).  \"Det er ikke om at have tid. Det er om at tage den.\"",
+  "coachHighlight": "Lavere belastning er meningen i en restitutionsuge — der er ingen ugeprocent at jagte",
   "weekFocus": "Spis til vedligehold, kør Z2, lav styrke hver dag det er planlagt",
   "today": [
     {
@@ -3398,32 +3398,19 @@
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "readiness",
-      "level": "critical",
-      "message": "HRV 33,0 ms er 16% under 7-dages snit (39,1 ms) og langt under intensitetsgaten (47). Kør mandagens cykel som ren Z2, medmindre HRV er 47-76 OG hvilepuls er under ca. 47 tre dage i træk.",
-      "action": {
-        "label": "Skift til Z2 mandag",
-        "edit": {
-          "action": "swap_template",
-          "entryId": "a5439963",
-          "templateId": "z2_grundtur_80"
-        }
-      },
-      "source": "ai"
-    },
-    {
       "type": "hrv",
       "level": "warn",
-      "message": "HRV 33,0 ms — 16% under 7d-snit (39,1 ms). Kroppen er presset.",
-      "action": null,
-      "source": "rule"
+      "message": "HRV 33,0 ms — 16% under 7d-snit (39,1 ms). Kroppen er presset."
     },
     {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere"
+    },
+    {
+      "type": "alcohol_cluster",
+      "level": "warn",
+      "message": "2 drikkedage i træk 28/11–29/11 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -5.8,
@@ -3755,7 +3742,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-11-29T09:55:22.031345",
+  "credentialsCheckedTs": "2026-11-29T13:41:31.011474",
   "coachAssessmentTsFull": "2026-11-29T09:55:22",
   "coachAssessmentWeightAtGen": 72.7,
   "coachAssessmentAfAtGen": 5,
@@ -11547,7 +11534,7 @@
       "Næste uge (49, BASE): TSS-mål 460 · hårde/lange dage: ons 2/12 Vandring 3 t 180 min, fre 4/12 Vandring 3 t 180 min, søn 6/12 Vandring 3 t 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-11-29T09:54:48Z"
+    "generatedAt": "2026-11-29T13:41:30Z"
   },
   "proposals": [],
   "ftp": {
