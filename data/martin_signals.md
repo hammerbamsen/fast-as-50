@@ -296,3 +296,13 @@
 - **tirsdag 2026-11-24** (uge 12, apply_proposal): Cykel Z2 90 min Mallorca (90 min) [langt] → Cykel Z2 2,5 t Mallorca (150 min) [langt]
 - **onsdag 2026-11-25** (uge 12, apply_proposal): Cykel Z2 90 min Mallorca (90 min) [langt] → Cykel Z2 2 t Mallorca (120 min) [langt]; Vandring 1,5 t (90 min) [langt]
 - **torsdag 2026-11-26** (uge 12, apply_proposal): Cykel Z2 90 min Mallorca (90 min) [langt]; Styrke B · Functional 4 · 2 runder (25 min) → Cykel Z2 3 t Mallorca (180 min) [langt]; Styrke B · Functional 4 · 2 runder (25 min)
+
+### Signaler uge 48
+- Uge 48: TSS 247 af 605 (41 %) · CTL 30,0 (mål 46) · TSB −6,1
+- Vægt 7d 73,0 kg · fedt 14d 22,4 % · på plan mod glidepath (72,6)
+- HRV 7d 40 (28d 39) · hvilepuls 49 · søvn 7d 8,5 t
+- AF 5/7 · protein 3/3 6/7 · aftensult —/7
+- Styrke 1/2 · check-in —
+- Cut-tjek: ok — På plan — fortsæt
+- Næste uge (49, BASE): TSS-mål 460 · hårde/lange dage: ons 2/12 Vandring 3 t 180 min, fre 4/12 Vandring 3 t 180 min, søn 6/12 Vandring 3 t 180 min
+- Planændringer siden sidst: 1 — se martin_signals.md
