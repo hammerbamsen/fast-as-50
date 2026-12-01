@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-01 18:57",
+    "updated": "2026-12-01 23:59",
     "week": 13,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -90,7 +90,7 @@
     "afStreak": {
       "value": "1",
       "unit": "",
-      "sub": "af 6 denne uge · snit 4 uger 3,5 · streak 1",
+      "sub": "af 6 denne uge · snit 4 uger 3,5",
       "color": "#59182A"
     },
     "ftp": {
@@ -106,19 +106,19 @@
       "color": "#7F8C8D"
     },
     "protein": {
-      "value": "5",
+      "value": "6",
       "unit": "/7",
-      "sub": "3/3-dage · 4 uger 3,5",
+      "sub": "3/3-dage · 4 uger 3,8",
       "color": "#27AE60"
     }
   },
   "af": {
     "weekDone": 1,
     "target": 6,
-    "streak": 1
+    "streak": 0
   },
-  "coachSpeech": "Uge 49, BASE-blok uge 1/2 — Madeira-uge med vandring og styrke. Genopbygning efter lang træthed: volumen før intensitet. {HL} Mandag leverede du cykelintropasset og styrke — godt. I dag er der ingen planlagte pas: hviledag på Madeira. CTL er 30,0 mod et mål på 49,0 — det lukkes gradvist med ugens vandringer og løb.",
-  "coachHighlight": "Hold AF i dag og resten af ugen — du har haft 2 drikkedage i træk under cuttet.",
+  "coachSpeech": "Tirsdag — uge 49. {HL} Fokus: 72 af 369 TSS er i hus — 7 sessioner tilbage, heriblandt Vandring 3 t, Løb Z2 45 min. Vægt på 72,8 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 1 AF-dage i 2 afsluttede dage — 5 mangler i 5 dage tilbage. Hård uge — men det er sådan formen bygges. Hold ved.  \"Sæt målet højt, men sæt i dag realistisk.\"",
+  "coachHighlight": "Søvn på 8,5 timer er solid",
   "weekFocus": "Protein og AF på plads mens benene arbejder på Madeira",
   "today": [
     {
@@ -2128,7 +2128,8 @@
     "2026-11-27": 0,
     "2026-11-28": 1,
     "2026-11-29": 1,
-    "2026-11-30": 0
+    "2026-11-30": 0,
+    "2026-12-01": 1
   },
   "all_weeks": {
     "11": {
@@ -3250,16 +3251,12 @@
     {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere"
     },
     {
       "type": "alcohol_cluster",
       "level": "warn",
-      "message": "2 drikkedage i træk 28/11–29/11 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
+      "message": "2 drikkedage i træk 28/11–29/11 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -8.7,
@@ -3597,7 +3594,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-01T17:57:41.466351",
+  "credentialsCheckedTs": "2026-12-01T23:00:01.588919",
   "coachAssessmentTsFull": "2026-12-01T17:57:41",
   "coachAssessmentWeightAtGen": 72.8,
   "coachAssessmentAfAtGen": 1,
@@ -4711,9 +4708,9 @@
     },
     {
       "date": "2026-12-01",
-      "alkohol": null,
-      "protein": null,
-      "energi": null,
+      "alkohol": 1,
+      "protein": 2,
+      "energi": 4,
       "sult": null
     }
   ],
@@ -4731,7 +4728,8 @@
     "2026-11-16": "faa",
     "2026-11-20": "faa",
     "2026-11-28": "faa",
-    "2026-11-29": "faa"
+    "2026-11-29": "faa",
+    "2026-12-01": "faa"
   },
   "planTab": {
     "today": "2026-12-01",
@@ -10958,7 +10956,7 @@
     "cutCheck": {
       "active": true,
       "level": "warn",
-      "text": "2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "text": "3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "signals": {
         "rate": {
           "level": null,
@@ -10994,10 +10992,10 @@
         "alcohol": {
           "level": "warn",
           "value": {
-            "days7": 2,
+            "days7": 3,
             "run": 2
           },
-          "text": "2 drikkedage på 7 dage · 2 i træk"
+          "text": "3 drikkedage på 7 dage · 2 i træk"
         }
       }
     }
@@ -11324,13 +11322,13 @@
       "Uge 49: TSS 72 af 369 (20 %) · CTL 30,0 (mål 49) · TSB −8,7",
       "Vægt 7d 72,8 kg · fedt 14d 22,3 % · på plan mod glidepath (72,6)",
       "HRV 7d 39 (28d 39) · hvilepuls 49 · søvn 7d 8,5 t",
-      "AF 4/7 · protein 3/3 5/7 · aftensult —/7",
+      "AF 4/7 · protein 3/3 6/7 · aftensult —/7",
       "Styrke 2/2 · check-in —",
-      "Cut-tjek: warn — 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "Cut-tjek: warn — 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (50, BASE): TSS-mål 480 · hårde/lange dage: ons 9/12 FaF 5 VO2 - 4 x 4 62 min, lør 12/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 13/12 FaF 1 Z2 - Langtur 4 t 240 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-01T17:57:24Z"
+    "generatedAt": "2026-12-01T23:00:01Z"
   },
   "proposals": [],
   "ftp": {
