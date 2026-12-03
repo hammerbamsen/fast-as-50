@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-03 06:05",
+    "updated": "2026-12-03 08:33",
     "week": 13,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -34,19 +34,19 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "31,1",
+      "value": "29,8",
       "unit": "",
       "sub": "Uge 49-mål 49 · BASE",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-10,8",
+      "value": "-5,9",
       "unit": "",
-      "sub": "Hård blok · CTL−ATL, frisk >0",
-      "color": "#E67E22"
+      "sub": "Form · CTL−ATL, frisk >0",
+      "color": "#27AE60"
     },
     "sleep": {
-      "value": "8,1",
+      "value": "8,3",
       "unit": "t",
       "sub": "Snit 7d 8,3t · mål 7t",
       "color": "#27AE60"
@@ -58,7 +58,7 @@
       "color": "#7A6A58"
     },
     "hrv": {
-      "value": "37,8",
+      "value": "36,9",
       "unit": "ms",
       "sub": "Snit 7d",
       "color": "#7A6A58"
@@ -70,9 +70,9 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "85",
+      "value": "102",
       "unit": "TSS",
-      "sub": "85 af 369 planlagt TSS",
+      "sub": "102 af 369 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Torsdag — uge 49. {HL} Fokus: 85 af 369 TSS er i hus — 6 sessioner tilbage, heriblandt Løb Z2 45 min, Styrke A · Functional 4 · 2 runder. Vægt på 72,8 kg (målt 1/12) — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 1 AF-dage i 4 afsluttede dage — 5 mangler i 3 dage tilbage. Hård uge — men det er sådan formen bygges. Hold ved.  \"AF-dage er ikke et offer — de er en investering i morgendagens energi.\"",
-  "coachHighlight": "Søvn på 8,3 timer er solid",
+  "coachSpeech": "Uge 49, genopbygnings-BASE på Madeira: vandring og let løb er kernen — HRV er presset, hold alle pas lette. {HL} Styrke A er i hus (31 min, 17 TSS). Løbet mangler endnu. Ugen har 102 af 369 planlagte TSS — men vi er på Madeira med vandring som rygrad, så raten bygger op henover ugen. Ingen missede pas.",
+  "coachHighlight": "Løb Z2 45 min i dag — let tempo på Madeira, ingen presset indsats.",
   "weekFocus": "Protein og AF på plads mens benene arbejder på Madeira",
   "today": [
     {
@@ -135,7 +135,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -209,11 +209,18 @@
       "day": "Tor",
       "disc": "strength",
       "label": "Styrke A · Functional 4 · 2 runder",
-      "done": false,
+      "done": true,
       "planned_tss": 17,
       "planned_mins": 25,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 124,
+      "actual_tss": 17,
+      "actual_name": "Styrketræning",
+      "actual_mins": 31,
+      "actual_distance_m": null,
+      "intervals_compliance": 100.0
     },
     {
       "day": "Fre",
@@ -265,7 +272,7 @@
     28.5,
     28.1,
     30.0,
-    31.1
+    29.8
   ],
   "weightHistory": [
     null,
@@ -1049,7 +1056,11 @@
       "v": 28.0,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-03",
+      "v": 31.0,
+      "real": true
+    }
   ],
   "sleepHistory": [
     {
@@ -1497,7 +1508,11 @@
       "v": 8.1,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-03",
+      "v": 8.3,
+      "real": true
+    }
   ],
   "tsbHistory": [
     {
@@ -1942,12 +1957,12 @@
     },
     {
       "date": "2026-12-02",
-      "v": -8.6,
+      "v": -2.7,
       "real": true
     },
     {
       "date": "2026-12-03",
-      "v": -10.9,
+      "v": -5.9,
       "real": true
     }
   ],
@@ -2401,11 +2416,18 @@
           "day": "Tor",
           "disc": "strength",
           "label": "Styrke A · Functional 4 · 2 runder",
-          "done": false,
+          "done": true,
           "planned_tss": 17,
           "planned_mins": 25,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 124,
+          "actual_tss": 17,
+          "actual_name": "Styrketræning",
+          "actual_mins": 31,
+          "actual_distance_m": null,
+          "intervals_compliance": 100.0
         },
         {
           "day": "Fre",
@@ -2911,12 +2933,12 @@
     }
   ],
   "train_mins": {
+    "strength": 58.0,
     "hike": 172.0,
     "walk": 54.0,
     "bike": 63.0,
-    "strength": 27.0,
     "planned": 802.0,
-    "actual_total": 316.0
+    "actual_total": 347.0
   },
   "fatHistory": [
     null,
@@ -3254,27 +3276,33 @@
     null,
     null
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 88 af 357 · Torsdag · Uge 49</strong></p><p class=\"coach-sec coach-big\">Uge 49, BASE meso 1/2 — Madeira-ugen med vandring og let træning; restitution og alkohol-stop er det der betyder mest nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Plan i dag: Løb Z2 45 min + Styrke A 2 runder. Readiness er LOW (HRV 28,0 ms, 26% under 7-dages snit) — hold begge pas lette som planlagt. Ugen har 3 gennemførte pas, 0 missede, 4 tilbage.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt er 0,4 kg over plan (72,8 vs. 72,5 kg forventet). Fedt er gået 0,6 procentpoint ned den seneste måned — retningen er rigtig, men alkohol-dagene bremser den. AF resten af ugen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>4 drikkedage på 7 dage, heraf 2 i træk — det rammer HRV direkte. AF resten af ugen er ikke forhandlingsbart nu. Protein er registreret 6 af 7 dage — godt.</p>",
-  "coachAssessmentTs": "05:10",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 88 af 357 · Torsdag · Uge 49</strong></p><p class=\"coach-sec coach-big\">Uge 49, genopbygnings-BASE på Madeira: vandring og let løb er kernen — HRV er presset, hold alle pas lette.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrke A er i hus (31 min, 17 TSS). Løbet mangler endnu. Ugen har 102 af 369 planlagte TSS — men vi er på Madeira med vandring som rygrad, så raten bygger op henover ugen. Ingen missede pas.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt er steget 0,6 kg den seneste måned — over planens 0,4 kg. Fedt-snittet er faldet 0,6 procentpoint, så der sker noget — men farten er for lav og retningen på vægt går den forkerte vej under cuttet.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>4 drikkedage på 7 dage, heraf 2 i træk (1/12–2/12) — det koster HRV og muskelproteinsyntese. AF resten af ugen er ikke et ønske, det er en del af cut-planen. Protein er på plads 6 af 7 dage.</p>",
+  "coachAssessmentTs": "08:33",
   "commute_pairing_warnings": [],
   "warnings": [
     {
       "type": "hrv",
       "level": "warn",
-      "message": "HRV 28,0 ms — 26% under 7d-snit (37,8 ms). Kroppen er presset."
+      "message": "HRV 31,0 ms — 16% under 7d-snit (36,9 ms). Kroppen er presset.",
+      "action": null,
+      "source": "rule"
     },
     {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 4 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere"
+      "message": "Cut-tjek: 4 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "action": null,
+      "source": "rule"
     },
     {
       "type": "alcohol_cluster",
       "level": "warn",
-      "message": "2 drikkedage i træk 1/12–2/12 — klynger rammer HRV hårdere end spredte dage."
+      "message": "2 drikkedage i træk 1/12–2/12 — klynger rammer HRV hårdere end spredte dage.",
+      "action": null,
+      "source": "rule"
     }
   ],
-  "tsb": -10.8,
+  "tsb": -5.9,
   "swimHistory": [
     {
       "week": 1,
@@ -3355,7 +3383,7 @@
       "cumulative": 3500.0
     }
   ],
-  "coachAssessmentLastActId": "i217396006",
+  "coachAssessmentLastActId": "i217670044",
   "weekFocusWeek": 13,
   "coachAssessmentPlanAtGen": "Løb Z2 45 min",
   "weightGoal": 69.5,
@@ -3609,8 +3637,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-03T05:05:06.267277",
-  "coachAssessmentTsFull": "2026-12-03T04:10:39",
+  "credentialsCheckedTs": "2026-12-03T07:33:56.818728",
+  "coachAssessmentTsFull": "2026-12-03T07:33:56",
   "coachAssessmentWeightAtGen": 72.8,
   "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
@@ -3709,7 +3737,7 @@
     "10": 114,
     "11": 226,
     "12": 305,
-    "13": 85
+    "13": 102
   },
   "racesUpcoming": [
     {
@@ -4466,7 +4494,7 @@
     },
     {
       "date": "2026-12-03",
-      "v": 52,
+      "v": 50,
       "real": true
     }
   ],
@@ -5147,7 +5175,7 @@
         "mesoWeek": "1/2",
         "ctlTarget": 49,
         "tssTarget": 460,
-        "tssActual": 85,
+        "tssActual": 102,
         "purpose": "Madeira 1.-8./12: vandring 3×3 t = aerob tærskel. Styrke 3×. Eneste cykelintensitet er intro 4×3 man 30/11, og kun hvis HRV er i leje.",
         "note": null,
         "quota": {
@@ -9064,14 +9092,15 @@
                 "erg": null,
                 "purpose": null,
                 "zwiftName": null,
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 31,
+                "actualTss": 17,
                 "note": "Rejse: brug det der er — ellers kropsvægt (squat, push-up, step-up, split squat, planke). 2 runder.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:30",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               }
             ],
             "restNote": null,
@@ -10197,7 +10226,7 @@
           "week": 13,
           "programId": "tds-2027",
           "start": "2026-11-30",
-          "ctl": 31.1
+          "ctl": 29.8
         }
       ],
       "projection": [
@@ -10689,50 +10718,47 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-03T04:10:39Z",
-    "inputsHash": "caa5539d574530333ed87eed142d27ba5a2cd486",
+    "generatedAt": "2026-12-03T07:33:56Z",
+    "inputsHash": "ba82b9fdf8415f60114cf544f81a73489c9b4d91",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Løb Z2 i 45 min let tempo — og gennemfør styrke A med 2 runder kropsvægt bagefter.",
-      "why": "Readiness er LOW, så letheden i begge pas er ikke en kompromis — det er præcis det planen siger i dag."
+      "action": "Løb Z2 45 min i dag — let tempo på Madeira, ingen presset indsats.",
+      "why": "Readiness er LOW (HRV 31,0 ms), så hold det præcis på 'let' — pas og varighed som planlagt, ikke mere."
     },
     "training": {
-      "text": "Plan i dag: Løb Z2 45 min + Styrke A 2 runder. Readiness er LOW (HRV 28,0 ms, 26% under 7-dages snit) — hold begge pas lette som planlagt. Ugen har 3 gennemførte pas, 0 missede, 4 tilbage.",
+      "text": "Styrke A er i hus (31 min, 17 TSS). Løbet mangler endnu. Ugen har 102 af 369 planlagte TSS — men vi er på Madeira med vandring som rygrad, så raten bygger op henover ugen. Ingen missede pas.",
       "refs": [
-        28.0,
-        26.0,
-        3.0,
-        0.0,
-        4.0
+        31.0,
+        17.0,
+        102.0,
+        369.0
       ]
     },
     "body": {
-      "text": "7-dages snit for vægt er 0,4 kg over plan (72,8 vs. 72,5 kg forventet). Fedt er gået 0,6 procentpoint ned den seneste måned — retningen er rigtig, men alkohol-dagene bremser den. AF resten af ugen.",
+      "text": "7-dages snit for vægt er steget 0,6 kg den seneste måned — over planens 0,4 kg. Fedt-snittet er faldet 0,6 procentpoint, så der sker noget — men farten er for lav og retningen på vægt går den forkerte vej under cuttet.",
       "refs": [
-        72.8,
-        72.5,
+        0.6,
         0.4,
         0.6
       ]
     },
     "habits": {
-      "text": "4 drikkedage på 7 dage, heraf 2 i træk — det rammer HRV direkte. AF resten af ugen er ikke forhandlingsbart nu. Protein er registreret 6 af 7 dage — godt.",
+      "text": "4 drikkedage på 7 dage, heraf 2 i træk (1/12–2/12) — det koster HRV og muskelproteinsyntese. AF resten af ugen er ikke et ønske, det er en del af cut-planen. Protein er på plads 6 af 7 dage.",
       "refs": [
         4.0,
         2.0,
-        6.0,
-        7.0
+        6.0
       ]
     },
-    "bigPicture": "Uge 49, BASE meso 1/2 — Madeira-ugen med vandring og let træning; restitution og alkohol-stop er det der betyder mest nu.",
+    "bigPicture": "Uge 49, genopbygnings-BASE på Madeira: vandring og let løb er kernen — HRV er presset, hold alle pas lette.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
       {
         "type": "hrv",
         "level": "warn",
-        "message": "HRV 28,0 ms — 26% under 7d-snit (37,8 ms). Kroppen er presset.",
+        "message": "HRV 31,0 ms — 16% under 7d-snit (36,9 ms). Kroppen er presset.",
         "action": null,
         "source": "rule"
       },
@@ -10864,6 +10890,15 @@
         "rpe": null,
         "complete": null,
         "template": null
+      },
+      {
+        "date": "2026-12-03",
+        "name": "Styrketræning",
+        "source": "activity",
+        "note": "",
+        "rpe": null,
+        "complete": null,
+        "template": null
       }
     ]
   },
@@ -10961,7 +10996,7 @@
       "holdKg": -0.5
     },
     "strengthWeek": {
-      "done": 1,
+      "done": 2,
       "target": 2
     },
     "strengthWeeks": {
@@ -10995,10 +11030,10 @@
         "recovery": {
           "level": null,
           "value": {
-            "rhr": 0.4,
-            "hrvPct": -2.6
+            "rhr": 0.2,
+            "hrvPct": -3.9
           },
-          "text": "hvilepuls 0 · HRV −3 % (14 dage)"
+          "text": "hvilepuls 0 · HRV −4 % (14 dage)"
         },
         "plateau": {
           "level": "info",
@@ -11268,6 +11303,14 @@
     },
     "last4": [
       {
+        "date": "2026-12-03",
+        "name": "Styrketræning",
+        "ab": null,
+        "rpe": null,
+        "complete": null,
+        "note": ""
+      },
+      {
         "date": "2026-11-30",
         "name": "Styrketræning",
         "ab": null,
@@ -11290,19 +11333,11 @@
         "rpe": null,
         "complete": null,
         "note": ""
-      },
-      {
-        "date": "2026-11-18",
-        "name": "Styrketræning",
-        "ab": null,
-        "rpe": null,
-        "complete": null,
-        "note": ""
       }
     ],
     "frequency": {
       "target": 2,
-      "thisWeek": 1,
+      "thisWeek": 2,
       "weeks": [
         {
           "start": "2026-11-09",
@@ -11321,30 +11356,30 @@
         },
         {
           "start": "2026-11-30",
-          "n": 1,
-          "hit": false
+          "n": 2,
+          "hit": true
         }
       ]
     }
   },
   "weekTss": {
-    "actual": 85,
+    "actual": 102,
     "planned": 369
   },
   "martinMail": {
     "week": 13,
     "isoWeek": 49,
     "lines": [
-      "Uge 49: TSS 85 af 369 (23 %) · CTL 31,1 (mål 49) · TSB −10,8",
+      "Uge 49: TSS 102 af 369 (28 %) · CTL 29,8 (mål 49) · TSB −5,9",
       "Vægt 7d 72,8 kg · fedt 14d 22,2 % · på plan mod glidepath (72,5)",
-      "HRV 7d 38 (28d 38) · hvilepuls 49 · søvn 7d 8,3 t",
+      "HRV 7d 37 (28d 38) · hvilepuls 49 · søvn 7d 8,3 t",
       "AF 2/7 · protein 3/3 6/7 · aftensult —/7",
-      "Styrke 2/2 · check-in —",
+      "Styrke 3/2 · check-in —",
       "Cut-tjek: warn — 4 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (50, BASE): TSS-mål 480 · hårde/lange dage: ons 9/12 FaF 5 VO2 - 4 x 4 62 min, lør 12/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 13/12 FaF 1 Z2 - Langtur 4 t 240 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-03T05:05:06Z"
+    "generatedAt": "2026-12-03T07:33:40Z"
   },
   "proposals": [],
   "ftp": {
@@ -11462,8 +11497,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-03",
-    "ctl": 31.1,
-    "atl": 41.9
+    "ctl": 29.8,
+    "atl": 35.7
   },
   "vo2": {
     "weeks": [
