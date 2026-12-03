@@ -1,22 +1,22 @@
 {
   "meta": {
-    "updated": "2026-12-02 20:14",
+    "updated": "2026-12-03 05:10",
     "week": 13,
     "totalWeeks": 51,
     "blockType": "BASE",
-    "dayName": "Onsdag",
-    "date": "2. dec",
+    "dayName": "Torsdag",
+    "date": "3. dec",
     "rhrField": "restingHR",
     "nextRace": {
       "name": "Hegnet Half",
       "date": "2027-03-07",
-      "daysTo": 95,
+      "daysTo": 94,
       "priority": "C"
     },
     "programId": "tds-2027",
     "programName": "Tour des Stations 2027",
     "phase": "Preparation",
-    "programDay": 87,
+    "programDay": 88,
     "programDays": 357,
     "isoWeek": 49
   },
@@ -34,16 +34,16 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "30,8",
+      "value": "31,1",
       "unit": "",
       "sub": "Uge 49-mål 49 · BASE",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-8,7",
+      "value": "-10,8",
       "unit": "",
-      "sub": "Form · CTL−ATL, frisk >0",
-      "color": "#27AE60"
+      "sub": "Hård blok · CTL−ATL, frisk >0",
+      "color": "#E67E22"
     },
     "sleep": {
       "value": "8,1",
@@ -58,7 +58,7 @@
       "color": "#7A6A58"
     },
     "hrv": {
-      "value": "37,6",
+      "value": "37,8",
       "unit": "ms",
       "sub": "Snit 7d",
       "color": "#7A6A58"
@@ -106,9 +106,9 @@
       "color": "#7F8C8D"
     },
     "protein": {
-      "value": "5",
+      "value": "6",
       "unit": "/7",
-      "sub": "3/3-dage · 4 uger 3,5",
+      "sub": "3/3-dage · 4 uger 3,8",
       "color": "#27AE60"
     }
   },
@@ -117,17 +117,25 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Onsdag — uge 49. {HL} Fokus: 85 af 369 TSS er i hus — 6 sessioner tilbage, heriblandt Løb Z2 45 min, Styrke A · Functional 4 · 2 runder. Vægt på 72,8 kg (målt 1/12) — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 1 AF-dage i 3 afsluttede dage — 5 mangler i 4 dage tilbage. Hård uge — men det er sådan formen bygges. Hold ved.  \"Hvil er ikke det modsatte af fremskridt — det er en del af det.\"",
-  "coachHighlight": "Søvn på 8,3 timer er solid",
+  "coachSpeech": "Uge 49, BASE meso 1/2 — Madeira-ugen med vandring og let træning; restitution og alkohol-stop er det der betyder mest nu. {HL} Plan i dag: Løb Z2 45 min + Styrke A 2 runder. Readiness er LOW (HRV 28,0 ms, 26% under 7-dages snit) — hold begge pas lette som planlagt. Ugen har 3 gennemførte pas, 0 missede, 4 tilbage.",
+  "coachHighlight": "Løb Z2 i 45 min let tempo — og gennemfør styrke A med 2 runder kropsvægt bagefter.",
   "weekFocus": "Protein og AF på plads mens benene arbejder på Madeira",
   "today": [
     {
-      "discipline": "hike",
-      "title": "Vandring 3 t",
+      "discipline": "run",
+      "title": "Løb Z2 45 min",
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": true
+      "completed": false
+    },
+    {
+      "discipline": "strength",
+      "title": "Styrke A · Functional 4 · 2 runder",
+      "duration": "",
+      "zone": "–",
+      "desc": "",
+      "completed": false
     }
   ],
   "week_sessions": [
@@ -180,7 +188,6 @@
       "planned_tss": 54,
       "planned_mins": 180,
       "planned_distance_m": null,
-      "today": true,
       "completion": "done",
       "completion_pct": 96,
       "actual_tss": 13,
@@ -195,7 +202,8 @@
       "done": false,
       "planned_tss": 41,
       "planned_mins": 45,
-      "planned_distance_m": null
+      "planned_distance_m": null,
+      "today": true
     },
     {
       "day": "Tor",
@@ -204,7 +212,8 @@
       "done": false,
       "planned_tss": 17,
       "planned_mins": 25,
-      "planned_distance_m": null
+      "planned_distance_m": null,
+      "today": true
     },
     {
       "day": "Fre",
@@ -256,10 +265,9 @@
     28.5,
     28.1,
     30.0,
-    30.8
+    31.1
   ],
   "weightHistory": [
-    null,
     null,
     null,
     null,
@@ -592,14 +600,10 @@
       "v": 72.8,
       "real": true
     },
+    null,
     null
   ],
   "hrvHistory": [
-    {
-      "date": "2026-09-04",
-      "v": 59.0,
-      "real": true
-    },
     {
       "date": "2026-09-05",
       "v": 54.0,
@@ -1044,14 +1048,10 @@
       "date": "2026-12-02",
       "v": 28.0,
       "real": true
-    }
+    },
+    null
   ],
   "sleepHistory": [
-    {
-      "date": "2026-09-04",
-      "v": 6.6,
-      "real": true
-    },
     {
       "date": "2026-09-05",
       "v": 4.1,
@@ -1496,14 +1496,10 @@
       "date": "2026-12-02",
       "v": 8.1,
       "real": true
-    }
+    },
+    null
   ],
   "tsbHistory": [
-    {
-      "date": "2026-09-04",
-      "v": 7.7,
-      "real": true
-    },
     {
       "date": "2026-09-05",
       "v": -7.3,
@@ -1948,6 +1944,11 @@
       "date": "2026-12-02",
       "v": -8.6,
       "real": true
+    },
+    {
+      "date": "2026-12-03",
+      "v": -10.9,
+      "real": true
     }
   ],
   "af_log": {
@@ -2132,7 +2133,8 @@
     "2026-11-28": 1,
     "2026-11-29": 1,
     "2026-11-30": 0,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-02": 1
   },
   "all_weeks": {
     "11": {
@@ -2378,7 +2380,6 @@
           "planned_tss": 54,
           "planned_mins": 180,
           "planned_distance_m": null,
-          "today": true,
           "completion": "done",
           "completion_pct": 96,
           "actual_tss": 13,
@@ -2393,7 +2394,8 @@
           "done": false,
           "planned_tss": 41,
           "planned_mins": 45,
-          "planned_distance_m": null
+          "planned_distance_m": null,
+          "today": true
         },
         {
           "day": "Tor",
@@ -2402,7 +2404,8 @@
           "done": false,
           "planned_tss": 17,
           "planned_mins": 25,
-          "planned_distance_m": null
+          "planned_distance_m": null,
+          "today": true
         },
         {
           "day": "Fre",
@@ -2903,7 +2906,7 @@
       "iso": 49,
       "monday": "2026-11-30",
       "done": 1,
-      "total": 3,
+      "total": 4,
       "label": "Uge 49"
     }
   ],
@@ -2916,7 +2919,6 @@
     "actual_total": 316.0
   },
   "fatHistory": [
-    null,
     null,
     null,
     null,
@@ -3249,29 +3251,36 @@
       "v": 22.8,
       "real": true
     },
+    null,
     null
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 87 af 357 · Onsdag · Uge 49</strong></p><p class=\"coach-sec coach-big\">Uge 49, genopbygning på Madeira — vandringer bygger aerob base, men HRV-signalet kræver alkoholfri aften i dag.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Vandringen på Madeira er i hus: 172 min mod 180 planlagte. Ugen er kun 23% af TSS-målet, men du er i genopbygning på Madeira — volumen kommer via de resterende vandringer og løb. CTL på 30,8 er 18,2 point under målet, men det er forventet i base-fasen under sygdomsgenopbygning.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt er steget 0,7 kg den seneste måned — det går den forkerte vej mod planen. Fedtprocent på 7-dages snit er faldet 0,6 procentpoint og er på rette spor, men vægtstigningen kræver opmærksomhed.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 drikkedage på 7 dage, heraf 2 i træk — det er direkte aflæseligt i HRV på 28,0 ms. Protein registreret 5 ud af 7 dage er godt; hold det.</p>",
-  "coachAssessmentTs": "16:07",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 88 af 357 · Torsdag · Uge 49</strong></p><p class=\"coach-sec coach-big\">Uge 49, BASE meso 1/2 — Madeira-ugen med vandring og let træning; restitution og alkohol-stop er det der betyder mest nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Plan i dag: Løb Z2 45 min + Styrke A 2 runder. Readiness er LOW (HRV 28,0 ms, 26% under 7-dages snit) — hold begge pas lette som planlagt. Ugen har 3 gennemførte pas, 0 missede, 4 tilbage.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt er 0,4 kg over plan (72,8 vs. 72,5 kg forventet). Fedt er gået 0,6 procentpoint ned den seneste måned — retningen er rigtig, men alkohol-dagene bremser den. AF resten af ugen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>4 drikkedage på 7 dage, heraf 2 i træk — det rammer HRV direkte. AF resten af ugen er ikke forhandlingsbart nu. Protein er registreret 6 af 7 dage — godt.</p>",
+  "coachAssessmentTs": "05:10",
   "commute_pairing_warnings": [],
   "warnings": [
     {
       "type": "hrv",
       "level": "warn",
-      "message": "HRV 28,0 ms — 26% under 7d-snit (37,6 ms). Kroppen er presset."
+      "message": "HRV 28,0 ms — 26% under 7d-snit (37,8 ms). Kroppen er presset.",
+      "action": null,
+      "source": "rule"
     },
     {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere"
+      "message": "Cut-tjek: 4 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "action": null,
+      "source": "rule"
     },
     {
       "type": "alcohol_cluster",
       "level": "warn",
-      "message": "2 drikkedage i træk 28/11–29/11 — klynger rammer HRV hårdere end spredte dage."
+      "message": "2 drikkedage i træk 1/12–2/12 — klynger rammer HRV hårdere end spredte dage.",
+      "action": null,
+      "source": "rule"
     }
   ],
-  "tsb": -8.7,
+  "tsb": -10.8,
   "swimHistory": [
     {
       "week": 1,
@@ -3354,11 +3363,10 @@
   ],
   "coachAssessmentLastActId": "i217396006",
   "weekFocusWeek": 13,
-  "coachAssessmentPlanAtGen": "Vandring 3 t",
+  "coachAssessmentPlanAtGen": "Løb Z2 45 min",
   "weightGoal": 69.5,
   "bodyFatGoal": 19,
   "weightMovingAvg7": [
-    null,
     null,
     null,
     null,
@@ -3447,10 +3455,10 @@
     null,
     72.8,
     72.8,
+    72.8,
     72.8
   ],
   "fatMovingAvg7": [
-    null,
     null,
     null,
     null,
@@ -3539,6 +3547,7 @@
     null,
     21.93,
     22.15,
+    22.15,
     22.15
   ],
   "ctlPlan": [
@@ -3606,8 +3615,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-02T19:14:47.281443",
-  "coachAssessmentTsFull": "2026-12-02T15:07:33",
+  "credentialsCheckedTs": "2026-12-03T04:10:39.281433",
+  "coachAssessmentTsFull": "2026-12-03T04:10:39",
   "coachAssessmentWeightAtGen": 72.8,
   "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
@@ -3712,7 +3721,7 @@
     {
       "name": "Hegnet Half",
       "date": "2027-03-07",
-      "days": 95,
+      "days": 94,
       "priority": "C",
       "distance": "21.1km",
       "registered": null,
@@ -3721,7 +3730,7 @@
     {
       "name": "Santini Stelvio Gran Fondo (lang rute)",
       "date": "2027-06-06",
-      "days": 186,
+      "days": 185,
       "priority": "B",
       "distance": "130km / 4500hm",
       "registered": true,
@@ -3730,7 +3739,7 @@
     {
       "name": "Tour des Stations Ultrafondo",
       "date": "2027-08-28",
-      "days": 269,
+      "days": 268,
       "priority": "A",
       "distance": "242km / 8848hm",
       "registered": false,
@@ -4007,20 +4016,15 @@
     },
     "bike": {
       "current": null,
-      "previous": 1.437,
+      "previous": 1.447,
       "pct": null,
       "n": 2,
-      "n_prev": 8,
+      "n_prev": 7,
       "window": 42,
       "thin": true
     }
   },
   "rhrHistory": [
-    {
-      "date": "2026-09-04",
-      "v": 43,
-      "real": true
-    },
     {
       "date": "2026-09-05",
       "v": 45,
@@ -4465,6 +4469,11 @@
       "date": "2026-12-02",
       "v": 50,
       "real": true
+    },
+    {
+      "date": "2026-12-03",
+      "v": 52,
+      "real": true
     }
   ],
   "blockType": "BASE",
@@ -4529,13 +4538,6 @@
     "strengthPerWeek": 2
   },
   "checkinLog": [
-    {
-      "date": "2026-11-05",
-      "alkohol": 0,
-      "protein": 2,
-      "energi": 3,
-      "sult": null
-    },
     {
       "date": "2026-11-06",
       "alkohol": 1,
@@ -4707,8 +4709,8 @@
     {
       "date": "2026-11-30",
       "alkohol": 0,
-      "protein": null,
-      "energi": null,
+      "protein": 2,
+      "energi": 4,
       "sult": null
     },
     {
@@ -4720,6 +4722,13 @@
     },
     {
       "date": "2026-12-02",
+      "alkohol": 1,
+      "protein": 2,
+      "energi": 4,
+      "sult": null
+    },
+    {
+      "date": "2026-12-03",
       "alkohol": null,
       "protein": null,
       "energi": null,
@@ -4740,10 +4749,11 @@
     "2026-11-20": "faa",
     "2026-11-28": "faa",
     "2026-11-29": "faa",
-    "2026-12-01": "faa"
+    "2026-12-01": "faa",
+    "2026-12-02": "faa"
   },
   "planTab": {
-    "today": "2026-12-02",
+    "today": "2026-12-03",
     "programId": "tds-2027",
     "programName": "Tour des Stations 2027",
     "currentWeek": 13,
@@ -9030,7 +9040,7 @@
             ],
             "restNote": null,
             "restId": null,
-            "isToday": true
+            "isToday": false
           },
           {
             "date": "2026-12-03",
@@ -9079,7 +9089,7 @@
             ],
             "restNote": null,
             "restId": null,
-            "isToday": false
+            "isToday": true
           },
           {
             "date": "2026-12-04",
@@ -10200,7 +10210,7 @@
           "week": 13,
           "programId": "tds-2027",
           "start": "2026-11-30",
-          "ctl": 30.8
+          "ctl": 31.1
         }
       ],
       "projection": [
@@ -10696,66 +10706,64 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-02T15:07:33Z",
-    "inputsHash": "0dae9910b4fb5eebc4fef3ba9076a39f81b7ee17",
+    "generatedAt": "2026-12-03T04:10:39Z",
+    "inputsHash": "caa5539d574530333ed87eed142d27ba5a2cd486",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Spis protein ved hvert måltid resten af dagen og hold AF — 2 drikkedage i træk har presset HRV til 28,0 ms.",
-      "why": "HRV er 26% under 7-dages snit. Alkohol forværrer restitutionen direkte — kroppen skal have ro til at komme tilbage."
+      "action": "Løb Z2 i 45 min let tempo — og gennemfør styrke A med 2 runder kropsvægt bagefter.",
+      "why": "Readiness er LOW, så letheden i begge pas er ikke en kompromis — det er præcis det planen siger i dag."
     },
     "training": {
-      "text": "Vandringen på Madeira er i hus: 172 min mod 180 planlagte. Ugen er kun 23% af TSS-målet, men du er i genopbygning på Madeira — volumen kommer via de resterende vandringer og løb. CTL på 30,8 er 18,2 point under målet, men det er forventet i base-fasen under sygdomsgenopbygning.",
+      "text": "Plan i dag: Løb Z2 45 min + Styrke A 2 runder. Readiness er LOW (HRV 28,0 ms, 26% under 7-dages snit) — hold begge pas lette som planlagt. Ugen har 3 gennemførte pas, 0 missede, 4 tilbage.",
       "refs": [
-        172.0,
-        180.0,
-        23.0,
-        30.8,
-        49.0,
-        18.2
+        28.0,
+        26.0,
+        3.0,
+        0.0,
+        4.0
       ]
     },
     "body": {
-      "text": "7-dages snit for vægt er steget 0,7 kg den seneste måned — det går den forkerte vej mod planen. Fedtprocent på 7-dages snit er faldet 0,6 procentpoint og er på rette spor, men vægtstigningen kræver opmærksomhed.",
+      "text": "7-dages snit for vægt er 0,4 kg over plan (72,8 vs. 72,5 kg forventet). Fedt er gået 0,6 procentpoint ned den seneste måned — retningen er rigtig, men alkohol-dagene bremser den. AF resten af ugen.",
       "refs": [
-        0.7,
-        0.6,
         72.8,
-        72.5
+        72.5,
+        0.4,
+        0.6
       ]
     },
     "habits": {
-      "text": "3 drikkedage på 7 dage, heraf 2 i træk — det er direkte aflæseligt i HRV på 28,0 ms. Protein registreret 5 ud af 7 dage er godt; hold det.",
+      "text": "4 drikkedage på 7 dage, heraf 2 i træk — det rammer HRV direkte. AF resten af ugen er ikke forhandlingsbart nu. Protein er registreret 6 af 7 dage — godt.",
       "refs": [
-        3.0,
+        4.0,
         2.0,
-        28.0,
-        5.0,
+        6.0,
         7.0
       ]
     },
-    "bigPicture": "Uge 49, genopbygning på Madeira — vandringer bygger aerob base, men HRV-signalet kræver alkoholfri aften i dag.",
+    "bigPicture": "Uge 49, BASE meso 1/2 — Madeira-ugen med vandring og let træning; restitution og alkohol-stop er det der betyder mest nu.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
       {
         "type": "hrv",
         "level": "warn",
-        "message": "HRV 28,0 ms — 26% under 7d-snit (37,6 ms). Kroppen er presset.",
+        "message": "HRV 28,0 ms — 26% under 7d-snit (37,8 ms). Kroppen er presset.",
         "action": null,
         "source": "rule"
       },
       {
         "type": "cut",
         "level": "warn",
-        "message": "Cut-tjek: 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+        "message": "Cut-tjek: 4 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
         "action": null,
         "source": "rule"
       },
       {
         "type": "alcohol_cluster",
         "level": "warn",
-        "message": "2 drikkedage i træk 28/11–29/11 — klynger rammer HRV hårdere end spredte dage.",
+        "message": "2 drikkedage i træk 1/12–2/12 — klynger rammer HRV hårdere end spredte dage.",
         "action": null,
         "source": "rule"
       }
@@ -10772,8 +10780,8 @@
     "text": "Madeira: vandring og Z2 — kroppen bygges nedefra"
   },
   "strengthLog": {
-    "from": "2026-11-04",
-    "to": "2026-12-02",
+    "from": "2026-11-05",
+    "to": "2026-12-03",
     "sessions": [
       {
         "date": "2026-11-06",
@@ -10877,7 +10885,7 @@
     ]
   },
   "body": {
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "glidepath": {
       "phase": "cut",
       "cutWeek": 2,
@@ -10896,7 +10904,7 @@
       "status": "plan",
       "note": null,
       "ratePerWeek": -0.27,
-      "actualRate4w": 0.18,
+      "actualRate4w": 0.14,
       "series": [
         {
           "date": "2026-11-22",
@@ -10952,7 +10960,7 @@
     },
     "fat": {
       "avg14": 22.2,
-      "avg14Change28d": -0.4,
+      "avg14Change28d": -0.5,
       "expected": 22.5,
       "target": 20.5,
       "corridorPp": 0.5,
@@ -10981,12 +10989,12 @@
     "cutCheck": {
       "active": true,
       "level": "warn",
-      "text": "3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "text": "4 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "signals": {
         "rate": {
           "level": null,
-          "value": 0.03,
-          "text": "0,03 kg/uge (2 uger)"
+          "value": 0.04,
+          "text": "0,04 kg/uge (2 uger)"
         },
         "ffm": {
           "level": null,
@@ -11004,10 +11012,10 @@
         "recovery": {
           "level": null,
           "value": {
-            "rhr": 0.9,
-            "hrvPct": -6.3
+            "rhr": 0.4,
+            "hrvPct": -2.6
           },
-          "text": "hvilepuls +1 · HRV −6 % (14 dage)"
+          "text": "hvilepuls 0 · HRV −3 % (14 dage)"
         },
         "plateau": {
           "level": "info",
@@ -11017,10 +11025,10 @@
         "alcohol": {
           "level": "warn",
           "value": {
-            "days7": 3,
+            "days7": 4,
             "run": 2
           },
-          "text": "3 drikkedage på 7 dage · 2 i træk"
+          "text": "4 drikkedage på 7 dage · 2 i træk"
         }
       }
     }
@@ -11344,16 +11352,16 @@
     "week": 13,
     "isoWeek": 49,
     "lines": [
-      "Uge 49: TSS 85 af 369 (23 %) · CTL 30,8 (mål 49) · TSB −8,7",
+      "Uge 49: TSS 85 af 369 (23 %) · CTL 31,1 (mål 49) · TSB −10,8",
       "Vægt 7d 72,8 kg · fedt 14d 22,2 % · på plan mod glidepath (72,5)",
       "HRV 7d 38 (28d 38) · hvilepuls 49 · søvn 7d 8,3 t",
-      "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
+      "AF 2/7 · protein 3/3 6/7 · aftensult —/7",
       "Styrke 2/2 · check-in —",
-      "Cut-tjek: warn — 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "Cut-tjek: warn — 4 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (50, BASE): TSS-mål 480 · hårde/lange dage: ons 9/12 FaF 5 VO2 - 4 x 4 62 min, lør 12/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 13/12 FaF 1 Z2 - Langtur 4 t 240 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-02T19:14:47Z"
+    "generatedAt": "2026-12-03T04:10:24Z"
   },
   "proposals": [],
   "ftp": {
@@ -11470,9 +11478,9 @@
     ]
   },
   "fitnessLive": {
-    "date": "2026-12-02",
-    "ctl": 30.8,
-    "atl": 39.5
+    "date": "2026-12-03",
+    "ctl": 31.1,
+    "atl": 41.9
   },
   "vo2": {
     "weeks": [
