@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:30:09Z",
+ "generated": "2026-12-04T08:52:52Z",
  "kennet": {
   "programId": "tds-2027",
   "seed": {
@@ -1434,15 +1434,7 @@
     "week": 13,
     "projEndCtl": 32.7,
     "deviation": -16.3,
-    "flags": [
-     {
-      "week": 13,
-      "rule": "low_readiness",
-      "level": "WARN",
-      "msg": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
-      "historic": false
-     }
-    ]
+    "flags": []
    },
    {
     "week": 14,
@@ -1714,13 +1706,6 @@
     "historic": true
    },
    {
-    "week": 13,
-    "rule": "low_readiness",
-    "level": "WARN",
-    "msg": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
-    "historic": false
-   },
-   {
     "week": 14,
     "rule": "ctl_ramp",
     "level": "WARN",
@@ -1774,11 +1759,12 @@
     }
    ],
    "suggestion": {
-    "suggested_action": "cancel",
+    "suggested_action": "swap_template",
     "params": {
-     "note": "Hviledag — tilpasning efter missede pas (readiness LOW)"
+     "template_id": "cykel-z2-60",
+     "note": "Nedjusteret til Z2 — tilpasning efter missede pas"
     },
-    "label": "Aflys ”FaF 5 VO2 - 4 x 4” og tag en hviledag",
+    "label": "Nedjustér ”FaF 5 VO2 - 4 x 4” til Z2",
     "entry_id": "6c9cd03c",
     "date": "2026-12-09",
     "name": "FaF 5 VO2 - 4 x 4",
@@ -1787,7 +1773,7 @@
    },
    "phase_guard": null
   },
-  "readiness": "LOW"
+  "readiness": "NORMAL"
  },
- "inputsHash": "883baa52d77c5442"
+ "inputsHash": "252ef3fc96311843"
 }
