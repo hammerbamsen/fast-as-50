@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-05 08:22",
+    "updated": "2026-12-05 09:16",
     "week": 13,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "31,0",
+      "value": "31,3",
       "unit": "",
       "sub": "Uge 49-mål 49 · BASE",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-11,3",
+      "value": "-12,7",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -52,7 +52,7 @@
       "color": "#27AE60"
     },
     "runKm": {
-      "value": "5,1",
+      "value": "15,1",
       "unit": "km",
       "sub": "Løb denne uge",
       "color": "#7A6A58"
@@ -70,10 +70,10 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "212",
+      "value": "280",
       "unit": "TSS",
-      "sub": "212 af 369 planlagt TSS",
-      "color": "#C0392B"
+      "sub": "280 af 369 planlagt TSS",
+      "color": "#E67E22"
     },
     "bikeKm": {
       "value": "32,7",
@@ -100,10 +100,10 @@
       "color": "#E67E22"
     },
     "vo2": {
-      "value": "0",
+      "value": "4",
       "unit": "min",
       "sub": "mål 4 min · 0 pas",
-      "color": "#F39C12"
+      "color": "#27AE60"
     },
     "protein": {
       "value": "4",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Uge 49, BASE meso 1/2 — Madeira-ugen slutter stærkt: én Z2-løbetur og morgendagens vandring er alt hvad der mangler. {HL} Styrke B er i hus (29 min, 15 TSS). Løb Z2 60 min mangler stadig i dag. Ugens faktiske TSS er 212 af 369 planlagt — men dette er en BASE-uge med tre vandreture på Madeira, og du har ingen missede pas.",
-  "coachHighlight": "Løb Z2 60 min let på Madeira — hold pulsen nede, ingen fristelse til at presse tempoet i det smukke terræn.",
+  "coachSpeech": "Lørdag — uge 49. {HL} Fokus: 280 af 369 TSS er i hus — Vandring 3 t står tilbage. Vægt på 72,8 kg (målt 1/12) — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 1 AF-dage i 6 afsluttede dage — 5 mangler i 1 dage tilbage. Hård uge — men det er sådan formen bygges. Hold ved.  \"Den bedste træning er den, du faktisk gennemfører.\"",
+  "coachHighlight": "Søvn på 8,5 timer er solid",
   "weekFocus": "Protein og AF på plads mens benene arbejder på Madeira",
   "today": [
     {
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     },
     {
       "discipline": "strength",
@@ -257,11 +257,18 @@
       "day": "Lør",
       "disc": "run",
       "label": "Løb Z2 60 min",
-      "done": false,
+      "done": true,
       "planned_tss": 55,
       "planned_mins": 60,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 124,
+      "actual_tss": 68,
+      "actual_name": "Funchal - Løb Z2 60 min",
+      "actual_mins": 50,
+      "actual_distance_m": 10077.82,
+      "intervals_compliance": 123.6
     },
     {
       "day": "Lør",
@@ -303,7 +310,7 @@
     28.5,
     28.1,
     30.0,
-    31.0
+    31.3
   ],
   "weightHistory": [
     null,
@@ -1993,7 +2000,7 @@
     },
     {
       "date": "2026-12-05",
-      "v": -11.3,
+      "v": -12.8,
       "real": true
     }
   ],
@@ -2495,11 +2502,18 @@
           "day": "Lør",
           "disc": "run",
           "label": "Løb Z2 60 min",
-          "done": false,
+          "done": true,
           "planned_tss": 55,
           "planned_mins": 60,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 124,
+          "actual_tss": 68,
+          "actual_name": "Funchal - Løb Z2 60 min",
+          "actual_mins": 50,
+          "actual_distance_m": 10077.82,
+          "intervals_compliance": 123.6
         },
         {
           "day": "Lør",
@@ -2996,12 +3010,12 @@
   ],
   "train_mins": {
     "strength": 87.0,
+    "run": 81.0,
     "hike": 323.0,
     "walk": 169.0,
-    "run": 31.0,
     "bike": 63.0,
     "planned": 802.0,
-    "actual_total": 673.0
+    "actual_total": 723.0
   },
   "fatHistory": [
     null,
@@ -3346,26 +3360,15 @@
     {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere"
     },
     {
       "type": "alcohol_cluster",
       "level": "warn",
-      "message": "2 drikkedage i træk 1/12–2/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
-      "type": "readiness",
-      "level": "info",
-      "message": "HRV 33,0 er 5 % under dit 7-dages snit på 34,9 og klart under 42-dages snit på 39,7. Hold løbet ægte let.",
-      "action": null,
-      "source": "ai"
+      "message": "2 drikkedage i træk 1/12–2/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
-  "tsb": -11.3,
+  "tsb": -12.7,
   "swimHistory": [
     {
       "week": 1,
@@ -3700,7 +3703,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-05T07:22:25.986565",
+  "credentialsCheckedTs": "2026-12-05T08:16:47.245887",
   "coachAssessmentTsFull": "2026-12-05T07:22:25",
   "coachAssessmentWeightAtGen": 72.8,
   "coachAssessmentAfAtGen": 1,
@@ -3800,7 +3803,7 @@
     "10": 114,
     "11": 226,
     "12": 305,
-    "13": 212
+    "13": 280
   },
   "racesUpcoming": [
     {
@@ -5237,7 +5240,7 @@
         "mesoWeek": "1/2",
         "ctlTarget": 49,
         "tssTarget": 460,
-        "tssActual": 212,
+        "tssActual": 280,
         "purpose": "Madeira 1.-8./12: vandring 3×3 t = aerob tærskel. Styrke 3×. Eneste cykelintensitet er intro 4×3 man 30/11, og kun hvis HRV er i leje.",
         "note": null,
         "quota": {
@@ -9233,14 +9236,15 @@
                 "erg": null,
                 "purpose": null,
                 "zwiftName": null,
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 50,
+                "actualTss": 68,
                 "note": "Madeira: løb Z2 60 min, let.",
                 "isKey": false,
                 "optional": false,
                 "start": "07:15",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               },
               {
                 "id": "b9491ffc",
@@ -10309,7 +10313,7 @@
           "week": 13,
           "programId": "tds-2027",
           "start": "2026-11-30",
-          "ctl": 31.0
+          "ctl": 31.3
         }
       ],
       "projection": [
@@ -11449,14 +11453,14 @@
     }
   },
   "weekTss": {
-    "actual": 212,
+    "actual": 280,
     "planned": 369
   },
   "martinMail": {
     "week": 13,
     "isoWeek": 49,
     "lines": [
-      "Uge 49: TSS 212 af 369 (57 %) · CTL 31,0 (mål 49) · TSB −11,3",
+      "Uge 49: TSS 280 af 369 (76 %) · CTL 31,3 (mål 49) · TSB −12,7",
       "Vægt 7d 72,8 kg · fedt 14d 22,2 % · på plan mod glidepath (72,4)",
       "HRV 7d 35 (28d 38) · hvilepuls 49 · søvn 7d 8,5 t",
       "AF 1/7 · protein 3/3 4/7 · aftensult —/7",
@@ -11465,7 +11469,7 @@
       "Næste uge (50, BASE): TSS-mål 480 · hårde/lange dage: ons 9/12 FaF 5 VO2 - 4 x 4 62 min, lør 12/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 13/12 FaF 1 Z2 - Langtur 4 t 240 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-05T07:22:04Z"
+    "generatedAt": "2026-12-05T08:16:47Z"
   },
   "proposals": [],
   "ftp": {
@@ -11583,8 +11587,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-05",
-    "ctl": 31.0,
-    "atl": 42.3
+    "ctl": 31.3,
+    "atl": 44.0
   },
   "vo2": {
     "weeks": [
@@ -11618,21 +11622,21 @@
       {
         "isoWeek": 49,
         "start": "2026-11-30",
-        "z5Min": 0,
+        "z5Min": 4,
         "sessions": 0,
         "target": 4,
         "phase": "Preparation",
         "blockType": "BASE"
       }
     ],
-    "z5Min": 0,
+    "z5Min": 4,
     "target": 4,
     "sessions": 0,
     "phase": "Preparation",
     "blockType": "BASE",
     "weekLate": true,
-    "color": "#F39C12",
-    "status": "under måldosis",
+    "color": "#27AE60",
+    "status": "på måldosis",
     "minSessionMin": 4
   },
   "fixedRouteEf": {
