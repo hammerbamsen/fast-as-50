@@ -306,3 +306,13 @@
 - Cut-tjek: ok — På plan — fortsæt
 - Næste uge (49, BASE): TSS-mål 460 · hårde/lange dage: ons 2/12 Vandring 3 t 180 min, fre 4/12 Vandring 3 t 180 min, søn 6/12 Vandring 3 t 180 min
 - Planændringer siden sidst: 1 — se martin_signals.md
+
+### Signaler uge 49
+- Uge 49: TSS 300 af 369 (81 %) · CTL 32,3 (mål 49) · TSB −15,4
+- Vægt 7d 72,8 kg · fedt 14d 22,2 % · på plan mod glidepath (72,4)
+- HRV 7d 35 (28d 38) · hvilepuls 49 · søvn 7d 8,4 t
+- AF 1/7 · protein 3/3 3/7 · aftensult —/7
+- Styrke 3/2 · check-in —
+- Cut-tjek: warn — 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere
+- Næste uge (50, BASE): TSS-mål 480 · hårde/lange dage: ons 9/12 FaF 5 VO2 - 4 x 4 62 min, lør 12/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 13/12 FaF 1 Z2 - Langtur 4 t 240 min
+- Planændringer siden sidst: 0 — se martin_signals.md
