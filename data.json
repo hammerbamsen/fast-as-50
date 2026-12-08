@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-08 08:27",
+    "updated": "2026-12-08 09:00",
     "week": 14,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "31,0",
+      "value": "31,8",
       "unit": "",
       "sub": "Uge 50-mål 52 · BASE",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-10,3",
+      "value": "-13,9",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -52,7 +52,7 @@
       "color": "#27AE60"
     },
     "runKm": {
-      "value": "7,4",
+      "value": "12,4",
       "unit": "km",
       "sub": "Løb denne uge",
       "color": "#7A6A58"
@@ -70,9 +70,9 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "92",
+      "value": "125",
       "unit": "TSS",
-      "sub": "92 af 541 planlagt TSS",
+      "sub": "125 af 541 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
@@ -117,10 +117,18 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Uge 50, BASE meso 2/2 — hjemkomst fra Madeira med presset HRV; genopbygning og AF er det der tæller nu. {HL} Styrketræning i dag er i hus (30 min, 16 TSS). I morgen ligger FaF 5 VO2 - 4 x 4, men readiness er LOW og HRV 26,0 ms holder intensitetsgaten lukket — erstat med Z2.",
-  "coachHighlight": "Flyt FaF 5 VO2 - 4 x 4 fra onsdag — erstat med Z2 i stedet. HRV er 26,0 og kroppen er ikke klar til hårdt.",
+  "coachSpeech": "Uge 50, BASE meso 2/2 — hjemme fra Madeira, kroppen er presset, og onsdag VO2-pas kræver beslutning nu. {HL} Begge dagens pas er udført: Funchal Løb (26 min, TSS 33) og Styrketræning (30 min, TSS 16) — begge ekstra. Onsdag ligger et hårdt VO2-cykel-pas (62 min), men readiness er LOW og TSB er -13,9.",
+  "coachHighlight": "Flyt eller drop onsdagens VO2-pas (FaF 5 VO2 - 4×4, 62 min) — kør i stedet en let Z2-tur eller hvil helt.",
   "weekFocus": "AF resten af ugen — søvn og restitution før onsdag",
   "today": [
+    {
+      "discipline": "run",
+      "title": "Funchal Løb",
+      "duration": "",
+      "zone": "–",
+      "desc": "",
+      "completed": true
+    },
     {
       "discipline": "strength",
       "title": "Styrketræning",
@@ -172,6 +180,17 @@
       "actual_tss": 20,
       "actual_mins": 145,
       "actual_distance_m": 9183.28
+    },
+    {
+      "day": "Tir",
+      "disc": "run",
+      "label": "Funchal Løb",
+      "done": true,
+      "extra": true,
+      "actual_tss": 33,
+      "actual_mins": 26,
+      "actual_distance_m": 5016.55,
+      "today": true
     },
     {
       "day": "Tir",
@@ -262,7 +281,7 @@
     28.1,
     30.0,
     31.0,
-    31.0
+    31.8
   ],
   "weightHistory": [
     {
@@ -1952,7 +1971,7 @@
     },
     {
       "date": "2026-12-08",
-      "v": -10.3,
+      "v": -14.0,
       "real": true
     }
   ],
@@ -2391,6 +2410,17 @@
           "actual_tss": 20,
           "actual_mins": 145,
           "actual_distance_m": 9183.28
+        },
+        {
+          "day": "Tir",
+          "disc": "run",
+          "label": "Funchal Løb",
+          "done": true,
+          "extra": true,
+          "actual_tss": 33,
+          "actual_mins": 26,
+          "actual_distance_m": 5016.55,
+          "today": true
         },
         {
           "day": "Tir",
@@ -2844,10 +2874,10 @@
   ],
   "train_mins": {
     "strength": 59.0,
+    "run": 69.0,
     "walk": 145.0,
-    "run": 43.0,
     "planned": 717.0,
-    "actual_total": 247.0
+    "actual_total": 273.0
   },
   "fatHistory": [
     {
@@ -3185,8 +3215,8 @@
     null,
     null
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 93 af 357 · Tirsdag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50, BASE meso 2/2 — hjemkomst fra Madeira med presset HRV; genopbygning og AF er det der tæller nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrketræning i dag er i hus (30 min, 16 TSS). I morgen ligger FaF 5 VO2 - 4 x 4, men readiness er LOW og HRV 26,0 ms holder intensitetsgaten lukket — erstat med Z2.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 0,6 kg over cutplanen (forventet 72,3 kg). 5 drikkedage de seneste 7 dage bremser fremgangen — AF resten af ugen er det første skridt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>5 alkoholdage i træk (2/12–6/12) presser HRV og muskelproteinsyntese — ingen alkohol resten af ugen. Protein registreret 4 af 7 dage; hold protein-første ved hvert måltid.</p>",
-  "coachAssessmentTs": "08:27",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 93 af 357 · Tirsdag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50, BASE meso 2/2 — hjemme fra Madeira, kroppen er presset, og onsdag VO2-pas kræver beslutning nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Begge dagens pas er udført: Funchal Løb (26 min, TSS 33) og Styrketræning (30 min, TSS 16) — begge ekstra. Onsdag ligger et hårdt VO2-cykel-pas (62 min), men readiness er LOW og TSB er -13,9. Flyttes VO2-passet ikke, risikerer du at grave hullet dybere på en krop der allerede er presset.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt er 72,8 kg mod forventet 72,3 kg — 0,6 kg over plan. Ændringen den seneste måned er 0,4 kg op, hvilket er over tærsklen på 0,3 kg, så retningen er opad. Prioritér alkoholfri resten af ugen, det er den ene løftestang der virker nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>5 drikkedage i træk (2/12–6/12) under cuttet — klynger rammer HRV hårdere end spredte dage. Protein er registreret 4 ud af 7 dage; protein ved hvert måltid resten af ugen.</p>",
+  "coachAssessmentTs": "09:00",
   "commute_pairing_warnings": [],
   "warnings": [
     {
@@ -3199,13 +3229,13 @@
     {
       "type": "readiness",
       "level": "critical",
-      "message": "HRV 26,0 ms — 18% under 7-dages snit (31,7 ms). Intensitetsgaten er lukket. FaF 5 VO2 - 4 x 4 onsdag må ikke køres som planlagt.",
+      "message": "Readiness LOW: HRV 26,0 ms er 18% under 7-dages snit på 31,7 ms. Hårdt pas i morgen er uhensigtsmæssigt.",
       "action": {
-        "label": "Skift til Z2 onsdag",
+        "label": "Flyt VO2 til senere",
         "edit": {
-          "action": "swap_template",
+          "action": "move",
           "entryId": "6c9cd03c",
-          "templateId": "z2_grundtur_80"
+          "toDate": "2026-12-15"
         }
       },
       "source": "ai"
@@ -3218,7 +3248,7 @@
       "source": "rule"
     }
   ],
-  "tsb": -10.3,
+  "tsb": -13.9,
   "swimHistory": [
     {
       "week": 1,
@@ -3307,7 +3337,7 @@
   ],
   "coachAssessmentLastActId": "i219796058",
   "weekFocusWeek": 14,
-  "coachAssessmentPlanAtGen": "Styrketræning",
+  "coachAssessmentPlanAtGen": "Funchal Løb",
   "weightGoal": 69.5,
   "bodyFatGoal": 19,
   "weightMovingAvg7": [
@@ -3559,8 +3589,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-08T07:28:01.935452",
-  "coachAssessmentTsFull": "2026-12-08T07:28:01",
+  "credentialsCheckedTs": "2026-12-08T08:00:37.403144",
+  "coachAssessmentTsFull": "2026-12-08T08:00:37",
   "coachAssessmentWeightAtGen": 72.8,
   "coachAssessmentAfAtGen": 0,
   "event_structure_warnings": [],
@@ -3660,7 +3690,7 @@
     "11": 226,
     "12": 305,
     "13": 300,
-    "14": 92
+    "14": 125
   },
   "racesUpcoming": [
     {
@@ -5120,7 +5150,7 @@
         "mesoWeek": "2/2",
         "ctlTarget": 52,
         "tssTarget": 480,
-        "tssActual": 92,
+        "tssActual": 125,
         "purpose": "Hjem fra Madeira tir 8/12. Langtur 4 t søn, Lang Z2 2 t lør. Fartlek 5 min Z5 ons i stedet for VO2 4×4 — aerob kapacitet er nr. 3 i Preparation.",
         "note": null,
         "quota": {
@@ -5135,7 +5165,20 @@
           "FaF 5 VO2 - 4 x 4",
           "FaF 1 Z2 - Lang Z2 2 t"
         ],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "low_readiness",
+            "text": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
+            "historic": false
+          },
+          {
+            "level": "HARD",
+            "rule": "tsb_floor",
+            "text": "TSB -25.5 i uge 50 under gulv -25 (readiness low)",
+            "historic": false
+          }
+        ],
         "races": [],
         "travel": "Madeira med Eva",
         "isCurrent": true,
@@ -9181,6 +9224,24 @@
             "entries": [
               {
                 "id": null,
+                "name": "Funchal Løb",
+                "type": null,
+                "disc": "run",
+                "mins": 26,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": true,
+                "actualMins": 26,
+                "actualTss": 33,
+                "note": null,
+                "isKey": false,
+                "extra": true
+              },
+              {
+                "id": null,
                 "name": "Styrketræning",
                 "type": null,
                 "disc": "strength",
@@ -10150,7 +10211,7 @@
           "week": 14,
           "programId": "tds-2027",
           "start": "2026-12-07",
-          "ctl": 31.0
+          "ctl": 31.8
         }
       ],
       "projection": [
@@ -10660,40 +10721,44 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-08T07:28:01Z",
-    "inputsHash": "6c39f45319b5ec19646478536ebde1eaf54d3a5f",
+    "generatedAt": "2026-12-08T08:00:37Z",
+    "inputsHash": "b3ed1b5986316e982bb0ec00e9c61874442b3580",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Flyt FaF 5 VO2 - 4 x 4 fra onsdag — erstat med Z2 i stedet. HRV er 26,0 og kroppen er ikke klar til hårdt.",
-      "why": "Readiness er LOW og HRV 26,0 ms er 18% under 7-dages snit. Intensitet er låst — kør Z2 i stedet for VO2."
+      "action": "Flyt eller drop onsdagens VO2-pas (FaF 5 VO2 - 4×4, 62 min) — kør i stedet en let Z2-tur eller hvil helt.",
+      "why": "HRV er 26,0 ms, 18% under 7-dages snit, og readiness er LOW. Et hårdt pas i morgen forværrer hullet, det reparerer det ikke."
     },
     "training": {
-      "text": "Styrketræning i dag er i hus (30 min, 16 TSS). I morgen ligger FaF 5 VO2 - 4 x 4, men readiness er LOW og HRV 26,0 ms holder intensitetsgaten lukket — erstat med Z2.",
+      "text": "Begge dagens pas er udført: Funchal Løb (26 min, TSS 33) og Styrketræning (30 min, TSS 16) — begge ekstra. Onsdag ligger et hårdt VO2-cykel-pas (62 min), men readiness er LOW og TSB er -13,9. Flyttes VO2-passet ikke, risikerer du at grave hullet dybere på en krop der allerede er presset.",
       "refs": [
+        26.0,
+        33.0,
         30.0,
         16.0,
-        26.0
+        62.0,
+        13.9
       ]
     },
     "body": {
-      "text": "7-dages snit er 0,6 kg over cutplanen (forventet 72,3 kg). 5 drikkedage de seneste 7 dage bremser fremgangen — AF resten af ugen er det første skridt.",
+      "text": "7-dages snit for vægt er 72,8 kg mod forventet 72,3 kg — 0,6 kg over plan. Ændringen den seneste måned er 0,4 kg op, hvilket er over tærsklen på 0,3 kg, så retningen er opad. Prioritér alkoholfri resten af ugen, det er den ene løftestang der virker nu.",
       "refs": [
         72.8,
         72.3,
         0.6,
-        5.0
+        0.4,
+        0.3
       ]
     },
     "habits": {
-      "text": "5 alkoholdage i træk (2/12–6/12) presser HRV og muskelproteinsyntese — ingen alkohol resten af ugen. Protein registreret 4 af 7 dage; hold protein-første ved hvert måltid.",
+      "text": "5 drikkedage i træk (2/12–6/12) under cuttet — klynger rammer HRV hårdere end spredte dage. Protein er registreret 4 ud af 7 dage; protein ved hvert måltid resten af ugen.",
       "refs": [
         5.0,
         4.0,
         7.0
       ]
     },
-    "bigPicture": "Uge 50, BASE meso 2/2 — hjemkomst fra Madeira med presset HRV; genopbygning og AF er det der tæller nu.",
+    "bigPicture": "Uge 50, BASE meso 2/2 — hjemme fra Madeira, kroppen er presset, og onsdag VO2-pas kræver beslutning nu.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
@@ -10707,13 +10772,13 @@
       {
         "type": "readiness",
         "level": "act",
-        "message": "HRV 26,0 ms — 18% under 7-dages snit (31,7 ms). Intensitetsgaten er lukket. FaF 5 VO2 - 4 x 4 onsdag må ikke køres som planlagt.",
+        "message": "Readiness LOW: HRV 26,0 ms er 18% under 7-dages snit på 31,7 ms. Hårdt pas i morgen er uhensigtsmæssigt.",
         "action": {
-          "label": "Skift til Z2 onsdag",
+          "label": "Flyt VO2 til senere",
           "edit": {
-            "action": "swap_template",
+            "action": "move",
             "entryId": "6c9cd03c",
-            "templateId": "z2_grundtur_80"
+            "toDate": "2026-12-15"
           }
         },
         "source": "ai"
@@ -11312,14 +11377,14 @@
     }
   },
   "weekTss": {
-    "actual": 92,
+    "actual": 125,
     "planned": 541
   },
   "martinMail": {
     "week": 14,
     "isoWeek": 50,
     "lines": [
-      "Uge 50: TSS 92 af 541 (17 %) · CTL 31,0 (mål 52) · TSB −10,3",
+      "Uge 50: TSS 125 af 541 (23 %) · CTL 31,8 (mål 52) · TSB −13,9",
       "Vægt 7d 72,8 kg · fedt 14d 22,2 % · på plan mod glidepath (72,3)",
       "HRV 7d 32 (28d 37) · hvilepuls 49 · søvn 7d 7,5 t",
       "AF 0/7 · protein 3/3 4/7 · aftensult —/7",
@@ -11328,7 +11393,7 @@
       "Næste uge (51, BASE+): TSS-mål 500 · hårde/lange dage: tir 15/12 FaF 5 VO2 - 10 x 1 53 min, fre 18/12 FaF 4 Tær - 2 x 20 79 min, lør 19/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 20/12 FaF 6 Bjerg - TdS 2 x 45 træning 134 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-08T07:27:43Z"
+    "generatedAt": "2026-12-08T08:00:16Z"
   },
   "proposals": [],
   "ftp": {
@@ -11446,8 +11511,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-08",
-    "ctl": 31.0,
-    "atl": 41.3
+    "ctl": 31.8,
+    "atl": 45.7
   },
   "vo2": {
     "weeks": [
