@@ -1,0 +1,143 @@
+{
+  "id": "2026-12-08-ons-fri-flyt-til-tor",
+  "createdAt": "2026-12-08T13:30:00Z",
+  "createdBy": "claude-chat",
+  "title": "Uge 14: onsdag fri, VO2 4x4 og Styrke B flyttet til torsdag",
+  "note": "Kennet er hjem fra Madeira tir 8/12 og har ingen tid til traening ons 9/12. Onsdagens to pas flyttes samlet til tor 10/12, hvor de erstatter Z2 Grundtur 80. Han valgte selv torsdag frem for fredag til styrken, saa haarde dage holdes haarde og fredagens svoemning staar alene. Ugemaalene (CTL 52 / TSS 480) roeres ikke: det tabte Z2-pas skal vises som et tabt pas, ikke skrives ind i maalet.",
+  "summary": [
+    "ons 9/12: fri — VO2 4x4 og Styrke B fjernet",
+    "tor 10/12: VO2 4x4 + Styrke B erstatter Z2 Grundtur 80 (ugens eneste haarde pas)",
+    "fre 11/12 svoem, loer 12/12 og soen 13/12 uaendret",
+    "Ugetekst rettet: stod 'Fartlek 5 min Z5 ons' men dagen havde VO2 4x4",
+    "Naeste haarde pas tir 15/12 — 5 dage efter, 72-timers reglen holder"
+  ],
+  "status": "pending",
+  "changes": [
+    {
+      "action": "set_day",
+      "date": "2026-12-09",
+      "entries": [
+        {
+          "workout": null,
+          "note": "Fri — ingen tid (hjem fra Madeira dagen foer). VO2 4x4 og Styrke B flyttet til tor 10/12."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2026-12-10",
+      "entries": [
+        {
+          "libraryId": "vo2_4x4",
+          "workout": {
+            "name": "FaF 5 VO2 - 4 x 4",
+            "type": "Ride",
+            "moving_time": 3720,
+            "description": "- Varm-op 12m ramp 45-72% FTP\n\n3x \n- Aktivering 1m 90% FTP\n- Pause 1m 55% FTP\n\n- Let 4m 58% FTP\n\n4x 4 x 4 min @ 110% — jævnt fra sekund et, ikke sprint ud\n- 4 min 4m 110% FTP\n- Pause 4m 50% FTP\n\n- Cool-down 8m ramp 60-40% FTP\n\nFORMÅL: Klassikeren. Mentalt lettere at styre end 30/15 og lige så veldokumenteret. Brug den når du ikke orker at tælle sekunder.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 72,
+                    "units": "%ftp"
+                  },
+                  "duration": 720,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "reps": 3,
+                  "text": "3x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 90,
+                        "end": 90,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Aktivering 90% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 55,
+                        "end": 55,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 55% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 58,
+                    "end": 58,
+                    "units": "%ftp"
+                  },
+                  "duration": 240,
+                  "text": "Let 58% FTP"
+                },
+                {
+                  "reps": 4,
+                  "text": "4 x 4 min @ 110% — jævnt fra sekund et, ikke sprint ud",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 110,
+                        "end": 110,
+                        "units": "%ftp"
+                      },
+                      "duration": 240,
+                      "text": "4 min 110% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 50,
+                        "end": 50,
+                        "units": "%ftp"
+                      },
+                      "duration": 240,
+                      "text": "Pause 50% FTP"
+                    }
+                  ]
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 60,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 480,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Flyttet fra ons 9/12 (ingen tid). Ugens eneste haarde pas. Kun hvis HRV er i normalomraadet og hvilepulsen normal i morges — ellers Z2 Rolig 60. Koer i ERG."
+        },
+        {
+          "note": "Styrke 3x/uge. Flyttet fra ons 9/12.",
+          "templateId": "styrke-fs4-b-3r",
+          "workout": {
+            "description": "- Opvarmning 10m freeride\n\n3x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride",
+            "moving_time": 2700,
+            "name": "Styrke B · Functional 4 · 3 runder",
+            "type": "WeightTraining"
+          }
+        }
+      ]
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 14,
+      "purpose": "Hjem fra Madeira tir 8/12, ons 9/12 fri (ingen tid). VO2 4x4 + Styrke B tor 10/12 — ugens eneste haarde pas, og kun hvis HRV er normal. Lang Z2 2 t loer, Langtur 4 t soen.",
+      "mirrorNumbers": false
+    }
+  ]
+}
