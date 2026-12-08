@@ -316,3 +316,7 @@
 - Cut-tjek: warn — 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere
 - Næste uge (50, BASE): TSS-mål 480 · hårde/lange dage: ons 9/12 FaF 5 VO2 - 4 x 4 62 min, lør 12/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 13/12 FaF 1 Z2 - Langtur 4 t 240 min
 - Planændringer siden sidst: 0 — se martin_signals.md
+
+### Planændring 08/12 15:24
+- **onsdag 2026-12-09** (uge 14, apply_proposal): FaF 5 VO2 - 4 x 4 (62 min) [hårdt]; Styrke B · Functional 4 · 3 runder (45 min) → hviledag
+- **torsdag 2026-12-10** (uge 14, apply_proposal): FaF 1 Z2 - Grundtur 80 (80 min) → FaF 5 VO2 - 4 x 4 (62 min) [hårdt]; Styrke B · Functional 4 · 3 runder (45 min)
