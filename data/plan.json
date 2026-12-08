@@ -398,7 +398,7 @@
           "tssTarget": 480,
           "location": "Gentofte",
           "wkgTarget": 3.6,
-          "purpose": "Hjem fra Madeira tir 8/12. Langtur 4 t søn, Lang Z2 2 t lør. Fartlek 5 min Z5 ons i stedet for VO2 4×4 — aerob kapacitet er nr. 3 i Preparation.",
+          "purpose": "Hjem fra Madeira tir 8/12, ons 9/12 fri (ingen tid). VO2 4x4 + Styrke B tor 10/12 — ugens eneste haarde pas, og kun hvis HRV er normal. Lang Z2 2 t loer, Langtur 4 t soen.",
           "quota": {
             "haard": 1,
             "moderat": 2
@@ -10419,7 +10419,17 @@
           "date": "2026-12-09",
           "entries": [
             {
-              "id": "6c9cd03c",
+              "id": "39912bf5",
+              "workout": null,
+              "note": "Fri — ingen tid (hjem fra Madeira dagen foer). VO2 4x4 og Styrke B flyttet til tor 10/12."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "entries": [
+            {
+              "id": "54e3f319",
               "libraryId": "vo2_4x4",
               "workout": {
                 "name": "FaF 5 VO2 - 4 x 4",
@@ -10510,11 +10520,11 @@
                   ]
                 }
               },
-              "note": "Kun hvis uge 49 gik godt (HRV i normalområdet, frisk dagen efter intro-passet). Ellers: Z2 Rolig 60. Ugens eneste hårde pas. Erstatter Sa Calobra Video (Zwift Plus opsagt). Kør i ERG."
+              "note": "Flyttet fra ons 9/12 (ingen tid). Ugens eneste haarde pas. Kun hvis HRV er i normalomraadet og hvilepulsen normal i morges — ellers Z2 Rolig 60. Koer i ERG."
             },
             {
-              "id": "819cd166",
-              "note": "Styrke 3×/uge.",
+              "id": "34c46afa",
+              "note": "Styrke 3x/uge. Flyttet fra ons 9/12.",
               "templateId": "styrke-fs4-b-3r",
               "workout": {
                 "description": "- Opvarmning 10m freeride\n\n3x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride",
@@ -10522,94 +10532,6 @@
                 "name": "Styrke B · Functional 4 · 3 runder",
                 "type": "WeightTraining"
               }
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "entries": [
-            {
-              "id": "d500b831",
-              "libraryId": "z2_grundtur_80",
-              "workout": {
-                "name": "FaF 1 Z2 - Grundtur 80",
-                "type": "Ride",
-                "moving_time": 4800,
-                "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
-                "workout_doc": {
-                  "steps": [
-                    {
-                      "ramp": true,
-                      "power": {
-                        "start": 45,
-                        "end": 62,
-                        "units": "%ftp"
-                      },
-                      "duration": 600,
-                      "warmup": true,
-                      "text": "Varm-op"
-                    },
-                    {
-                      "power": {
-                        "start": 66,
-                        "end": 66,
-                        "units": "%ftp"
-                      },
-                      "duration": 1500,
-                      "text": "Zone 2 66% FTP"
-                    },
-                    {
-                      "power": {
-                        "start": 70,
-                        "end": 70,
-                        "units": "%ftp"
-                      },
-                      "duration": 300,
-                      "text": "Kadence 100 70% FTP",
-                      "cadence": {
-                        "start": 100,
-                        "end": 100,
-                        "units": "rpm"
-                      }
-                    },
-                    {
-                      "power": {
-                        "start": 66,
-                        "end": 66,
-                        "units": "%ftp"
-                      },
-                      "duration": 1500,
-                      "text": "Zone 2 66% FTP"
-                    },
-                    {
-                      "power": {
-                        "start": 70,
-                        "end": 70,
-                        "units": "%ftp"
-                      },
-                      "duration": 300,
-                      "text": "Kadence 100 70% FTP",
-                      "cadence": {
-                        "start": 100,
-                        "end": 100,
-                        "units": "rpm"
-                      }
-                    },
-                    {
-                      "ramp": true,
-                      "power": {
-                        "start": 62,
-                        "end": 40,
-                        "units": "%ftp"
-                      },
-                      "duration": 600,
-                      "cooldown": true,
-                      "text": "Cool-down"
-                    }
-                  ]
-                }
-              },
-              "note": "Z2 grundtur."
             }
           ]
         },
@@ -13413,7 +13335,7 @@
         "tssTarget": 480,
         "location": "Gentofte",
         "wkgTarget": 3.6,
-        "purpose": "Hjem fra Madeira tir 8/12. Langtur 4 t søn, Lang Z2 2 t lør. Fartlek 5 min Z5 ons i stedet for VO2 4×4 — aerob kapacitet er nr. 3 i Preparation.",
+        "purpose": "Hjem fra Madeira tir 8/12, ons 9/12 fri (ingen tid). VO2 4x4 + Styrke B tor 10/12 — ugens eneste haarde pas, og kun hvis HRV er normal. Lang Z2 2 t loer, Langtur 4 t soen.",
         "quota": {
           "haard": 1,
           "moderat": 2
