@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-08 09:00",
+    "updated": "2026-12-08 09:01",
     "week": 14,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Uge 50, BASE meso 2/2 — hjemme fra Madeira, kroppen er presset, og onsdag VO2-pas kræver beslutning nu. {HL} Begge dagens pas er udført: Funchal Løb (26 min, TSS 33) og Styrketræning (30 min, TSS 16) — begge ekstra. Onsdag ligger et hårdt VO2-cykel-pas (62 min), men readiness er LOW og TSB er -13,9.",
-  "coachHighlight": "Flyt eller drop onsdagens VO2-pas (FaF 5 VO2 - 4×4, 62 min) — kør i stedet en let Z2-tur eller hvil helt.",
+  "coachSpeech": "Tirsdag — uge 50. {HL} Fokus: 125 af 541 TSS er i hus — 7 sessioner tilbage, heriblandt FaF 5 VO2 - 4 x 4, Styrke B · Functional 4 · 3 runder. Vægt på 72,8 kg (målt 1/12) — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 0 AF-dage i 2 afsluttede dage — 6 mangler i 5 dage tilbage. Hård uge — men det er sådan formen bygges. Hold ved.  \"Det er ikke om at have tid. Det er om at tage den.\"",
+  "coachHighlight": "Søvn på 7,5 timer er solid",
   "weekFocus": "AF resten af ugen — søvn og restitution før onsdag",
   "today": [
     {
@@ -3220,32 +3220,19 @@
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "alcohol_cluster",
-      "level": "critical",
-      "message": "5 drikkedage i træk 2/12–6/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
-      "type": "readiness",
-      "level": "critical",
-      "message": "Readiness LOW: HRV 26,0 ms er 18% under 7-dages snit på 31,7 ms. Hårdt pas i morgen er uhensigtsmæssigt.",
-      "action": {
-        "label": "Flyt VO2 til senere",
-        "edit": {
-          "action": "move",
-          "entryId": "6c9cd03c",
-          "toDate": "2026-12-15"
-        }
-      },
-      "source": "ai"
-    },
-    {
       "type": "hrv",
       "level": "warn",
-      "message": "HRV 26,0 ms — 18% under 7d-snit (31,7 ms). Kroppen er presset.",
-      "action": null,
-      "source": "rule"
+      "message": "HRV 26,0 ms — 18% under 7d-snit (31,7 ms). Kroppen er presset."
+    },
+    {
+      "type": "cut",
+      "level": "warn",
+      "message": "Cut-tjek: 5 drikkedage på 7 dage · 5 i træk under cuttet — AF resten af ugen før du skærer mere"
+    },
+    {
+      "type": "alcohol_cluster",
+      "level": "critical",
+      "message": "5 drikkedage i træk 2/12–6/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -13.9,
@@ -3589,7 +3576,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-08T08:00:37.403144",
+  "credentialsCheckedTs": "2026-12-08T08:01:04.792921",
   "coachAssessmentTsFull": "2026-12-08T08:00:37",
   "coachAssessmentWeightAtGen": 72.8,
   "coachAssessmentAfAtGen": 0,
@@ -11393,7 +11380,7 @@
       "Næste uge (51, BASE+): TSS-mål 500 · hårde/lange dage: tir 15/12 FaF 5 VO2 - 10 x 1 53 min, fre 18/12 FaF 4 Tær - 2 x 20 79 min, lør 19/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 20/12 FaF 6 Bjerg - TdS 2 x 45 træning 134 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-08T08:00:16Z"
+    "generatedAt": "2026-12-08T08:01:04Z"
   },
   "proposals": [],
   "ftp": {
