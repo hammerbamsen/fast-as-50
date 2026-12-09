@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T02:00:31Z",
+ "generated": "2026-12-09T07:05:13Z",
  "kennet": {
   "programId": "tds-2027",
   "seed": {
@@ -1415,22 +1415,7 @@
     "week": 14,
     "projEndCtl": 37.2,
     "deviation": -14.8,
-    "flags": [
-     {
-      "week": 14,
-      "rule": "low_readiness",
-      "level": "WARN",
-      "msg": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
-      "historic": false
-     },
-     {
-      "week": 14,
-      "rule": "tsb_floor",
-      "level": "HARD",
-      "msg": "TSB -28.8 i uge 50 under gulv -25 (readiness low)",
-      "historic": false
-     }
-    ]
+    "flags": []
    },
    {
     "week": 15,
@@ -1688,20 +1673,6 @@
     "historic": true
    },
    {
-    "week": 14,
-    "rule": "low_readiness",
-    "level": "WARN",
-    "msg": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
-    "historic": false
-   },
-   {
-    "week": 14,
-    "rule": "tsb_floor",
-    "level": "HARD",
-    "msg": "TSB -28.8 i uge 50 under gulv -25 (readiness low)",
-    "historic": false
-   },
-   {
     "week": 15,
     "rule": "ctl_ramp",
     "level": "WARN",
@@ -1731,7 +1702,7 @@
    "suggestion": null,
    "phase_guard": null
   },
-  "readiness": "LOW"
+  "readiness": "HIGH"
  },
- "inputsHash": "b209e80478465578"
+ "inputsHash": "891ba00e21e9be51"
 }
