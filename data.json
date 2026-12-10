@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-10 07:44",
+    "updated": "2026-12-10 09:00",
     "week": 14,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "31,5",
+      "value": "31,7",
       "unit": "",
       "sub": "Uge 50-mål 52 · BASE",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-15,7",
+      "value": "-16,3",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -70,16 +70,16 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "146",
+      "value": "199",
       "unit": "TSS",
-      "sub": "146 af 481 planlagt TSS",
+      "sub": "199 af 481 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
-      "value": "0,0",
+      "value": "31,7",
       "unit": "km",
       "sub": "Cykel denne uge",
-      "color": "#7A6A58"
+      "color": "#C0392B"
     },
     "swimM": {
       "value": "0",
@@ -100,10 +100,10 @@
       "color": "#E67E22"
     },
     "vo2": {
-      "value": "0",
+      "value": "4",
       "unit": "min",
       "sub": "mål 4 min · 0 pas",
-      "color": "#7F8C8D"
+      "color": "#27AE60"
     },
     "protein": {
       "value": "4",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Uge 50, BASE meso 2/2 — ugens eneste hårde pas venter i dag, og readiness er HIGH. Det er det der tæller. {HL} Styrke B er i hus (34 min, 14 TSS). VO2-passet (62 min) ligger tilbage i dag — HRV på 40,0 er over dit 42-dages snit på 38,6, og hvilepuls på 47 er normal. Grønt lys for ERG-passet.",
-  "coachHighlight": "Kør FaF 5 VO2 - 4 x 4, 62 min i ERG — det er ugens eneste hårde pas og HRV (40,0) er i normalområdet i dag.",
+  "coachSpeech": "Uge 50, BASE meso 2/2 — ugens eneste hårde pas er i hus; resten af ugen er genopbygning og volumen. {HL} VO2 4x4 på cyklen (ERG, 63 min, TSS 53) og Styrke B (34 min, TSS 14) er begge i hus — godt gennemført. CTL er 31,7 mod mål på 52,0; det er ventet i genopbygningsfasen, og ramprate på 0,7 er fin.",
+  "coachHighlight": "Spis et måltid med protein som det første du gør efter træning — og drik ingen alkohol i aften.",
   "weekFocus": "AF resten af ugen — søvn og restitution før onsdag",
   "today": [
     {
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     },
     {
       "discipline": "strength",
@@ -215,11 +215,18 @@
       "day": "Tor",
       "disc": "bike",
       "label": "FaF 5 VO2 - 4 x 4",
-      "done": false,
+      "done": true,
       "planned_tss": 47,
       "planned_mins": 62,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 113,
+      "actual_tss": 53,
+      "actual_name": "FaF 5 VO2 - 4 x 4",
+      "actual_mins": 63,
+      "actual_distance_m": 31667.68,
+      "intervals_compliance": 112.8
     },
     {
       "day": "Tor",
@@ -288,7 +295,7 @@
     28.1,
     30.0,
     31.0,
-    31.5
+    31.7
   ],
   "weightHistory": [
     {
@@ -1978,7 +1985,7 @@
     },
     {
       "date": "2026-12-10",
-      "v": -15.6,
+      "v": -16.3,
       "real": true
     }
   ],
@@ -2453,11 +2460,18 @@
           "day": "Tor",
           "disc": "bike",
           "label": "FaF 5 VO2 - 4 x 4",
-          "done": false,
+          "done": true,
           "planned_tss": 47,
           "planned_mins": 62,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 113,
+          "actual_tss": 53,
+          "actual_name": "FaF 5 VO2 - 4 x 4",
+          "actual_mins": 63,
+          "actual_distance_m": 31667.68,
+          "intervals_compliance": 112.8
         },
         {
           "day": "Tor",
@@ -2888,11 +2902,12 @@
     }
   ],
   "train_mins": {
+    "bike": 63.0,
     "strength": 93.0,
     "walk": 198.0,
     "run": 69.0,
     "planned": 637.0,
-    "actual_total": 360.0
+    "actual_total": 423.0
   },
   "fatHistory": [
     {
@@ -3230,8 +3245,8 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 95 af 357 · Torsdag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50, BASE meso 2/2 — ugens eneste hårde pas venter i dag, og readiness er HIGH. Det er det der tæller.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrke B er i hus (34 min, 14 TSS). VO2-passet (62 min) ligger tilbage i dag — HRV på 40,0 er over dit 42-dages snit på 38,6, og hvilepuls på 47 er normal. Grønt lys for ERG-passet. Ugens TSS er på 30 % af målet — de resterende pas fredag–søndag bygger resten op.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit på 72,8 kg er 0,7 kg over planens 72,2 kg. Raten de seneste 4 uger er 0,01 kg/uge mod målet 0,35 kg/uge — cuttet bevæger sig næsten ikke fremad.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>4 drikkedage på 7 dage — 4 i træk — er direkte årsag til den stillestående cut-rate. AF resten af ugen er ikke forhandlingsbart nu. Protein dækket 4 af 7 dage — sørg for protein ved hvert måltid i dag.</p>",
-  "coachAssessmentTs": "07:44",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 95 af 357 · Torsdag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50, BASE meso 2/2 — ugens eneste hårde pas er i hus; resten af ugen er genopbygning og volumen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>VO2 4x4 på cyklen (ERG, 63 min, TSS 53) og Styrke B (34 min, TSS 14) er begge i hus — godt gennemført. CTL er 31,7 mod mål på 52,0; det er ventet i genopbygningsfasen, og ramprate på 0,7 er fin.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snittet for vægt er 0,7 kg over cutplanen (72,8 kg mod forventet 72,2 kg). Fedtprocent er stabil — ændringen den seneste måned er under tærsklen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>4 alkoholdage på 7 dage — ingen dage med 3+ genstande, men 4 i træk presser HRV og proteinoptagelsen. AF-tæller er 0 af 6 denne uge; protein ramt 4 af 7 dage.</p>",
+  "coachAssessmentTs": "09:00",
   "commute_pairing_warnings": [],
   "warnings": [
     {
@@ -3249,7 +3264,7 @@
       "source": "rule"
     }
   ],
-  "tsb": -15.7,
+  "tsb": -16.3,
   "swimHistory": [
     {
       "week": 1,
@@ -3336,7 +3351,7 @@
       "cumulative": 3500.0
     }
   ],
-  "coachAssessmentLastActId": "i220709349",
+  "coachAssessmentLastActId": "i220732157",
   "weekFocusWeek": 14,
   "coachAssessmentPlanAtGen": "FaF 5 VO2 - 4 x 4",
   "weightGoal": 69.5,
@@ -3590,8 +3605,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-10T06:45:16.238753",
-  "coachAssessmentTsFull": "2026-12-10T06:45:16",
+  "credentialsCheckedTs": "2026-12-10T08:00:51.231169",
+  "coachAssessmentTsFull": "2026-12-10T08:00:51",
   "coachAssessmentWeightAtGen": 73.6,
   "coachAssessmentAfAtGen": 0,
   "event_structure_warnings": [],
@@ -3691,7 +3706,7 @@
     "11": 226,
     "12": 305,
     "13": 300,
-    "14": 146
+    "14": 199
   },
   "racesUpcoming": [
     {
@@ -5150,7 +5165,7 @@
         "mesoWeek": "2/2",
         "ctlTarget": 52,
         "tssTarget": 480,
-        "tssActual": 146,
+        "tssActual": 199,
         "purpose": "Hjem fra Madeira tir 8/12, ons 9/12 fri (ingen tid). VO2 4x4 + Styrke B tor 10/12 — ugens eneste haarde pas, og kun hvis HRV er normal. Lang Z2 2 t loer, Langtur 4 t soen.",
         "note": null,
         "quota": {
@@ -9291,14 +9306,15 @@
                 "erg": true,
                 "purpose": "Klassikeren. Mentalt lettere at styre end 30/15 og lige så veldokumenteret. Brug den når du ikke orker at tælle sekunder.",
                 "zwiftName": "FaF 5 VO2 - 4 x 4",
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 63,
+                "actualTss": 53,
                 "note": "Flyttet fra ons 9/12 (ingen tid). Ugens eneste haarde pas. Kun hvis HRV er i normalomraadet og hvilepulsen normal i morges — ellers Z2 Rolig 60. Koer i ERG.",
                 "isKey": true,
                 "optional": false,
                 "start": "07:30",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               },
               {
                 "id": "34c46afa",
@@ -10196,7 +10212,7 @@
           "week": 14,
           "programId": "tds-2027",
           "start": "2026-12-07",
-          "ctl": 31.5
+          "ctl": 31.7
         }
       ],
       "projection": [
@@ -10698,46 +10714,46 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-10T06:45:16Z",
-    "inputsHash": "7bbac9e2b32d2dc4c366a28a725437bbcc7a21f4",
+    "generatedAt": "2026-12-10T08:00:51Z",
+    "inputsHash": "6608a0991bcf18e5a6de97595cb26fca9ddd77eb",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Kør FaF 5 VO2 - 4 x 4, 62 min i ERG — det er ugens eneste hårde pas og HRV (40,0) er i normalområdet i dag.",
-      "why": "Kvoten for hårde pas er brugt efter dette — og passen ligger med god spacing til næste hårde pas mandag."
+      "action": "Spis et måltid med protein som det første du gør efter træning — og drik ingen alkohol i aften.",
+      "why": "7-dages snittet er 0,7 kg over cutplanen, og 4 drikkedage i træk bremser den rate du har brug for."
     },
     "training": {
-      "text": "Styrke B er i hus (34 min, 14 TSS). VO2-passet (62 min) ligger tilbage i dag — HRV på 40,0 er over dit 42-dages snit på 38,6, og hvilepuls på 47 er normal. Grønt lys for ERG-passet. Ugens TSS er på 30 % af målet — de resterende pas fredag–søndag bygger resten op.",
+      "text": "VO2 4x4 på cyklen (ERG, 63 min, TSS 53) og Styrke B (34 min, TSS 14) er begge i hus — godt gennemført. CTL er 31,7 mod mål på 52,0; det er ventet i genopbygningsfasen, og ramprate på 0,7 er fin.",
       "refs": [
+        63.0,
+        53.0,
         34.0,
         14.0,
-        62.0,
-        40.0,
-        38.6,
-        47.0,
-        30.0
+        31.7,
+        52.0,
+        0.7
       ]
     },
     "body": {
-      "text": "7-dages snit på 72,8 kg er 0,7 kg over planens 72,2 kg. Raten de seneste 4 uger er 0,01 kg/uge mod målet 0,35 kg/uge — cuttet bevæger sig næsten ikke fremad.",
+      "text": "7-dages snittet for vægt er 0,7 kg over cutplanen (72,8 kg mod forventet 72,2 kg). Fedtprocent er stabil — ændringen den seneste måned er under tærsklen.",
       "refs": [
         72.8,
         72.2,
-        0.7,
-        0.01,
-        0.35
+        0.7
       ]
     },
     "habits": {
-      "text": "4 drikkedage på 7 dage — 4 i træk — er direkte årsag til den stillestående cut-rate. AF resten af ugen er ikke forhandlingsbart nu. Protein dækket 4 af 7 dage — sørg for protein ved hvert måltid i dag.",
+      "text": "4 alkoholdage på 7 dage — ingen dage med 3+ genstande, men 4 i træk presser HRV og proteinoptagelsen. AF-tæller er 0 af 6 denne uge; protein ramt 4 af 7 dage.",
       "refs": [
         4.0,
         7.0,
+        0.0,
+        6.0,
         4.0,
-        4.0
+        7.0
       ]
     },
-    "bigPicture": "Uge 50, BASE meso 2/2 — ugens eneste hårde pas venter i dag, og readiness er HIGH. Det er det der tæller.",
+    "bigPicture": "Uge 50, BASE meso 2/2 — ugens eneste hårde pas er i hus; resten af ugen er genopbygning og volumen.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
@@ -11342,14 +11358,14 @@
     }
   },
   "weekTss": {
-    "actual": 146,
+    "actual": 199,
     "planned": 481
   },
   "martinMail": {
     "week": 14,
     "isoWeek": 50,
     "lines": [
-      "Uge 50: TSS 146 af 481 (30 %) · CTL 31,5 (mål 52) · TSB −15,7",
+      "Uge 50: TSS 199 af 481 (41 %) · CTL 31,7 (mål 52) · TSB −16,3",
       "Vægt 7d 72,8 kg · fedt 14d 22,2 % · på plan mod glidepath (72,2)",
       "HRV 7d 36 (28d 37) · hvilepuls 47 · søvn 7d 7,4 t",
       "AF 0/7 · protein 3/3 4/7 · aftensult —/7",
@@ -11358,7 +11374,7 @@
       "Næste uge (51, BASE+): TSS-mål 500 · hårde/lange dage: tir 15/12 FaF 5 VO2 - 10 x 1 53 min, fre 18/12 FaF 4 Tær - 2 x 20 79 min, lør 19/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 20/12 FaF 6 Bjerg - TdS 2 x 45 træning 134 min",
       "Planændringer siden sidst: 1 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-10T06:44:56Z"
+    "generatedAt": "2026-12-10T08:00:33Z"
   },
   "proposals": [],
   "ftp": {
@@ -11476,8 +11492,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-10",
-    "ctl": 31.5,
-    "atl": 47.2
+    "ctl": 31.7,
+    "atl": 48.0
   },
   "vo2": {
     "weeks": [
@@ -11511,21 +11527,21 @@
       {
         "isoWeek": 50,
         "start": "2026-12-07",
-        "z5Min": 0,
+        "z5Min": 4,
         "sessions": 0,
         "target": 4,
         "phase": "Preparation",
         "blockType": "BASE"
       }
     ],
-    "z5Min": 0,
+    "z5Min": 4,
     "target": 4,
     "sessions": 0,
     "phase": "Preparation",
     "blockType": "BASE",
     "weekLate": false,
-    "color": "#7F8C8D",
-    "status": "ugen er i gang — 0 af 4 min",
+    "color": "#27AE60",
+    "status": "på måldosis",
     "minSessionMin": 4
   },
   "fixedRouteEf": {
