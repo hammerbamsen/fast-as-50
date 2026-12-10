@@ -1,22 +1,22 @@
 {
   "meta": {
-    "updated": "2026-12-09 19:59",
+    "updated": "2026-12-10 06:31",
     "week": 14,
     "totalWeeks": 51,
     "blockType": "BASE",
-    "dayName": "Onsdag",
-    "date": "9. dec",
+    "dayName": "Torsdag",
+    "date": "10. dec",
     "rhrField": "restingHR",
     "nextRace": {
       "name": "Hegnet Half",
       "date": "2027-03-07",
-      "daysTo": 88,
+      "daysTo": 87,
       "priority": "C"
     },
     "programId": "tds-2027",
     "programName": "Tour des Stations 2027",
     "phase": "Preparation",
-    "programDay": 94,
+    "programDay": 95,
     "programDays": 357,
     "isoWeek": 50
   },
@@ -24,7 +24,7 @@
     "weight": {
       "value": "72,8",
       "unit": "kg",
-      "sub": "forventet 72,3 · på plan",
+      "sub": "forventet 72,2 · på plan",
       "color": "#27AE60"
     },
     "fat": {
@@ -34,21 +34,21 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "31,2",
+      "value": "31,5",
       "unit": "",
       "sub": "Uge 50-mål 52 · BASE",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-9,2",
+      "value": "-13,8",
       "unit": "",
-      "sub": "Form · CTL−ATL, frisk >0",
-      "color": "#27AE60"
+      "sub": "Hård blok · CTL−ATL, frisk >0",
+      "color": "#E67E22"
     },
     "sleep": {
-      "value": "7,0",
+      "value": "8,5",
       "unit": "t",
-      "sub": "Snit 7d 7,3t · mål 7t",
+      "sub": "Snit 7d 7,4t · mål 7t",
       "color": "#27AE60"
     },
     "runKm": {
@@ -58,13 +58,13 @@
       "color": "#7A6A58"
     },
     "hrv": {
-      "value": "34,4",
+      "value": "35,7",
       "unit": "ms",
       "sub": "Snit 7d",
       "color": "#7A6A58"
     },
     "rhr": {
-      "value": "48",
+      "value": "47",
       "unit": "slag",
       "sub": "Hvilepuls · snit 7d",
       "color": "#7A6A58"
@@ -106,10 +106,10 @@
       "color": "#7F8C8D"
     },
     "protein": {
-      "value": "5",
+      "value": "4",
       "unit": "/7",
       "sub": "3/3-dage · 4 uger 4,2",
-      "color": "#27AE60"
+      "color": "#E67E22"
     }
   },
   "af": {
@@ -117,16 +117,24 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Onsdag — uge 50. {HL} Vægt på 73,8 kg — Vægten er 1.0 kg højere end seneste måling (2026-12-01) — sandsynligvis væske/natrium snarere end fedt, ikke et disciplinproblem. Giv den et par dage før du dømmer tallet. Fokus: 132 af 481 TSS er i hus — 6 sessioner tilbage, heriblandt FaF 5 VO2 - 4 x 4, Styrke B · Functional 4 · 3 runder. 0 AF-dage i 3 afsluttede dage — 6 mangler i 4 dage tilbage. Keep moving forward.  \"AF-dage er ikke et offer — de er en investering i morgendagens energi.\"",
-  "coachHighlight": "Søvn på 7,4 timer er solid",
+  "coachSpeech": "Uge 50, BASE meso 2/2 — back-to-back VO2 og Z2-langture bygger aerob base mod Tour des Stations 2027. {HL} HRV på 40,0 er 12 % over 7-dages snittet og hvilepuls 47 — gaten er åben for dagens VO2-pas. Husk Styrke B på 45 min bagefter. Ugens TSS er kun 27 % af målet, men de tunge pas ligger forude — det er planlagt.",
+  "coachHighlight": "Kør FaF 5 VO2 - 4 x 4 i 62 min i ERG — 4 intervaller af 4 min, mentalt lettere at styre end 30/15.",
   "weekFocus": "AF resten af ugen — søvn og restitution før onsdag",
   "today": [
     {
-      "discipline": "rest",
-      "title": "Hviledag",
+      "discipline": "bike",
+      "title": "FaF 5 VO2 - 4 x 4",
       "duration": "",
       "zone": "–",
-      "desc": "Ingen planlagt træning i dag.",
+      "desc": "",
+      "completed": false
+    },
+    {
+      "discipline": "strength",
+      "title": "Styrke B · Functional 4 · 3 runder",
+      "duration": "",
+      "zone": "–",
+      "desc": "",
       "completed": false
     }
   ],
@@ -210,7 +218,8 @@
       "done": false,
       "planned_tss": 47,
       "planned_mins": 62,
-      "planned_distance_m": null
+      "planned_distance_m": null,
+      "today": true
     },
     {
       "day": "Tor",
@@ -219,7 +228,8 @@
       "done": false,
       "planned_tss": 30,
       "planned_mins": 45,
-      "planned_distance_m": null
+      "planned_distance_m": null,
+      "today": true
     },
     {
       "day": "Fre",
@@ -272,14 +282,9 @@
     28.1,
     30.0,
     31.0,
-    31.2
+    31.5
   ],
   "weightHistory": [
-    {
-      "date": "2026-09-11",
-      "v": 72.5,
-      "real": true
-    },
     {
       "date": "2026-09-12",
       "v": 72.3,
@@ -608,14 +613,10 @@
       "date": "2026-12-09",
       "v": 73.8,
       "real": true
-    }
+    },
+    null
   ],
   "hrvHistory": [
-    {
-      "date": "2026-09-11",
-      "v": 59.0,
-      "real": true
-    },
     {
       "date": "2026-09-12",
       "v": 57.0,
@@ -1060,14 +1061,14 @@
       "date": "2026-12-09",
       "v": 47.0,
       "real": true
+    },
+    {
+      "date": "2026-12-10",
+      "v": 40.0,
+      "real": true
     }
   ],
   "sleepHistory": [
-    {
-      "date": "2026-09-11",
-      "v": 8.2,
-      "real": true
-    },
     {
       "date": "2026-09-12",
       "v": 9.5,
@@ -1512,14 +1513,14 @@
       "date": "2026-12-09",
       "v": 7.0,
       "real": true
+    },
+    {
+      "date": "2026-12-10",
+      "v": 8.5,
+      "real": true
     }
   ],
   "tsbHistory": [
-    {
-      "date": "2026-09-11",
-      "v": 5.9,
-      "real": true
-    },
     {
       "date": "2026-09-12",
       "v": 4.0,
@@ -1963,6 +1964,11 @@
     {
       "date": "2026-12-09",
       "v": -9.3,
+      "real": true
+    },
+    {
+      "date": "2026-12-10",
+      "v": -13.8,
       "real": true
     }
   ],
@@ -2440,7 +2446,8 @@
           "done": false,
           "planned_tss": 47,
           "planned_mins": 62,
-          "planned_distance_m": null
+          "planned_distance_m": null,
+          "today": true
         },
         {
           "day": "Tor",
@@ -2449,7 +2456,8 @@
           "done": false,
           "planned_tss": 30,
           "planned_mins": 45,
-          "planned_distance_m": null
+          "planned_distance_m": null,
+          "today": true
         },
         {
           "day": "Fre",
@@ -2859,7 +2867,7 @@
       "iso": 50,
       "monday": "2026-12-07",
       "done": 0,
-      "total": 3,
+      "total": 4,
       "label": "Uge 50"
     }
   ],
@@ -2871,11 +2879,6 @@
     "actual_total": 326.0
   },
   "fatHistory": [
-    {
-      "date": "2026-09-11",
-      "v": 21.4,
-      "real": true
-    },
     {
       "date": "2026-09-12",
       "v": 21.9,
@@ -3204,24 +3207,29 @@
       "date": "2026-12-09",
       "v": 22.0,
       "real": true
-    }
+    },
+    null
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 94 af 357 · Onsdag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50, BASE meso 2/2 — fri dag i dag, ugens eneste hårde pas venter torsdag.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Onsdag er fri dag — ingen planlagte pas. Ugen er i gang med 2 gennemførte pas (løb Z2 og Styrke A mandag). TSB er -9,2, godt over gulvet. Morgendagens VO2-pas er ugens eneste hårde — HRV er 47,0 i dag, så gaten er åben.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt ligger 0,6 kg over planens forventning på 72,3 kg. Fedtprocent er stabil — ændringen den seneste måned er under tærsklen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>5 drikkedage på 7 dage — ingen dage med 3+ genstande, men hyppigheden bremser cuttet og rammer HRV. Protein er registreret 5 af 7 dage; søvn 7,0 timer i nat, lige på målet.</p>",
-  "coachAssessmentTs": "15:40",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 95 af 357 · Torsdag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50, BASE meso 2/2 — back-to-back VO2 og Z2-langture bygger aerob base mod Tour des Stations 2027.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>HRV på 40,0 er 12 % over 7-dages snittet og hvilepuls 47 — gaten er åben for dagens VO2-pas. Husk Styrke B på 45 min bagefter. Ugens TSS er kun 27 % af målet, men de tunge pas ligger forude — det er planlagt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 72,8 kg mod forventet 72,2 kg — 0,7 kg over plan. 28-dages ændring er 0,4 kg op, men alkohol 4 dage i træk bremser fremgangen mere end kosten.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>0 AF-dage denne uge mod et mål på 6 — og 4 drikkedage i de seneste 7 dage skader både søvnkvalitet og muskelproteinsyntese under cuttet. Protein dækket 4 af 7 dage; søvn er fin med 7,4 t i snit.</p>",
+  "coachAssessmentTs": "06:31",
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "cut",
-      "level": "warn",
-      "message": "Cut-tjek: 5 drikkedage på 7 dage · 5 i træk under cuttet — AF resten af ugen før du skærer mere"
-    },
-    {
       "type": "alcohol_cluster",
       "level": "critical",
-      "message": "5 drikkedage i træk 3/12–7/12 — klynger rammer HRV hårdere end spredte dage."
+      "message": "4 drikkedage i træk 4/12–7/12 — klynger rammer HRV hårdere end spredte dage.",
+      "action": null,
+      "source": "rule"
+    },
+    {
+      "type": "cut",
+      "level": "warn",
+      "message": "Cut-tjek: 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "action": null,
+      "source": "rule"
     }
   ],
-  "tsb": -9.2,
+  "tsb": -13.8,
   "swimHistory": [
     {
       "week": 1,
@@ -3310,17 +3318,16 @@
   ],
   "coachAssessmentLastActId": "i219877925",
   "weekFocusWeek": 14,
-  "coachAssessmentPlanAtGen": "",
+  "coachAssessmentPlanAtGen": "FaF 5 VO2 - 4 x 4",
   "weightGoal": 69.5,
   "bodyFatGoal": 19,
   "weightMovingAvg7": [
     null,
     null,
-    72.2,
-    71.88,
-    71.84,
-    71.77,
-    71.73,
+    71.67,
+    71.67,
+    71.62,
+    71.6,
     71.7,
     71.73,
     71.94,
@@ -3403,16 +3410,16 @@
     null,
     null,
     null,
+    null,
     null
   ],
   "fatMovingAvg7": [
     null,
     null,
-    21.9,
+    21.73,
+    21.7,
+    21.66,
     21.65,
-    21.64,
-    21.62,
-    21.61,
     21.6,
     21.49,
     21.46,
@@ -3495,6 +3502,7 @@
     null,
     null,
     null,
+    null,
     null
   ],
   "ctlPlan": [
@@ -3562,8 +3570,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-09T18:59:46.910816",
-  "coachAssessmentTsFull": "2026-12-09T14:40:27",
+  "credentialsCheckedTs": "2026-12-10T05:31:34.188661",
+  "coachAssessmentTsFull": "2026-12-10T05:31:34",
   "coachAssessmentWeightAtGen": 73.8,
   "coachAssessmentAfAtGen": 0,
   "event_structure_warnings": [],
@@ -3669,7 +3677,7 @@
     {
       "name": "Hegnet Half",
       "date": "2027-03-07",
-      "days": 88,
+      "days": 87,
       "priority": "C",
       "distance": "21.1km",
       "registered": null,
@@ -3678,7 +3686,7 @@
     {
       "name": "Santini Stelvio Gran Fondo (lang rute)",
       "date": "2027-06-06",
-      "days": 179,
+      "days": 178,
       "priority": "B",
       "distance": "130km / 4500hm",
       "registered": true,
@@ -3687,7 +3695,7 @@
     {
       "name": "Tour des Stations Ultrafondo",
       "date": "2027-08-28",
-      "days": 262,
+      "days": 261,
       "priority": "A",
       "distance": "242km / 8848hm",
       "registered": false,
@@ -3964,11 +3972,6 @@
     }
   },
   "rhrHistory": [
-    {
-      "date": "2026-09-11",
-      "v": 43,
-      "real": true
-    },
     {
       "date": "2026-09-12",
       "v": 45,
@@ -4411,7 +4414,12 @@
     },
     {
       "date": "2026-12-09",
-      "v": 48,
+      "v": 43,
+      "real": true
+    },
+    {
+      "date": "2026-12-10",
+      "v": 47,
       "real": true
     }
   ],
@@ -4477,13 +4485,6 @@
     "strengthPerWeek": 2
   },
   "checkinLog": [
-    {
-      "date": "2026-11-12",
-      "alkohol": 1,
-      "protein": 1,
-      "energi": 3,
-      "sult": null
-    },
     {
       "date": "2026-11-13",
       "alkohol": 1,
@@ -4672,11 +4673,17 @@
       "protein": null,
       "energi": null,
       "sult": null
+    },
+    {
+      "date": "2026-12-10",
+      "alkohol": null,
+      "protein": null,
+      "energi": null,
+      "sult": null
     }
   ],
   "energy7": 4.0,
   "af_kind": {
-    "2026-11-12": "faa",
     "2026-11-13": "faa",
     "2026-11-14": "faa",
     "2026-11-16": "faa",
@@ -4692,7 +4699,7 @@
     "2026-12-07": "faa"
   },
   "planTab": {
-    "today": "2026-12-09",
+    "today": "2026-12-10",
     "programId": "tds-2027",
     "programName": "Tour des Stations 2027",
     "currentWeek": 14,
@@ -9247,7 +9254,7 @@
             "entries": [],
             "restNote": "Fri — ingen tid (hjem fra Madeira dagen foer). VO2 4x4 og Styrke B flyttet til tor 10/12.",
             "restId": "39912bf5",
-            "isToday": true
+            "isToday": false
           },
           {
             "date": "2026-12-10",
@@ -9296,7 +9303,7 @@
             ],
             "restNote": null,
             "restId": null,
-            "isToday": false
+            "isToday": true
           },
           {
             "date": "2026-12-11",
@@ -10168,7 +10175,7 @@
           "week": 14,
           "programId": "tds-2027",
           "start": "2026-12-07",
-          "ctl": 31.2
+          "ctl": 31.5
         }
       ],
       "projection": [
@@ -10674,53 +10681,59 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-09T14:40:27Z",
-    "inputsHash": "39c18e6c9e76e19f50524b23d20c1f0d2bd295db",
+    "generatedAt": "2026-12-10T05:31:34Z",
+    "inputsHash": "d1586b516551d098aa039a92b3da26b6028ce1c9",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Hvil i dag — ingen træning planlagt. Spis protein ved alle måltider og drik ikke alkohol i aften.",
-      "why": "Du har 5 drikkedage på 7 dage under cuttet og 5 i træk — AF-dage nu beskytter både cuttet og HRV inden morgendagens VO2-pas."
+      "action": "Kør FaF 5 VO2 - 4 x 4 i 62 min i ERG — 4 intervaller af 4 min, mentalt lettere at styre end 30/15.",
+      "why": "Readiness er HIGH, HRV er 40,0 mod 7-dages snit på 35,7 — kroppen er klar, og dette er ugens eneste hårde pas."
     },
     "training": {
-      "text": "Onsdag er fri dag — ingen planlagte pas. Ugen er i gang med 2 gennemførte pas (løb Z2 og Styrke A mandag). TSB er -9,2, godt over gulvet. Morgendagens VO2-pas er ugens eneste hårde — HRV er 47,0 i dag, så gaten er åben.",
+      "text": "HRV på 40,0 er 12 % over 7-dages snittet og hvilepuls 47 — gaten er åben for dagens VO2-pas. Husk Styrke B på 45 min bagefter. Ugens TSS er kun 27 % af målet, men de tunge pas ligger forude — det er planlagt.",
       "refs": [
+        40.0,
+        35.7,
+        12.0,
         47.0,
-        -9.2,
-        2.0
+        27.0
       ]
     },
     "body": {
-      "text": "7-dages snit for vægt ligger 0,6 kg over planens forventning på 72,3 kg. Fedtprocent er stabil — ændringen den seneste måned er under tærsklen.",
+      "text": "7-dages snit er 72,8 kg mod forventet 72,2 kg — 0,7 kg over plan. 28-dages ændring er 0,4 kg op, men alkohol 4 dage i træk bremser fremgangen mere end kosten.",
       "refs": [
-        0.6,
-        72.3
+        72.8,
+        72.2,
+        0.7,
+        0.4
       ]
     },
     "habits": {
-      "text": "5 drikkedage på 7 dage — ingen dage med 3+ genstande, men hyppigheden bremser cuttet og rammer HRV. Protein er registreret 5 af 7 dage; søvn 7,0 timer i nat, lige på målet.",
+      "text": "0 AF-dage denne uge mod et mål på 6 — og 4 drikkedage i de seneste 7 dage skader både søvnkvalitet og muskelproteinsyntese under cuttet. Protein dækket 4 af 7 dage; søvn er fin med 7,4 t i snit.",
       "refs": [
-        5.0,
+        0.0,
+        6.0,
+        4.0,
         7.0,
-        5.0,
-        7.0
+        4.0,
+        7.4
       ]
     },
-    "bigPicture": "Uge 50, BASE meso 2/2 — fri dag i dag, ugens eneste hårde pas venter torsdag.",
+    "bigPicture": "Uge 50, BASE meso 2/2 — back-to-back VO2 og Z2-langture bygger aerob base mod Tour des Stations 2027.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
       {
         "type": "alcohol_cluster",
         "level": "act",
-        "message": "5 drikkedage i træk 3/12–7/12 — klynger rammer HRV hårdere end spredte dage.",
+        "message": "4 drikkedage i træk 4/12–7/12 — klynger rammer HRV hårdere end spredte dage.",
         "action": null,
         "source": "rule"
       },
       {
         "type": "cut",
         "level": "warn",
-        "message": "Cut-tjek: 5 drikkedage på 7 dage · 5 i træk under cuttet — AF resten af ugen før du skærer mere",
+        "message": "Cut-tjek: 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
         "action": null,
         "source": "rule"
       }
@@ -10737,18 +10750,9 @@
     "text": "Hjem tirsdag — VO2, langtur og to styrke i hus"
   },
   "strengthLog": {
-    "from": "2026-11-11",
-    "to": "2026-12-09",
+    "from": "2026-11-12",
+    "to": "2026-12-10",
     "sessions": [
-      {
-        "date": "2026-11-11",
-        "name": "Styrketræning",
-        "source": "activity",
-        "note": "",
-        "rpe": null,
-        "complete": null,
-        "template": null
-      },
       {
         "date": "2026-11-13",
         "name": "Styrketræning",
@@ -10851,7 +10855,7 @@
     ]
   },
   "body": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "glidepath": {
       "phase": "cut",
       "cutWeek": 3,
@@ -10862,7 +10866,7 @@
       "cutStartIsoWeek": 47,
       "startKg": 72.8,
       "targetKg": 70.5,
-      "expectedKg": 72.3,
+      "expectedKg": 72.2,
       "corridorKg": 0.5,
       "avg7": 72.8,
       "avg7Date": "2026-12-09",
@@ -10870,7 +10874,7 @@
       "status": "plan",
       "note": "over korridoren — tæller som bagud efter to mandage",
       "ratePerWeek": -0.27,
-      "actualRate4w": 0.03,
+      "actualRate4w": 0.01,
       "series": [
         {
           "date": "2026-11-22",
@@ -10955,7 +10959,7 @@
     "cutCheck": {
       "active": true,
       "level": "warn",
-      "text": "5 drikkedage på 7 dage · 5 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "text": "4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
       "signals": {
         "rate": {
           "level": null,
@@ -10978,10 +10982,10 @@
         "recovery": {
           "level": null,
           "value": {
-            "rhr": -1.1,
-            "hrvPct": -5.6
+            "rhr": -1.9,
+            "hrvPct": -4.7
           },
-          "text": "hvilepuls −1 · HRV −6 % (14 dage)"
+          "text": "hvilepuls −2 · HRV −5 % (14 dage)"
         },
         "plateau": {
           "level": "info",
@@ -10991,10 +10995,10 @@
         "alcohol": {
           "level": "warn",
           "value": {
-            "days7": 5,
-            "run": 5
+            "days7": 4,
+            "run": 4
           },
-          "text": "5 drikkedage på 7 dage · 5 i træk"
+          "text": "4 drikkedage på 7 dage · 4 i træk"
         }
       }
     }
@@ -11318,16 +11322,16 @@
     "week": 14,
     "isoWeek": 50,
     "lines": [
-      "Uge 50: TSS 132 af 481 (27 %) · CTL 31,2 (mål 52) · TSB −9,2",
-      "Vægt 7d 72,8 kg · fedt 14d 22,1 % · på plan mod glidepath (72,3)",
-      "HRV 7d 34 (28d 37) · hvilepuls 48 · søvn 7d 7,3 t",
-      "AF 0/7 · protein 3/3 5/7 · aftensult —/7",
-      "Styrke 4/2 · check-in —",
-      "Cut-tjek: warn — 5 drikkedage på 7 dage · 5 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "Uge 50: TSS 132 af 481 (27 %) · CTL 31,5 (mål 52) · TSB −13,8",
+      "Vægt 7d 72,8 kg · fedt 14d 22,1 % · på plan mod glidepath (72,2)",
+      "HRV 7d 36 (28d 37) · hvilepuls 47 · søvn 7d 7,4 t",
+      "AF 0/7 · protein 3/3 4/7 · aftensult —/7",
+      "Styrke 3/2 · check-in —",
+      "Cut-tjek: warn — 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (51, BASE+): TSS-mål 500 · hårde/lange dage: tir 15/12 FaF 5 VO2 - 10 x 1 53 min, fre 18/12 FaF 4 Tær - 2 x 20 79 min, lør 19/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 20/12 FaF 6 Bjerg - TdS 2 x 45 træning 134 min",
       "Planændringer siden sidst: 1 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-09T18:59:46Z"
+    "generatedAt": "2026-12-10T05:31:15Z"
   },
   "proposals": [],
   "ftp": {
@@ -11444,9 +11448,9 @@
     ]
   },
   "fitnessLive": {
-    "date": "2026-12-09",
-    "ctl": 31.2,
-    "atl": 40.4
+    "date": "2026-12-10",
+    "ctl": 31.5,
+    "atl": 45.3
   },
   "vo2": {
     "weeks": [
