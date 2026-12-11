@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-11 08:20",
+    "updated": "2026-12-11 10:53",
     "week": 14,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "32,1",
+      "value": "32,4",
       "unit": "",
       "sub": "Uge 50-mål 52 · BASE",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-12,5",
+      "value": "-14,1",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -70,9 +70,9 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "210",
+      "value": "224",
       "unit": "TSS",
-      "sub": "210 af 481 planlagt TSS",
+      "sub": "224 af 481 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
@@ -117,13 +117,21 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Uge 50, BASE meso 2/2 — svømningen er i hus; weekend er de store Z2-blokke der bygger CTL op mod 52. {HL} Svømningen er klaret: 44 min, 11 TSS. Ugen har 210 TSS (44 % af 481) — det store løft kommer lørdag og søndag med 130 + 240 min Z2-cykel.",
-  "coachHighlight": "Hold dig alkoholfri i aften og resten af weekenden — du har haft 3 drikkedage i træk, og lørdag/søndag er de tungeste pas i ugen.",
+  "coachSpeech": "Uge 50, BASE meso 2/2 — ugens eneste hårde pas er i hus; nu handler det om at bringe cuttets kost-side tilbage på sporet. {HL} Svøm og gang er i hus i dag. Ugen har 0 missede pas og VO2-passet torsdag er gennemført inden for kvoten. 3 resterende pas lørdag-søndag er begge Z2 — kør dem som planlagt.",
+  "coachHighlight": "Spis protein ved alle tre måltider i dag og hold dig AF resten af ugen.",
   "weekFocus": "AF resten af ugen — søvn og restitution før onsdag",
   "today": [
     {
       "discipline": "swim",
       "title": "Svøm 1500m let teknisk",
+      "duration": "",
+      "zone": "–",
+      "desc": "",
+      "completed": true
+    },
+    {
+      "discipline": "walk",
+      "title": "Gentofte Gang",
       "duration": "",
       "zone": "–",
       "desc": "",
@@ -251,6 +259,17 @@
       "actual_distance_m": 2000.0
     },
     {
+      "day": "Fre",
+      "disc": "walk",
+      "label": "Gentofte Gang",
+      "done": true,
+      "extra": true,
+      "actual_tss": 14,
+      "actual_mins": 79,
+      "actual_distance_m": 6064.45,
+      "today": true
+    },
+    {
       "day": "Lør",
       "disc": "strength",
       "label": "Styrke A · Functional 4 · 3 runder",
@@ -292,7 +311,7 @@
     28.1,
     30.0,
     31.0,
-    32.1
+    32.4
   ],
   "weightHistory": [
     {
@@ -1982,7 +2001,7 @@
     },
     {
       "date": "2026-12-11",
-      "v": -12.6,
+      "v": -14.1,
       "real": true
     }
   ],
@@ -2501,6 +2520,17 @@
           "actual_distance_m": 2000.0
         },
         {
+          "day": "Fre",
+          "disc": "walk",
+          "label": "Gentofte Gang",
+          "done": true,
+          "extra": true,
+          "actual_tss": 14,
+          "actual_mins": 79,
+          "actual_distance_m": 6064.45,
+          "today": true
+        },
+        {
           "day": "Lør",
           "disc": "strength",
           "label": "Styrke A · Functional 4 · 3 runder",
@@ -2904,13 +2934,13 @@
     }
   ],
   "train_mins": {
+    "walk": 277.0,
     "swim": 44.0,
     "bike": 63.0,
     "strength": 93.0,
-    "walk": 198.0,
     "run": 69.0,
     "planned": 637.0,
-    "actual_total": 467.0
+    "actual_total": 546.0
   },
   "fatHistory": [
     {
@@ -3248,8 +3278,8 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 96 af 357 · Fredag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50, BASE meso 2/2 — svømningen er i hus; weekend er de store Z2-blokke der bygger CTL op mod 52.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Svømningen er klaret: 44 min, 11 TSS. Ugen har 210 TSS (44 % af 481) — det store løft kommer lørdag og søndag med 130 + 240 min Z2-cykel. CTL er 32,1 mod mål 52,0; weekend-blokkene er vigtige, men pres ikke — volumen gør arbejdet.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 1,8 kg over plan (73,8 kg vs. 72,2 kg forventet) — retningen de seneste 28 dage er opad med 1,1 kg, hvilket overstiger tærsklen. Spis protein ved hvert måltid og lad alkohol-pausen gøre sit arbejde.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 drikkedage inden for 7 dage, 3 i træk — det er nok nu. Protein kun registreret 3 af 7 dage; sørg for protein ved hvert måltid i weekenden. Søvn 7,2 t snit er tæt på målet.</p>",
-  "coachAssessmentTs": "08:20",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 96 af 357 · Fredag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50, BASE meso 2/2 — ugens eneste hårde pas er i hus; nu handler det om at bringe cuttets kost-side tilbage på sporet.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Svøm og gang er i hus i dag. Ugen har 0 missede pas og VO2-passet torsdag er gennemført inden for kvoten. 3 resterende pas lørdag-søndag er begge Z2 — kør dem som planlagt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit i vægt er steget 1,1 kg den seneste måned og ligger 1,8 kg over cutplanens forventning på 72,2 kg. Raten er 0,27 kg/uge mod målet 0,35 kg/uge — cuttets tempo er for lavt, og alkohol er den mest sandsynlige bremseklods.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 dage med alkohol på 7 dage og 3 i træk (5–7/12) rammer HRV og muskelproteinsyntese. Protein kun registreret 3 af 7 dage — det er for lidt under et cut.</p>",
+  "coachAssessmentTs": "10:53",
   "commute_pairing_warnings": [],
   "warnings": [
     {
@@ -3267,7 +3297,7 @@
       "source": "rule"
     }
   ],
-  "tsb": -12.5,
+  "tsb": -14.1,
   "swimHistory": [
     {
       "week": 1,
@@ -3354,7 +3384,7 @@
       "cumulative": 5500.0
     }
   ],
-  "coachAssessmentLastActId": "i221147703",
+  "coachAssessmentLastActId": "i221198321",
   "weekFocusWeek": 14,
   "coachAssessmentPlanAtGen": "Svøm 1500m let teknisk",
   "weightGoal": 69.5,
@@ -3608,8 +3638,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-11T07:21:00.138595",
-  "coachAssessmentTsFull": "2026-12-11T07:21:00",
+  "credentialsCheckedTs": "2026-12-11T09:53:50.607762",
+  "coachAssessmentTsFull": "2026-12-11T09:53:50",
   "coachAssessmentWeightAtGen": 74.1,
   "coachAssessmentAfAtGen": 0,
   "event_structure_warnings": [],
@@ -3709,7 +3739,7 @@
     "11": 226,
     "12": 305,
     "13": 300,
-    "14": 210
+    "14": 224
   },
   "racesUpcoming": [
     {
@@ -5167,7 +5197,7 @@
         "mesoWeek": "2/2",
         "ctlTarget": 52,
         "tssTarget": 480,
-        "tssActual": 210,
+        "tssActual": 224,
         "purpose": "Hjem fra Madeira tir 8/12, ons 9/12 fri (ingen tid). VO2 4x4 + Styrke B tor 10/12 — ugens eneste haarde pas, og kun hvis HRV er normal. Lang Z2 2 t loer, Langtur 4 t soen.",
         "note": null,
         "quota": {
@@ -5218,7 +5248,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.5 i uge 51 (blødt loft 5)",
+            "text": "CTL-ramp +5.6 i uge 51 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -9368,6 +9398,24 @@
                 "start": "06:00",
                 "startFixed": false,
                 "completion": "partial"
+              },
+              {
+                "id": null,
+                "name": "Gentofte Gang",
+                "type": null,
+                "disc": "walk",
+                "mins": 79,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": true,
+                "actualMins": 79,
+                "actualTss": 14,
+                "note": null,
+                "isKey": false,
+                "extra": true
               }
             ],
             "restNote": null,
@@ -10215,217 +10263,213 @@
           "week": 14,
           "programId": "tds-2027",
           "start": "2026-12-07",
-          "ctl": 32.1
+          "ctl": 32.4
         }
       ],
       "projection": [
         {
-          "d": "2026-12-11",
-          "ctl": 33.2
-        },
-        {
           "d": "2026-12-12",
-          "ctl": 34.7
+          "ctl": 33.6
         },
         {
           "d": "2026-12-13",
-          "ctl": 36.2
+          "ctl": 35.1
         },
         {
           "d": "2026-12-14",
-          "ctl": 37.0
+          "ctl": 36.0
         },
         {
           "d": "2026-12-15",
-          "ctl": 37.8
+          "ctl": 36.8
         },
         {
           "d": "2026-12-16",
-          "ctl": 38.6
+          "ctl": 37.6
         },
         {
           "d": "2026-12-17",
-          "ctl": 39.4
-        },
-        {
-          "d": "2026-12-18",
-          "ctl": 40.2
-        },
-        {
-          "d": "2026-12-19",
-          "ctl": 40.9
-        },
-        {
-          "d": "2026-12-20",
-          "ctl": 41.7
-        },
-        {
-          "d": "2026-12-21",
-          "ctl": 41.9
-        },
-        {
-          "d": "2026-12-22",
-          "ctl": 42.1
-        },
-        {
-          "d": "2026-12-23",
-          "ctl": 42.4
-        },
-        {
-          "d": "2026-12-24",
-          "ctl": 41.4
-        },
-        {
-          "d": "2026-12-25",
-          "ctl": 40.4
-        },
-        {
-          "d": "2026-12-26",
-          "ctl": 40.7
-        },
-        {
-          "d": "2026-12-27",
-          "ctl": 40.9
-        },
-        {
-          "d": "2026-12-28",
-          "ctl": 41.5
-        },
-        {
-          "d": "2026-12-29",
-          "ctl": 42.0
-        },
-        {
-          "d": "2026-12-30",
-          "ctl": 42.5
-        },
-        {
-          "d": "2026-12-31",
-          "ctl": 42.9
-        },
-        {
-          "d": "2027-01-01",
-          "ctl": 43.4
-        },
-        {
-          "d": "2027-01-02",
-          "ctl": 43.9
-        },
-        {
-          "d": "2027-01-03",
-          "ctl": 44.3
-        },
-        {
-          "d": "2027-01-04",
-          "ctl": 43.3
-        },
-        {
-          "d": "2027-01-05",
-          "ctl": 42.2
-        },
-        {
-          "d": "2027-01-06",
-          "ctl": 41.2
-        },
-        {
-          "d": "2027-01-07",
-          "ctl": 40.3
-        },
-        {
-          "d": "2027-01-08",
-          "ctl": 39.3
-        },
-        {
-          "d": "2027-01-09",
           "ctl": 38.4
         },
         {
+          "d": "2026-12-18",
+          "ctl": 39.2
+        },
+        {
+          "d": "2026-12-19",
+          "ctl": 40.0
+        },
+        {
+          "d": "2026-12-20",
+          "ctl": 40.7
+        },
+        {
+          "d": "2026-12-21",
+          "ctl": 41.0
+        },
+        {
+          "d": "2026-12-22",
+          "ctl": 41.3
+        },
+        {
+          "d": "2026-12-23",
+          "ctl": 41.5
+        },
+        {
+          "d": "2026-12-24",
+          "ctl": 40.5
+        },
+        {
+          "d": "2026-12-25",
+          "ctl": 39.6
+        },
+        {
+          "d": "2026-12-26",
+          "ctl": 39.9
+        },
+        {
+          "d": "2026-12-27",
+          "ctl": 40.2
+        },
+        {
+          "d": "2026-12-28",
+          "ctl": 40.7
+        },
+        {
+          "d": "2026-12-29",
+          "ctl": 41.2
+        },
+        {
+          "d": "2026-12-30",
+          "ctl": 41.7
+        },
+        {
+          "d": "2026-12-31",
+          "ctl": 42.2
+        },
+        {
+          "d": "2027-01-01",
+          "ctl": 42.7
+        },
+        {
+          "d": "2027-01-02",
+          "ctl": 43.2
+        },
+        {
+          "d": "2027-01-03",
+          "ctl": 43.7
+        },
+        {
+          "d": "2027-01-04",
+          "ctl": 42.6
+        },
+        {
+          "d": "2027-01-05",
+          "ctl": 41.6
+        },
+        {
+          "d": "2027-01-06",
+          "ctl": 40.6
+        },
+        {
+          "d": "2027-01-07",
+          "ctl": 39.7
+        },
+        {
+          "d": "2027-01-08",
+          "ctl": 38.7
+        },
+        {
+          "d": "2027-01-09",
+          "ctl": 37.8
+        },
+        {
           "d": "2027-01-10",
-          "ctl": 37.5
+          "ctl": 36.9
         },
         {
           "d": "2027-01-11",
-          "ctl": 36.6
+          "ctl": 36.0
         },
         {
           "d": "2027-01-12",
-          "ctl": 35.7
+          "ctl": 35.2
         },
         {
           "d": "2027-01-13",
-          "ctl": 34.8
+          "ctl": 34.3
         },
         {
           "d": "2027-01-14",
-          "ctl": 34.0
+          "ctl": 33.5
         },
         {
           "d": "2027-01-15",
-          "ctl": 33.2
+          "ctl": 32.7
         },
         {
           "d": "2027-01-16",
-          "ctl": 32.4
+          "ctl": 31.9
         },
         {
           "d": "2027-01-17",
-          "ctl": 31.6
+          "ctl": 31.2
         },
         {
           "d": "2027-01-18",
-          "ctl": 30.9
+          "ctl": 30.4
         },
         {
           "d": "2027-01-19",
-          "ctl": 30.1
+          "ctl": 29.7
         },
         {
           "d": "2027-01-20",
-          "ctl": 29.4
+          "ctl": 29.0
         },
         {
           "d": "2027-01-21",
-          "ctl": 28.7
+          "ctl": 28.3
         },
         {
           "d": "2027-01-22",
-          "ctl": 28.0
+          "ctl": 27.6
         },
         {
           "d": "2027-01-23",
-          "ctl": 27.4
+          "ctl": 27.0
         },
         {
           "d": "2027-01-24",
-          "ctl": 26.7
+          "ctl": 26.3
         },
         {
           "d": "2027-01-25",
-          "ctl": 26.1
+          "ctl": 25.7
         },
         {
           "d": "2027-01-26",
-          "ctl": 25.5
+          "ctl": 25.1
         },
         {
           "d": "2027-01-27",
-          "ctl": 24.9
+          "ctl": 24.5
         },
         {
           "d": "2027-01-28",
-          "ctl": 24.3
+          "ctl": 23.9
         },
         {
           "d": "2027-01-29",
-          "ctl": 23.7
+          "ctl": 23.3
         },
         {
           "d": "2027-01-30",
-          "ctl": 23.1
+          "ctl": 22.8
         },
         {
           "d": "2027-01-31",
-          "ctl": 22.6
+          "ctl": 22.2
         }
       ],
       "targets": [
@@ -10717,49 +10761,42 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-11T07:21:00Z",
-    "inputsHash": "5f2ac42739d0b8117da23ff45056da04d685fa13",
+    "generatedAt": "2026-12-11T09:53:50Z",
+    "inputsHash": "27cca489b250f78ca88e3f12117f0be6cedfc78c",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Hold dig alkoholfri i aften og resten af weekenden — du har haft 3 drikkedage i træk, og lørdag/søndag er de tungeste pas i ugen.",
-      "why": "Alkohol-klynger presser HRV ned og hæmmer muskelproteinsyntesen — du skal bruge restitutionen til 2 + 4 timers Z2."
+      "action": "Spis protein ved alle tre måltider i dag og hold dig AF resten af ugen.",
+      "why": "7-dages snit er 1,8 kg over plan, og du har haft 3 drikkedage i træk — AF og protein er de to håndtag du kan trække på nu."
     },
     "training": {
-      "text": "Svømningen er klaret: 44 min, 11 TSS. Ugen har 210 TSS (44 % af 481) — det store løft kommer lørdag og søndag med 130 + 240 min Z2-cykel. CTL er 32,1 mod mål 52,0; weekend-blokkene er vigtige, men pres ikke — volumen gør arbejdet.",
+      "text": "Svøm og gang er i hus i dag. Ugen har 0 missede pas og VO2-passet torsdag er gennemført inden for kvoten. 3 resterende pas lørdag-søndag er begge Z2 — kør dem som planlagt.",
       "refs": [
         44.0,
-        11.0,
-        210.0,
-        44.0,
-        481.0,
-        130.0,
-        240.0,
-        32.1,
-        52.0
+        79.0,
+        14.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 1,8 kg over plan (73,8 kg vs. 72,2 kg forventet) — retningen de seneste 28 dage er opad med 1,1 kg, hvilket overstiger tærsklen. Spis protein ved hvert måltid og lad alkohol-pausen gøre sit arbejde.",
+      "text": "7-dages snit i vægt er steget 1,1 kg den seneste måned og ligger 1,8 kg over cutplanens forventning på 72,2 kg. Raten er 0,27 kg/uge mod målet 0,35 kg/uge — cuttets tempo er for lavt, og alkohol er den mest sandsynlige bremseklods.",
       "refs": [
-        1.8,
         73.8,
+        1.1,
+        1.8,
         72.2,
-        1.1
+        0.27,
+        0.35
       ]
     },
     "habits": {
-      "text": "3 drikkedage inden for 7 dage, 3 i træk — det er nok nu. Protein kun registreret 3 af 7 dage; sørg for protein ved hvert måltid i weekenden. Søvn 7,2 t snit er tæt på målet.",
+      "text": "3 dage med alkohol på 7 dage og 3 i træk (5–7/12) rammer HRV og muskelproteinsyntese. Protein kun registreret 3 af 7 dage — det er for lidt under et cut.",
       "refs": [
         3.0,
-        7.0,
         3.0,
-        3.0,
-        7.0,
-        7.2
+        7.0
       ]
     },
-    "bigPicture": "Uge 50, BASE meso 2/2 — svømningen er i hus; weekend er de store Z2-blokke der bygger CTL op mod 52.",
+    "bigPicture": "Uge 50, BASE meso 2/2 — ugens eneste hårde pas er i hus; nu handler det om at bringe cuttets kost-side tilbage på sporet.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
@@ -11364,14 +11401,14 @@
     }
   },
   "weekTss": {
-    "actual": 210,
+    "actual": 224,
     "planned": 481
   },
   "martinMail": {
     "week": 14,
     "isoWeek": 50,
     "lines": [
-      "Uge 50: TSS 210 af 481 (44 %) · CTL 32,1 (mål 52) · TSB −12,5",
+      "Uge 50: TSS 224 af 481 (47 %) · CTL 32,4 (mål 52) · TSB −14,1",
       "Vægt 7d 73,8 kg · fedt 14d 22,2 % · på plan mod glidepath (72,2)",
       "HRV 7d 36 (28d 37) · hvilepuls 48 · søvn 7d 7,2 t",
       "AF 0/7 · protein 3/3 3/7 · aftensult —/7",
@@ -11380,7 +11417,7 @@
       "Næste uge (51, BASE+): TSS-mål 500 · hårde/lange dage: tir 15/12 FaF 5 VO2 - 10 x 1 53 min, fre 18/12 FaF 4 Tær - 2 x 20 79 min, lør 19/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 20/12 FaF 6 Bjerg - TdS 2 x 45 træning 134 min",
       "Planændringer siden sidst: 1 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-11T07:20:40Z"
+    "generatedAt": "2026-12-11T09:53:32Z"
   },
   "proposals": [],
   "ftp": {
@@ -11498,8 +11535,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-11",
-    "ctl": 32.1,
-    "atl": 44.6
+    "ctl": 32.4,
+    "atl": 46.5
   },
   "vo2": {
     "weeks": [
