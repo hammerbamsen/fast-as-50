@@ -320,3 +320,13 @@
 ### Planændring 08/12 15:24
 - **onsdag 2026-12-09** (uge 14, apply_proposal): FaF 5 VO2 - 4 x 4 (62 min) [hårdt]; Styrke B · Functional 4 · 3 runder (45 min) → hviledag
 - **torsdag 2026-12-10** (uge 14, apply_proposal): FaF 1 Z2 - Grundtur 80 (80 min) → FaF 5 VO2 - 4 x 4 (62 min) [hårdt]; Styrke B · Functional 4 · 3 runder (45 min)
+
+### Signaler uge 50
+- Uge 50: TSS 320 af 481 (67 %) · CTL 36,2 (mål 52) · TSB −33,5
+- Vægt 7d 74,1 kg · fedt 14d 22,4 % · på plan mod glidepath (72,1)
+- HRV 7d 34 (28d 36) · hvilepuls 48 · søvn 7d 7,8 t
+- AF 1/7 · protein 3/3 3/7 · aftensult —/7
+- Styrke 4/2 · check-in —
+- Cut-tjek: warn — 4 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere
+- Næste uge (51, BASE+): TSS-mål 500 · hårde/lange dage: tir 15/12 FaF 5 VO2 - 10 x 1 53 min, fre 18/12 FaF 4 Tær - 2 x 20 79 min, lør 19/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 20/12 FaF 6 Bjerg - TdS 2 x 45 træning 134 min
+- Planændringer siden sidst: 1 — se martin_signals.md
