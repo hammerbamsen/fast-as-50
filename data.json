@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-13 08:03",
+    "updated": "2026-12-13 08:04",
     "week": 14,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "dummy {HL} Uge 50 er i hus: 7 planlagte pas gennemført, 0 misset. Faktisk TSS: 320 mod planlagt 319 — spot on. CTL er 32,4 mod et mål på 52,0, og ramprate på 1,4 er godt under det bløde loft på 5,0 — genopbygningen er kontrolleret.",
-  "coachHighlight": "Gå de 90 min i dag — og læg mobiltelefonen væk. Planlæg hvornår du sover i morgen-tidlig (senest 22:30).",
+  "coachSpeech": "Søndag — afslut uge 50 stærkt. {HL} Godt: Søvn på 7,8 timer er solid. Fokus: Vægt på 75,5 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 1 AF-dage i 7 afsluttede dage — 5 mangler i 0 dage tilbage. Keep moving forward. 📊 Store billede: CTL 32,4 er 19.6 point BAG ugeplanen (planmål uge 50: 52). Vægten har taget på 3.8 kg over de seneste 89 dage (71,7 → 75,5 kg).  \"Keep moving forward.\"",
+  "coachHighlight": "100 procent af ugens TSS er i hus",
   "weekFocus": "AF resten af ugen — søvn og restitution før onsdag",
   "today": [
     {
@@ -3313,32 +3313,19 @@
   "commute_pairing_warnings": [],
   "warnings": [
     {
+      "type": "hrv",
+      "level": "warn",
+      "message": "HRV 26,0 ms — 24% under 7d-snit (34,0 ms). Kroppen er presset."
+    },
+    {
+      "type": "cut",
+      "level": "warn",
+      "message": "Cut-tjek: 4 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere"
+    },
+    {
       "type": "alcohol_cluster",
       "level": "critical",
-      "message": "3 drikkedage i træk 9/12–11/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
-      "type": "quota",
-      "level": "critical",
-      "message": "Næste uge har 2 hårde pas planlagt (VO2 10×1 tir + Tær 2×20 fre), men kvoten er 1 hårdt pas. Programnoten siger at tærskelpasset udgår i Preparation-fasen — erstat 2×20 fre med Z2 Rolig 60.",
-      "action": {
-        "label": "Skift til Z2 Rolig 60",
-        "edit": {
-          "action": "swap_template",
-          "entryId": "59ffd727",
-          "templateId": "z2_rolig_60"
-        }
-      },
-      "source": "ai"
-    },
-    {
-      "type": "readiness",
-      "level": "critical",
-      "message": "HRV 26,0 ms er 24% under 7-dages snit på 34,0 ms og langt under 42-dages snit på 37,6 ms. Kør ikke 10×1 tirsdag medmindre HRV er i normalområdet mandag morgen — kør Z2 Grundtur ellers.",
-      "action": null,
-      "source": "ai"
+      "message": "3 drikkedage i træk 9/12–11/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -12.2,
@@ -3682,7 +3669,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-13T07:03:46.683759",
+  "credentialsCheckedTs": "2026-12-13T07:04:14.596479",
   "coachAssessmentTsFull": "2026-12-13T07:03:46",
   "coachAssessmentWeightAtGen": 75.5,
   "coachAssessmentAfAtGen": 1,
@@ -11509,7 +11496,7 @@
       "Næste uge (51, BASE+): TSS-mål 500 · hårde/lange dage: tir 15/12 FaF 5 VO2 - 10 x 1 53 min, fre 18/12 FaF 4 Tær - 2 x 20 79 min, lør 19/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 20/12 FaF 6 Bjerg - TdS 2 x 45 træning 134 min",
       "Planændringer siden sidst: 1 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-13T07:03:18Z"
+    "generatedAt": "2026-12-13T07:04:14Z"
   },
   "proposals": [],
   "ftp": {
