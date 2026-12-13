@@ -1,0 +1,244 @@
+{
+ "id": "2026-12-13-gaatur-forkortet-mandag",
+ "title": "Søn 13/12 gåtur, man 14/12 kort Z2, styrke til tir 15/12",
+ "status": "pending",
+ "createdAt": "2026-12-13T06:30:13Z",
+ "createdBy": "claude-chat",
+ "note": "Kennet 13/12: ingen cykel i dag (juletamtam i går, for meget alkohol — alkoholpause starter nu). Langtur 4 t erstattes af gåtur; den forkortede cykeltur lægges mandag i stedet for Styrke B, og Styrke B flyttes til tirsdag efter VO2.",
+ "summary": [
+  "Søn 13/12: Gåtur 90 min Z1 i stedet for Langtur 4 t.",
+  "Man 14/12: Grundtur 80 min Z2 (forkortet) — Styrke B ud.",
+  "Tir 15/12: VO2 10 x 1 som planlagt + Styrke B lagt efter."
+ ],
+ "changes": [
+  {
+   "action": "set_day",
+   "date": "2026-12-13",
+   "entries": [
+    {
+     "workout": {
+      "name": "Gåtur 90 min",
+      "type": "Walk",
+      "moving_time": 5400,
+      "description": "- Gang Z1 90m freeride",
+      "workout_doc": {
+       "steps": [
+        {
+         "duration": 5400,
+         "text": "Gang Z1"
+        }
+       ]
+      }
+     },
+     "note": "Erstatter Langtur 4 t. Tid er målet, ikke TSS. Rolig gang — dagen efter for meget alkohol."
+    }
+   ]
+  },
+  {
+   "action": "set_day",
+   "date": "2026-12-14",
+   "entries": [
+    {
+     "libraryId": "z2_grundtur_80",
+     "workout": {
+      "name": "FaF 1 Z2 - Grundtur 80",
+      "type": "Ride",
+      "moving_time": 4800,
+      "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
+      "workout_doc": {
+       "steps": [
+        {
+         "ramp": true,
+         "power": {
+          "start": 45,
+          "end": 62,
+          "units": "%ftp"
+         },
+         "duration": 600,
+         "warmup": true,
+         "text": "Varm-op"
+        },
+        {
+         "power": {
+          "start": 66,
+          "end": 66,
+          "units": "%ftp"
+         },
+         "duration": 1500,
+         "text": "Zone 2 66% FTP"
+        },
+        {
+         "power": {
+          "start": 70,
+          "end": 70,
+          "units": "%ftp"
+         },
+         "duration": 300,
+         "text": "Kadence 100 70% FTP",
+         "cadence": {
+          "start": 100,
+          "end": 100,
+          "units": "rpm"
+         }
+        },
+        {
+         "power": {
+          "start": 66,
+          "end": 66,
+          "units": "%ftp"
+         },
+         "duration": 1500,
+         "text": "Zone 2 66% FTP"
+        },
+        {
+         "power": {
+          "start": 70,
+          "end": 70,
+          "units": "%ftp"
+         },
+         "duration": 300,
+         "text": "Kadence 100 70% FTP",
+         "cadence": {
+          "start": 100,
+          "end": 100,
+          "units": "rpm"
+         }
+        },
+        {
+         "ramp": true,
+         "power": {
+          "start": 62,
+          "end": 40,
+          "units": "%ftp"
+         },
+         "duration": 600,
+         "cooldown": true,
+         "text": "Cool-down"
+        }
+       ]
+      }
+     },
+     "note": "Forkortet udgave af søndagens langtur. Ren Z2, ERG. Styrke B flyttet til tir 15/12."
+    }
+   ]
+  },
+  {
+   "action": "set_day",
+   "date": "2026-12-15",
+   "entries": [
+    {
+     "libraryId": "vo2_10x1",
+     "workout": {
+      "name": "FaF 5 VO2 - 10 x 1",
+      "type": "Ride",
+      "moving_time": 3180,
+      "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 90% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 60% FTP\n\n10x 10 x 1 min @ 125% — de første tre føles for lette\n- 1 min 1m 125% FTP\n- Pause 1m 50% FTP\n\n- Ud 5m 55% FTP\n- Cool-down 7m ramp 60-40% FTP\n\nFORMÅL: Kort og brutalt. 55 minutter i alt — passer efter en lang arbejdsdag.",
+      "workout_doc": {
+       "steps": [
+        {
+         "ramp": true,
+         "power": {
+          "start": 45,
+          "end": 70,
+          "units": "%ftp"
+         },
+         "duration": 600,
+         "warmup": true,
+         "text": "Varm-op"
+        },
+        {
+         "reps": 3,
+         "text": "3x",
+         "steps": [
+          {
+           "power": {
+            "start": 90,
+            "end": 90,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "Aktivering 90% FTP"
+          },
+          {
+           "power": {
+            "start": 55,
+            "end": 55,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "Pause 55% FTP"
+          }
+         ]
+        },
+        {
+         "power": {
+          "start": 60,
+          "end": 60,
+          "units": "%ftp"
+         },
+         "duration": 300,
+         "text": "Let 60% FTP"
+        },
+        {
+         "reps": 10,
+         "text": "10 x 1 min @ 125% — de første tre føles for lette",
+         "steps": [
+          {
+           "power": {
+            "start": 125,
+            "end": 125,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "1 min 125% FTP"
+          },
+          {
+           "power": {
+            "start": 50,
+            "end": 50,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "Pause 50% FTP"
+          }
+         ]
+        },
+        {
+         "power": {
+          "start": 55,
+          "end": 55,
+          "units": "%ftp"
+         },
+         "duration": 300,
+         "text": "Ud 55% FTP"
+        },
+        {
+         "ramp": true,
+         "power": {
+          "start": 60,
+          "end": 40,
+          "units": "%ftp"
+         },
+         "duration": 420,
+         "cooldown": true,
+         "text": "Cool-down"
+        }
+       ]
+      }
+     },
+     "note": "Ugens hårde pas. Kun hvis HRV er i normalområdet og hvilepulsen normal i morges — ellers Z2 Rolig 60. Kør i ERG."
+    },
+    {
+     "note": "Styrke 3×/uge. Flyttet fra man 14/12 — lagt efter VO2, så de hårde timer ligger samme dag.",
+     "templateId": "styrke-fs4-b-3r",
+     "workout": {
+      "description": "- Opvarmning 10m freeride\n\n3x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride",
+      "moving_time": 2700,
+      "name": "Styrke B · Functional 4 · 3 runder",
+      "type": "WeightTraining"
+     }
+    }
+   ]
+  }
+ ]
+}
