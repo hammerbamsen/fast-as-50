@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-13 10:01",
+    "updated": "2026-12-13 12:38",
     "week": 14,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "32,4",
+      "value": "32,3",
       "unit": "",
       "sub": "Uge 50-mål 52 · BASE",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-12,2",
+      "value": "-12,1",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -70,9 +70,9 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "320",
+      "value": "336",
       "unit": "TSS",
-      "sub": "320 af 319 planlagt TSS",
+      "sub": "336 af 319 planlagt TSS",
       "color": "#27AE60"
     },
     "bikeKm": {
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 1
   },
-  "coachSpeech": "Uge 50 slut: BASE uge 2/2 gennemført med 320 TSS. Næste uge (51) skifter til BASE+ — HRV skal op før de hårde pas kan køres. {HL} Alle 7 planlagte pas gennemført: 320 TSS mod planlagt 319 — spot on. VO2 4x4 leverede 53 TSS (plan: 47), Lang Z2 2 t gav 82 TSS (plan: 98) — begge solide.",
-  "coachHighlight": "Gå gåturen på 90 min i dag — og læg mobiltelefonen fra dig en time inden sengetid for at give HRV en chance i nat.",
+  "coachSpeech": "Uge 50 afsluttet — BASE uge 2/2 med 105% af TSS-målet trods lav readiness. Næste uge er BASE+ uge 15, mesocyklus 1/1. {HL} Alle 7 planlagte pas gennemført: 336 TSS mod 319 planlagt (105%). VO2 4x4 på 53 TSS, Lang Z2 på 82 TSS. CTL er 32,3 mod mål 52,0 — genopbygningen er i fuld gang, ramp 1,3 er under grænsen på 5,0.",
+  "coachHighlight": "Flyt tærskelpasset 2x20 fra torsdag 17/12 til fredag 18/12 — og beslut om svøm ryger ud eller flyttes.",
   "weekFocus": "AF resten af ugen — søvn og restitution før onsdag",
   "today": [
     {
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -294,11 +294,18 @@
       "day": "Søn",
       "disc": "walk",
       "label": "Gåtur 90 min",
-      "done": false,
+      "done": true,
       "planned_tss": 18,
       "planned_mins": 90,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 131,
+      "actual_tss": 16,
+      "actual_name": "Gentofte Gang",
+      "actual_mins": 118,
+      "actual_distance_m": 10485.93,
+      "intervals_compliance": 88.9
     }
   ],
   "ctlCurve": [
@@ -315,7 +322,7 @@
     28.1,
     30.0,
     31.0,
-    32.4
+    32.3
   ],
   "weightHistory": [
     {
@@ -2005,7 +2012,7 @@
     },
     {
       "date": "2026-12-13",
-      "v": -12.3,
+      "v": -12.0,
       "real": true
     }
   ],
@@ -2573,11 +2580,18 @@
           "day": "Søn",
           "disc": "walk",
           "label": "Gåtur 90 min",
-          "done": false,
+          "done": true,
           "planned_tss": 18,
           "planned_mins": 90,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 131,
+          "actual_tss": 16,
+          "actual_name": "Gentofte Gang",
+          "actual_mins": 118,
+          "actual_distance_m": 10485.93,
+          "intervals_compliance": 88.9
         }
       ],
       "blockType": "BASE",
@@ -2637,16 +2651,6 @@
         },
         {
           "day": "Tor",
-          "disc": "swim",
-          "label": "Svøm 1500m let teknisk",
-          "done": false,
-          "today": false,
-          "planned_tss": 38,
-          "planned_mins": 45,
-          "planned_distance_m": 1500
-        },
-        {
-          "day": "Fre",
           "disc": "bike",
           "label": "FaF 4 Tær - 2 x 20",
           "done": false,
@@ -2654,6 +2658,16 @@
           "planned_tss": 59,
           "planned_mins": 79,
           "planned_distance_m": null
+        },
+        {
+          "day": "Fre",
+          "disc": "swim",
+          "label": "Svøm 1500m let teknisk",
+          "done": false,
+          "today": false,
+          "planned_tss": 38,
+          "planned_mins": 45,
+          "planned_distance_m": 1500
         },
         {
           "day": "Lør",
@@ -2687,7 +2701,7 @@
         }
       ],
       "blockType": "BASE+",
-      "focus": "HRV op, alkohol ned — så åbner de hårde pas sig"
+      "focus": "Søvn og AF-dage er forudsætningen for de hårde pas"
     },
     "16": {
       "sessions": [
@@ -2966,13 +2980,13 @@
     }
   ],
   "train_mins": {
+    "walk": 395.0,
     "bike": 168.0,
     "strength": 120.0,
-    "walk": 277.0,
     "swim": 44.0,
     "run": 69.0,
     "planned": 487.0,
-    "actual_total": 678.0
+    "actual_total": 796.0
   },
   "fatHistory": [
     {
@@ -3310,8 +3324,8 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 98 af 357 · Søndag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50 slut: BASE uge 2/2 gennemført med 320 TSS. Næste uge (51) skifter til BASE+ — HRV skal op før de hårde pas kan køres.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Alle 7 planlagte pas gennemført: 320 TSS mod planlagt 319 — spot on. VO2 4x4 leverede 53 TSS (plan: 47), Lang Z2 2 t gav 82 TSS (plan: 98) — begge solide. CTL er 32,4 mod mål 52,0, men ramp på 1,4 er under grænsen på 5,0 — genopbygningen kørte kontrolleret. Næste uge er BASE+ uge 15, meso 1/1: TSS-mål 500, CTL-mål 55,0, kvote 1 hård og 2 moderate — men nøglepas tirsdag (10x1 VO2) og fredag (2x20 tærskel) låses af HRV: er gaten lukket i morgen tidlig, kører du Z2 i stedet.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 74,4 kg mod forventet 72,1 kg — 2,4 kg over planlagt cut-kurs. 7-dages snit-ændringen er 1,6 kg op de seneste 4 uger, hvilket er over tærsklen: retningen er opad, ikke ned. Protein ved hvert måltid er ugens ene kost-handling — det beskytter muskelmassen mens vægten skal ned.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>5 drikkedage på 7 dage, heraf 1 dag med 3+ genstande og 4 dage i træk — det rammer HRV og muskelproteinsyntese. Protein ramte 5 af 6 registrerede dage — fortsæt det. Søvnsnit er 7,8 timer, over målet på 7,0 — det er godt. Næste uge: nul alkohol mandag til fredag, så HRV kan komme op og åbne for de hårde pas.</p>",
-  "coachAssessmentTs": "10:01",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 98 af 357 · Søndag · Uge 50</strong></p><p class=\"coach-sec coach-big\">Uge 50 afsluttet — BASE uge 2/2 med 105% af TSS-målet trods lav readiness. Næste uge er BASE+ uge 15, mesocyklus 1/1.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Alle 7 planlagte pas gennemført: 336 TSS mod 319 planlagt (105%). VO2 4x4 på 53 TSS, Lang Z2 på 82 TSS. CTL er 32,3 mod mål 52,0 — genopbygningen er i fuld gang, ramp 1,3 er under grænsen på 5,0. Næste uge (uge 51) er BASE+, kvote 1 hård og 2 moderate — men planlagte nextWeek har 2 hårde indsat, og tærskelpasset torsdag 17/12 ligger kun 48 timer efter VO2-passet tirsdag 15/12: det brud skal løses.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit 74,4 kg er 2,4 kg over planens forventede 72,1 kg. Fedtprocent-snit 22,3 — ændringen er -0,3 procentpoint over 28 dage, under grænsen på 0,5, så retningen er stabil. Én kost-handling næste uge: protein ved hvert måltid, og hold alkohol som bevidst valg — ikke som daglig vane.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>5 AF-dage mod mål 6, heraf 1 dag med 3+ genstande og 4 i træk under cuttet — det koster søvn og muskelproteinsyntese. Protein registreret 5 af 6 loggede dage. Søvnsnit 7,8 timer er over målet på 7,0. Én ting at ændre næste uge: nul dage med 3+ genstande — især klynger slår hårdt på HRV.</p>",
+  "coachAssessmentTs": "12:38",
   "commute_pairing_warnings": [],
   "warnings": [
     {
@@ -3322,15 +3336,15 @@
       "source": "rule"
     },
     {
-      "type": "readiness",
+      "type": "spacing",
       "level": "critical",
-      "message": "HRV 26,0 ms er 24% under 7-dages snit (34,0 ms). Tirsdag 10x1 VO2 kræver HRV i normalområdet — er det stadig lukket, skifter du til Z2 Rolig 60.",
+      "message": "FaF 5 VO2 - 10 x 1 (tir 15/12) og FaF 4 Tær - 2 x 20 (tor 17/12) ligger kun 48 timer fra hinanden — minimum er 72 timer. Flyt tærskelpasset til fre 19/12 eller senere.",
       "action": {
-        "label": "Skift til Z2 Rolig 60",
+        "label": "Flyt til fredag 19/12",
         "edit": {
-          "action": "swap_template",
-          "entryId": "76da359d",
-          "templateId": "z2_rolig_60"
+          "action": "move",
+          "entryId": "59ffd727",
+          "toDate": "2026-12-19"
         }
       },
       "source": "ai"
@@ -3343,7 +3357,7 @@
       "source": "rule"
     }
   ],
-  "tsb": -12.2,
+  "tsb": -12.1,
   "swimHistory": [
     {
       "week": 1,
@@ -3430,7 +3444,7 @@
       "cumulative": 5500.0
     }
   ],
-  "coachAssessmentLastActId": "i221578866",
+  "coachAssessmentLastActId": "i222056932",
   "weekFocusWeek": 14,
   "coachAssessmentPlanAtGen": "Gåtur 90 min",
   "weightGoal": 69.5,
@@ -3684,8 +3698,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-13T09:01:48.867106",
-  "coachAssessmentTsFull": "2026-12-13T09:01:48",
+  "credentialsCheckedTs": "2026-12-13T11:39:19.036017",
+  "coachAssessmentTsFull": "2026-12-13T11:39:19",
   "coachAssessmentWeightAtGen": 75.5,
   "coachAssessmentAfAtGen": 2,
   "event_structure_warnings": [],
@@ -3785,7 +3799,7 @@
     "11": 226,
     "12": 305,
     "13": 300,
-    "14": 320
+    "14": 336
   },
   "racesUpcoming": [
     {
@@ -5255,7 +5269,7 @@
         "mesoWeek": "2/2",
         "ctlTarget": 52,
         "tssTarget": 480,
-        "tssActual": 320,
+        "tssActual": 336,
         "purpose": "Hjem fra Madeira tir 8/12, ons 9/12 fri (ingen tid). VO2 4x4 + Styrke B tor 10/12 — ugens eneste haarde pas, og kun hvis HRV er normal. Lang Z2 2 t loer, Langtur 4 t soen.",
         "note": null,
         "quota": {
@@ -9546,14 +9560,15 @@
                 "erg": null,
                 "purpose": null,
                 "zwiftName": null,
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 118,
+                "actualTss": 16,
                 "note": "Erstatter Langtur 4 t. Tid er målet, ikke TSS. Rolig gang — dagen efter for meget alkohol.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:00",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               }
             ],
             "restNote": null,
@@ -9699,35 +9714,6 @@
             "weekday": "Tor",
             "entries": [
               {
-                "id": "db40065c",
-                "name": "Svøm 1500m let teknisk",
-                "type": "Swim",
-                "disc": "swim",
-                "mins": 45,
-                "libraryId": null,
-                "load": "let",
-                "erg": null,
-                "purpose": null,
-                "zwiftName": null,
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
-                "note": "Svøm teknik — én cue pr. uge (catch → hoved → hofte)",
-                "isKey": false,
-                "optional": false,
-                "start": "06:00",
-                "startFixed": false
-              }
-            ],
-            "restNote": null,
-            "restId": null,
-            "isToday": false
-          },
-          {
-            "date": "2026-12-18",
-            "weekday": "Fre",
-            "entries": [
-              {
                 "id": "59ffd727",
                 "name": "FaF 4 Tær - 2 x 20",
                 "type": "Ride",
@@ -9745,6 +9731,35 @@
                 "isKey": true,
                 "optional": false,
                 "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2026-12-18",
+            "weekday": "Fre",
+            "entries": [
+              {
+                "id": "db40065c",
+                "name": "Svøm 1500m let teknisk",
+                "type": "Swim",
+                "disc": "swim",
+                "mins": 45,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Svøm teknik — én cue pr. uge (catch → hoved → hofte)",
+                "isKey": false,
+                "optional": false,
+                "start": "06:00",
                 "startFixed": false
               }
             ],
@@ -10343,7 +10358,7 @@
           "week": 14,
           "programId": "tds-2027",
           "start": "2026-12-07",
-          "ctl": 32.4
+          "ctl": 32.3
         }
       ],
       "projection": [
@@ -10813,67 +10828,66 @@
         "fromDisc": "bike",
         "toId": "59ffd727",
         "toName": "FaF 4 Tær - 2 x 20",
-        "toDate": "2026-12-18",
+        "toDate": "2026-12-17",
         "toDisc": "bike",
-        "hours": 72,
-        "ok": true
+        "hours": 48,
+        "ok": false
       },
       {
         "fromId": "59ffd727",
         "fromName": "FaF 4 Tær - 2 x 20",
-        "fromDate": "2026-12-18",
+        "fromDate": "2026-12-17",
         "fromDisc": "bike",
         "toId": "0e70b0ac",
         "toName": "FaF 4 Tær - 3 x 12",
         "toDate": "2026-12-29",
         "toDisc": "bike",
-        "hours": 264,
+        "hours": 288,
         "ok": true
       }
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-13T09:01:48Z",
-    "inputsHash": "88bcd95a79fea07ed9ad4b3737e77e23c57dba7b",
+    "generatedAt": "2026-12-13T11:39:19Z",
+    "inputsHash": "b9b5f101de91bf8f131cdde1bc095c36424cb829",
     "model": "claude-sonnet-4-6",
     "mode": "sunday",
     "oneThing": {
-      "action": "Gå gåturen på 90 min i dag — og læg mobiltelefonen fra dig en time inden sengetid for at give HRV en chance i nat.",
-      "why": "HRV er 26,0 ms — 24% under 7-dages snit. En rolig afslutning på dagen er den hurtigste vej tilbage til normalområdet."
+      "action": "Flyt tærskelpasset 2x20 fra torsdag 17/12 til fredag 18/12 — og beslut om svøm ryger ud eller flyttes.",
+      "why": "48 timer mellem VO2 tirsdag og tærskel torsdag bryder 72-timers-reglen — med HRV 26,0 og readiness LOW er det et reelt skaderisiko."
     },
     "training": {
-      "text": "Alle 7 planlagte pas gennemført: 320 TSS mod planlagt 319 — spot on. VO2 4x4 leverede 53 TSS (plan: 47), Lang Z2 2 t gav 82 TSS (plan: 98) — begge solide. CTL er 32,4 mod mål 52,0, men ramp på 1,4 er under grænsen på 5,0 — genopbygningen kørte kontrolleret. Næste uge er BASE+ uge 15, meso 1/1: TSS-mål 500, CTL-mål 55,0, kvote 1 hård og 2 moderate — men nøglepas tirsdag (10x1 VO2) og fredag (2x20 tærskel) låses af HRV: er gaten lukket i morgen tidlig, kører du Z2 i stedet.",
+      "text": "Alle 7 planlagte pas gennemført: 336 TSS mod 319 planlagt (105%). VO2 4x4 på 53 TSS, Lang Z2 på 82 TSS. CTL er 32,3 mod mål 52,0 — genopbygningen er i fuld gang, ramp 1,3 er under grænsen på 5,0. Næste uge (uge 51) er BASE+, kvote 1 hård og 2 moderate — men planlagte nextWeek har 2 hårde indsat, og tærskelpasset torsdag 17/12 ligger kun 48 timer efter VO2-passet tirsdag 15/12: det brud skal løses.",
       "refs": [
-        7.0,
-        320.0,
+        336.0,
         319.0,
         53.0,
-        47.0,
         82.0,
-        98.0,
-        32.4,
+        32.3,
         52.0,
-        1.4,
+        1.3,
         5.0,
-        500.0,
-        55.0,
         1.0,
-        2.0
+        2.0,
+        48.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 74,4 kg mod forventet 72,1 kg — 2,4 kg over planlagt cut-kurs. 7-dages snit-ændringen er 1,6 kg op de seneste 4 uger, hvilket er over tærsklen: retningen er opad, ikke ned. Protein ved hvert måltid er ugens ene kost-handling — det beskytter muskelmassen mens vægten skal ned.",
+      "text": "7-dages snit 74,4 kg er 2,4 kg over planens forventede 72,1 kg. Fedtprocent-snit 22,3 — ændringen er -0,3 procentpoint over 28 dage, under grænsen på 0,5, så retningen er stabil. Én kost-handling næste uge: protein ved hvert måltid, og hold alkohol som bevidst valg — ikke som daglig vane.",
       "refs": [
         74.4,
         72.1,
         2.4,
-        1.6
+        22.3,
+        0.3,
+        0.5
       ]
     },
     "habits": {
-      "text": "5 drikkedage på 7 dage, heraf 1 dag med 3+ genstande og 4 dage i træk — det rammer HRV og muskelproteinsyntese. Protein ramte 5 af 6 registrerede dage — fortsæt det. Søvnsnit er 7,8 timer, over målet på 7,0 — det er godt. Næste uge: nul alkohol mandag til fredag, så HRV kan komme op og åbne for de hårde pas.",
+      "text": "5 AF-dage mod mål 6, heraf 1 dag med 3+ genstande og 4 i træk under cuttet — det koster søvn og muskelproteinsyntese. Protein registreret 5 af 6 loggede dage. Søvnsnit 7,8 timer er over målet på 7,0. Én ting at ændre næste uge: nul dage med 3+ genstande — især klynger slår hårdt på HRV.",
       "refs": [
         5.0,
+        6.0,
         1.0,
         4.0,
         5.0,
@@ -10882,8 +10896,8 @@
         7.0
       ]
     },
-    "bigPicture": "Uge 50 slut: BASE uge 2/2 gennemført med 320 TSS. Næste uge (51) skifter til BASE+ — HRV skal op før de hårde pas kan køres.",
-    "weekFocus": "HRV op, alkohol ned — så åbner de hårde pas sig",
+    "bigPicture": "Uge 50 afsluttet — BASE uge 2/2 med 105% af TSS-målet trods lav readiness. Næste uge er BASE+ uge 15, mesocyklus 1/1.",
+    "weekFocus": "Søvn og AF-dage er forudsætningen for de hårde pas",
     "weekFocusFor": 15,
     "warnings": [
       {
@@ -10894,15 +10908,15 @@
         "source": "rule"
       },
       {
-        "type": "readiness",
+        "type": "spacing",
         "level": "act",
-        "message": "HRV 26,0 ms er 24% under 7-dages snit (34,0 ms). Tirsdag 10x1 VO2 kræver HRV i normalområdet — er det stadig lukket, skifter du til Z2 Rolig 60.",
+        "message": "FaF 5 VO2 - 10 x 1 (tir 15/12) og FaF 4 Tær - 2 x 20 (tor 17/12) ligger kun 48 timer fra hinanden — minimum er 72 timer. Flyt tærskelpasset til fre 19/12 eller senere.",
         "action": {
-          "label": "Skift til Z2 Rolig 60",
+          "label": "Flyt til fredag 19/12",
           "edit": {
-            "action": "swap_template",
-            "entryId": "76da359d",
-            "templateId": "z2_rolig_60"
+            "action": "move",
+            "entryId": "59ffd727",
+            "toDate": "2026-12-19"
           }
         },
         "source": "ai"
@@ -10924,7 +10938,7 @@
   "weekFocusNext": {
     "week": 15,
     "programId": "tds-2027",
-    "text": "HRV op, alkohol ned — så åbner de hårde pas sig"
+    "text": "Søvn og AF-dage er forudsætningen for de hårde pas"
   },
   "strengthLog": {
     "from": "2026-11-15",
@@ -11492,23 +11506,23 @@
     }
   },
   "weekTss": {
-    "actual": 320,
+    "actual": 336,
     "planned": 319
   },
   "martinMail": {
     "week": 14,
     "isoWeek": 50,
     "lines": [
-      "Uge 50: TSS 320 af 319 (100 %) · CTL 32,4 (mål 52) · TSB −12,2",
+      "Uge 50: TSS 336 af 319 (105 %) · CTL 32,3 (mål 52) · TSB −12,1",
       "Vægt 7d 74,4 kg · fedt 14d 22,3 % · på plan mod glidepath (72,1)",
       "HRV 7d 34 (28d 36) · hvilepuls 48 · søvn 7d 7,8 t",
       "AF 2/7 · protein 3/3 5/7 · aftensult —/7",
       "Styrke 4/2 · check-in —",
       "Cut-tjek: warn — 5 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "Næste uge (51, BASE+): TSS-mål 500 · hårde/lange dage: tir 15/12 FaF 5 VO2 - 10 x 1 53 min, fre 18/12 FaF 4 Tær - 2 x 20 79 min, lør 19/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 20/12 FaF 6 Bjerg - TdS 2 x 45 træning 134 min",
+      "Næste uge (51, BASE+): TSS-mål 500 · hårde/lange dage: tir 15/12 FaF 5 VO2 - 10 x 1 53 min, tor 17/12 FaF 4 Tær - 2 x 20 79 min, lør 19/12 FaF 1 Z2 - Lang Z2 2 t 130 min, søn 20/12 FaF 6 Bjerg - TdS 2 x 45 træning 134 min",
       "Planændringer siden sidst: 1 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-13T09:01:16Z"
+    "generatedAt": "2026-12-13T11:38:48Z"
   },
   "proposals": [],
   "ftp": {
@@ -11626,8 +11640,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-13",
-    "ctl": 32.4,
-    "atl": 44.6
+    "ctl": 32.3,
+    "atl": 44.4
   },
   "vo2": {
     "weeks": [
