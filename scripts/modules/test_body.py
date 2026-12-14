@@ -184,8 +184,23 @@ def test_ffm_and_status():
 def test_strength_week_counts_done_only():
     ws = [{"day": "Man", "disc": "strength", "done": True}, {"day": "Tor", "disc": "strength", "done": False},
           {"day": "Tir", "disc": "bike", "done": True}]
-    assert body.strength_week(ws, {"strengthPerWeek": 2}) == {"done": 1, "target": 2}
+    assert body.strength_week(ws, {"strengthPerWeek": 2})["done"] == 1
+
+
+def test_strength_week_maal_foelger_ugens_plan():
+    """14/12-2026: planen kørte 3 pas/uge mens goals stod på 2 — kortet viste 0/2."""
+    ws = [{"disc": "strength", "done": True}, {"disc": "strength", "done": False},
+          {"disc": "strength", "done": False}, {"disc": "bike", "done": True}]
+    assert body.strength_week(ws, {"strengthPerWeek": 2}) == {"done": 1, "target": 3}
+    # ingen planlagte pas -> goals er fallback
+    assert body.strength_week([{"disc": "bike", "done": True}], {"strengthPerWeek": 2}) == {"done": 0, "target": 2}
+    assert body.planned_strength_target(ws, {"strengthPerWeek": 2}) == 3
     assert body.strength_week(None, {}) == {"done": 0, "target": 2}
+
+
+def test_next_strength_day():
+    ws = [{"day": "Man", "disc": "strength", "done": True}, {"day": "Tor", "disc": "strength", "done": False},
+          {"day": "Tir", "disc": "bike", "done": True}]
     assert body.next_strength_day(ws, date(2026, 10, 13)) == "torsdag"   # tirsdag
     assert body.next_strength_day(ws, date(2026, 10, 16)) is None         # fredag: ingen tilbage
 
@@ -325,10 +340,13 @@ def test_build_body_real_plan_pre_and_cut():
     wp, goals, prog = body.find_weight_plan(plan, "kennet", date(2026, 9, 6))
     assert prog["id"] == "tds-2027" and wp["cutStartsFrom"] == "2026-09-21" and goals["strengthPerWeek"] == 2
     data = {"weightHistory": flat("2026-09-06", 30, 72.5), "fatHistory": flat("2026-09-06", 30, 21.8),
-            "week_sessions": [{"day": "Man", "disc": "strength", "done": True}]}
+            "week_sessions": [{"day": "Man", "disc": "strength", "done": True},
+                              {"day": "Ons", "disc": "strength", "done": False},
+                              {"day": "Lør", "disc": "strength", "done": False}]}
     b = body.build_body(plan, data, date(2026, 9, 6))
     assert b["glidepath"]["phase"] == "pre" and b["cutCheck"]["active"] is False
-    assert b["strengthWeek"] == {"done": 1, "target": 2}
+    # målet er ugens planlagte pas, ikke goals (14/12-2026)
+    assert b["strengthWeek"] == {"done": 1, "target": 3}
     json.dumps(b)   # serialiserbar
     data2 = {"weightHistory": on_glidepath("2026-10-12", 60, -0.4), "fatHistory": flat("2026-10-12", 60, 21.0),
              "rhrHistory": flat("2026-10-12", 30, 44), "hrvHistory": flat("2026-10-12", 30, 60), "week_sessions": []}

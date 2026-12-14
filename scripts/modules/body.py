@@ -381,10 +381,22 @@ def ffm_status(wp, today, weight_history, fat_history):
 # ── Styrke ──────────────────────────────────────────────────────────────────
 
 def strength_week(week_sessions, goals):
-    done = sum(1 for s in (week_sessions or [])
-               if isinstance(s, dict) and s.get('disc') == 'strength' and s.get('done'))
-    target = int((goals or {}).get('strengthPerWeek') or 2)
+    """Pas gjort mod ugens mål.
+
+    Målet er antallet af styrkepas planen selv har lagt i ugen, og kun når
+    ugen ingen har, falder det tilbage på goals.strengthPerWeek. Rettet
+    14/12-2026: planen kørte 3×/uge indtil februar, mens goals stod paa 2,
+    så kortet viste 0/2 i en uge med tre pas."""
+    sessions = [s for s in (week_sessions or [])
+                if isinstance(s, dict) and s.get('disc') == 'strength']
+    done = sum(1 for s in sessions if s.get('done'))
+    target = len(sessions) or int((goals or {}).get('strengthPerWeek') or 2)
     return {'done': done, 'target': target}
+
+
+def planned_strength_target(week_sessions, goals):
+    """Ugens styrkemål til frekvenskortet — samme kilde som strength_week."""
+    return strength_week(week_sessions, goals)['target']
 
 
 def strength_log_from_activities(activities, oldest, newest):

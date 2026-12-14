@@ -124,3 +124,13 @@ def test_set_zones_records_history():
     new = json.loads(res["new_plan_raw"])
     assert new["athletes"]["kennet"]["zones"]["ftpW"] == 290
     assert new["athletes"]["kennet"]["ftpHistory"][-1]["ftpW"] == 290
+
+
+def test_history_har_en_post_pr_dato():
+    """14/12-2026: 8/10 stod to gange (284 W og 257 W). Sidste post vinder."""
+    plan = _plan(hist=[{"date": "2026-07-28", "ftpW": 278, "source": "set_zones"},
+                       {"date": "2026-10-08", "ftpW": 284, "source": "set_zones"},
+                       {"date": "2026-10-08", "ftpW": 257, "source": "set_zones"}])
+    rows = F.history(plan)
+    assert [r["ftpW"] for r in rows] == [278, 257]
+    assert len({r["date"] for r in rows}) == len(rows)

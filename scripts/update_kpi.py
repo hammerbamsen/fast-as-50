@@ -414,7 +414,8 @@ def main():
             data['strengthLog'] = _strength_log
         data['strength'] = _body.build_strength(PLAN, _strength_log, today,
                                                 templates=_body.load_workout_library(),
-                                                target=int(GOALS.get('strengthPerWeek') or 2))
+                                                target=_body.planned_strength_target(
+                                                    data.get('week_sessions'), GOALS))
         _nx = data['strength']['next']
         _ck = data['strength'].get('checkin') or {}
         print(f"  Styrke: {len(_plan_slog)} loggede pas · næste {_nx['ab'].upper()} {_nx['templateId']} ({_nx['reasoning']}) · "

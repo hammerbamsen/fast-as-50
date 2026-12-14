@@ -28,10 +28,17 @@ def _to_date(d):
 
 
 def history(plan: dict, athlete: str = "kennet") -> list:
+    """FTP-historik, én post pr. dato (sidste vinder).
+
+    14/12-2026: 8/10-2026 stod to gange (284 W og 257 W) efter at FTP blev
+    sat fra to forskellige effektkilder samme dag. Kortet viste begge, og
+    delta mellem test og test blev forkert. Samme dato kan kun have ét tal."""
     ath = (plan.get("athletes") or {}).get(athlete) or {}
-    rows = [dict(r) for r in (ath.get("ftpHistory") or []) if r.get("ftpW")]
-    rows.sort(key=lambda r: str(r.get("date", "")))
-    return rows
+    by_date = {}
+    for r in (ath.get("ftpHistory") or []):
+        if r.get("ftpW"):
+            by_date[str(r.get("date", ""))[:10]] = dict(r)
+    return [by_date[k] for k in sorted(by_date)]
 
 
 def record(plan: dict, ftp_w: int, when, source: str = "set_zones",
