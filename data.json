@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14 08:34",
+    "updated": "2026-12-14 09:38",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -96,7 +96,7 @@
     "ftp": {
       "value": "257",
       "unit": "W",
-      "sub": "3,45 W/kg · mål 258 (Preparation)",
+      "sub": "3,45 W/kg · mål 258 (Preparation) · test 26/3",
       "color": "#C0392B"
     },
     "vo2": {
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 2
   },
-  "coachSpeech": "Uge 51, BASE+ mesouge 1/1 — cuttet er startet, og alkohol er den største trussel mod fremdriften lige nu. {HL} Dagens Z2-tur på 80 min er i hus — 81 min og 58 TSS, præcis som planlagt. CTL er 32,9 mod et mål på 55,0; i BASE+ bygger vi gradvist op, og ugen er netop startet.",
-  "coachHighlight": "Stop alkohol resten af ugen — i dag og frem til søndag: nul genstande.",
+  "coachSpeech": "Ny uge starter — uge 51. Træningsuge. {HL} Godt: 1 AF-dage i 1 gennemførte dage — på rette spor. 5 mere og ugens mål er i hus. Fokus: 58 af 532 TSS er i hus — 9 sessioner tilbage, heriblandt Styrke B · Functional 4 · 3 runder, FaF 1 Z2 - Aktivering 60. Vægt på 74,3 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. Keep moving forward.  \"Den bedste træning er den, du faktisk gennemfører.\"",
+  "coachHighlight": "Søvn på 8,2 timer er solid",
   "weekFocus": "Nul alkohol, hold Z2-disciplin og beskyt søvnen",
   "today": [
     {
@@ -2630,11 +2630,11 @@
         {
           "day": "Tor",
           "disc": "bike",
-          "label": "Cykel Z2 120 min Mallorca",
+          "label": "Cykel Z2 90 min Mallorca",
           "done": false,
           "today": false,
-          "planned_tss": 90,
-          "planned_mins": 120,
+          "planned_tss": 68,
+          "planned_mins": 90,
           "planned_distance_m": null
         },
         {
@@ -2654,16 +2654,6 @@
           "done": false,
           "today": false,
           "planned_tss": 30,
-          "planned_mins": 45,
-          "planned_distance_m": null
-        },
-        {
-          "day": "Lør",
-          "disc": "run",
-          "label": "Løb Z2 45 min",
-          "done": false,
-          "today": false,
-          "planned_tss": 41,
           "planned_mins": 45,
           "planned_distance_m": null
         },
@@ -3344,18 +3334,14 @@
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "alcohol_cluster",
-      "level": "critical",
-      "message": "4 drikkedage i træk 9/12–12/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere"
+    },
+    {
+      "type": "alcohol_cluster",
+      "level": "critical",
+      "message": "4 drikkedage i træk 9/12–12/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -13.3,
@@ -3705,7 +3691,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-14T07:35:16.058341",
+  "credentialsCheckedTs": "2026-12-14T08:38:06.039777",
   "coachAssessmentTsFull": "2026-12-14T07:35:16",
   "coachAssessmentWeightAtGen": 74.3,
   "coachAssessmentAfAtGen": 1,
@@ -4604,7 +4590,7 @@
     "23": "BASE",
     "24": "BUILD",
     "25": "RECOVERY",
-    "26": "BUILD",
+    "26": "RACE",
     "27": "RECOVERY",
     "28": "CAMP",
     "29": "RECOVERY",
@@ -5414,7 +5400,7 @@
         "ctlTarget": 56,
         "tssTarget": 460,
         "tssActual": null,
-        "purpose": "Early Base 1/6 på Mallorca til og med fre 8/1: fire ture i Z1-2, volumen frem for intensitet, rejse-styrke 2 runder. Hjemme lør 9/1.",
+        "purpose": "Early Base 1/6 på Mallorca til og med fre 8/1: fire ture i Z1-2 (180/120/150/90 min), volumen frem for intensitet, rejse-styrke 2 runder. Hjemme lør 9/1, R&R i weekenden.",
         "note": null,
         "quota": {
           "haard": 0,
@@ -5517,7 +5503,7 @@
         "ctlTarget": 55,
         "tssTarget": 200,
         "tssActual": null,
-        "purpose": "Early Base 4/6. Japan 1/2: ski hele dagen tæller som aerob Z2. Styrke 2× på hotellet, ingen cykel.",
+        "purpose": "Early Base 4/6. Japan 1/2: ski hele dagen tæller som aerob Z2 — registrér hver skidag i Intervals med varighed og RPE, ellers falder CTL. Styrke 2× på hotellet, ingen cykel.",
         "note": "Kennet og Eva i Japan 24/1-6/2 (Outlook). FTP-test flyttet til uge 24.",
         "quota": {
           "haard": 0,
@@ -5546,7 +5532,7 @@
         "ctlTarget": 51,
         "tssTarget": 200,
         "tssActual": null,
-        "purpose": "Early Base 5/6. Japan 2/2, hjem lør 6/2. Styrke 2× på hotellet. Søndag 7/2 åbner 60 min.",
+        "purpose": "Early Base 5/6. Japan 2/2, hjem lør 6/2. Registrér skidagene som i uge 4. Styrke 2× på hotellet. Søndag 7/2 åbner 60 min.",
         "note": "Cut slutter 31/1: fra februar vedligehold i 7 mdr.",
         "quota": {
           "haard": 0,
@@ -5671,22 +5657,25 @@
         "start": "2027-03-01",
         "end": "2027-03-07",
         "phase": "Late Base",
-        "blockType": "BUILD",
+        "blockType": "RACE",
         "mesoWeek": "1/1",
         "ctlTarget": 58,
-        "tssTarget": 510,
+        "tssTarget": 275,
         "tssActual": null,
-        "purpose": "Late Base 3/6. Hegnet Half søndag 7/3 (C-løb, flad) er ugens lange pas i stedet for en 4,5 t tur. VO2 4×4 tirsdag er eneste kvalitetspas — laktattærskel, nr. 3 i fasen, udgår denne uge. Styrke 2×, let fra torsdag.",
+        "purpose": "Løbsuge. Hegnet Half søn 7/3 er ugens lange pas, kørt som kontrolleret tempo. Åbnere tir (løb 4×3 Z4) og shakeout fre holder TSB i +5 til +15 — uden dem bliver du for frisk, med en normal uge bliver du for træt. Styrke 2×, ingen cykelkvalitet.",
         "note": "Hegnet Half søn 7/3, Tisvilde Hegn — C-løb, kontrolleret tempo, ikke en test. Pace fastlægges nærmere løbet ud fra opdateret tærskel (nu 4:24/km, retestes løbende).",
         "quota": {
-          "haard": 2,
-          "moderat": 1
+          "haard": 0,
+          "moderat": 0
         },
         "quotaUsed": {
           "haard": 0,
           "moderat": 0
         },
-        "keySessions": [],
+        "keySessions": [
+          "Løb VO2 taper 4×3 Z4",
+          "Hegnet Half — kontrolleret tempo"
+        ],
         "flags": [
           {
             "level": "WARN",
@@ -5705,7 +5694,7 @@
         "travel": null,
         "isCurrent": false,
         "isPast": false,
-        "hasDays": false
+        "hasDays": true
       },
       {
         "week": 27,
@@ -5718,7 +5707,7 @@
         "ctlTarget": 59,
         "tssTarget": 380,
         "tssActual": null,
-        "purpose": "Late Base 4/6. Nedtrapning før lejr #1 + FTP-TEST tir på friske ben. Lørdag Z2 90 min. Søndag 14/3 rejsedag.",
+        "purpose": "Late Base 4/6. Nedtrapning før lejr #1. Lørdag Z2 90 min. Søndag 14/3 rejsedag. FTP-testen er flyttet til fre 26/3, efter lejren.",
         "note": "Forlejr-aflastning foer lejr #1 (var BUILD). Friel 2. udgave: R&R efter to belastningsuger, og moed ikke en belastningsblok traet — Sa Calobra-benchmarken ligger paa dag 2 af lejren.",
         "quota": {
           "haard": 1,
@@ -5776,23 +5765,25 @@
         "ctlTarget": 63,
         "tssTarget": 300,
         "tssActual": null,
-        "purpose": "Late Base 6/6, aflastning efter lejr #1. Søndag 3 t let. Første kvalitet tidligst fredag.",
+        "purpose": "Late Base 6/6, aflastning efter lejr #1. Søndag 3 t let. Første kvalitet fredag: FTP-test 26/3 indendørs, samme opsætning som 8/10.",
         "note": "Efterlejr-aflastning (var forlejr-aflastning). Friel: 3-5 dage aktiv restitution efter en belastningsblok, ikke 1-2.",
         "quota": {
-          "haard": 0,
+          "haard": 1,
           "moderat": 1
         },
         "quotaUsed": {
-          "haard": 0,
+          "haard": 1,
           "moderat": 0
         },
-        "keySessions": [],
+        "keySessions": [
+          "FaF 0 Test - FTP 20 min"
+        ],
         "flags": [],
         "races": [],
         "travel": null,
         "isCurrent": false,
         "isPast": false,
-        "hasDays": false
+        "hasDays": true
       },
       {
         "week": 30,
@@ -10351,11 +10342,11 @@
             "weekday": "Tor",
             "entries": [
               {
-                "id": "a3d851bc",
-                "name": "Cykel Z2 120 min Mallorca",
+                "id": "73e9a403",
+                "name": "Cykel Z2 90 min Mallorca",
                 "type": "Ride",
                 "disc": "bike",
-                "mins": 120,
+                "mins": 90,
                 "libraryId": null,
                 "load": "let",
                 "erg": null,
@@ -10364,8 +10355,8 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Mallorca: sidste tur. Kort hvis benene er tunge.",
-                "isKey": true,
+                "note": "Trimmet fra 120 til 90 min — ugen var mere end en fordobling af juleugen.",
+                "isKey": false,
                 "optional": false,
                 "start": "07:15",
                 "startFixed": false
@@ -10421,30 +10412,10 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Hjemme igen: tilbage til 3 runder.",
+                "note": "Hjemme igen: tilbage til 3 runder. Løbeturen er taget ud — R&R efter lejren.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:30",
-                "startFixed": false
-              },
-              {
-                "id": "5c482e34",
-                "name": "Løb Z2 45 min",
-                "type": "Run",
-                "disc": "run",
-                "mins": 45,
-                "libraryId": null,
-                "load": "let",
-                "erg": null,
-                "purpose": null,
-                "zwiftName": null,
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
-                "note": null,
-                "isKey": false,
-                "optional": false,
-                "start": "07:30",
                 "startFixed": false
               }
             ],
@@ -10991,8 +10962,8 @@
             "date": "2027-01-25",
             "weekday": "Man",
             "entries": [],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "3acab30f",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "3324e8fc",
             "isToday": false
           },
           {
@@ -11013,31 +10984,31 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Hotelstyrke: kropsvægt hvis der ikke er udstyr. 2 runder.",
+                "note": "Hotelstyrke, 2 runder.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:30",
                 "startFixed": false
               }
             ],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "619c4a49",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "2db19b4b",
             "isToday": false
           },
           {
             "date": "2027-01-27",
             "weekday": "Ons",
             "entries": [],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "ff0e5ed4",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "5896da8d",
             "isToday": false
           },
           {
             "date": "2027-01-28",
             "weekday": "Tor",
             "entries": [],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "c09e9a61",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "5a4c2b18",
             "isToday": false
           },
           {
@@ -11065,24 +11036,24 @@
                 "startFixed": false
               }
             ],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "b0c861d5",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "7684e933",
             "isToday": false
           },
           {
             "date": "2027-01-30",
             "weekday": "Lør",
             "entries": [],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "f37cdcac",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "4df7e4b1",
             "isToday": false
           },
           {
             "date": "2027-01-31",
             "weekday": "Søn",
             "entries": [],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "999e7f08",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "07dbc272",
             "isToday": false
           }
         ]
@@ -11096,8 +11067,8 @@
             "date": "2027-02-01",
             "weekday": "Man",
             "entries": [],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "ac25611c",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "837bd9a3",
             "isToday": false
           },
           {
@@ -11125,16 +11096,16 @@
                 "startFixed": false
               }
             ],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "997345df",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "cfbbcde9",
             "isToday": false
           },
           {
             "date": "2027-02-03",
             "weekday": "Ons",
             "entries": [],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "ffb4b11c",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "7c818d38",
             "isToday": false
           },
           {
@@ -11162,16 +11133,16 @@
                 "startFixed": false
               }
             ],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "d455b74a",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "90cf120d",
             "isToday": false
           },
           {
             "date": "2027-02-05",
             "weekday": "Fre",
             "entries": [],
-            "restNote": "Ski hele dagen — tæller som aerob Z2. Ingen struktureret træning.",
-            "restId": "ce3e83d9",
+            "restNote": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund.",
+            "restId": "aa5a193c",
             "isToday": false
           },
           {
@@ -11900,6 +11871,258 @@
             "isToday": false
           }
         ]
+      },
+      {
+        "week": 26,
+        "programId": "tds-2027",
+        "start": "2027-03-01",
+        "days": [
+          {
+            "date": "2027-03-01",
+            "weekday": "Man",
+            "entries": [
+              {
+                "id": "72451bdf",
+                "name": "Styrke A · Functional 4 · 3 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 45,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": null,
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-02",
+            "weekday": "Tir",
+            "entries": [
+              {
+                "id": "0f871f99",
+                "name": "Løb VO2 taper 4×3 Z4",
+                "type": "Run",
+                "disc": "run",
+                "mins": 55,
+                "libraryId": null,
+                "load": "haard",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Åbnere i løbsugen: holder TSB nede i +5 til +15. Uden dem er du for frisk på løbsdagen.",
+                "isKey": true,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-03",
+            "weekday": "Ons",
+            "entries": [
+              {
+                "id": "980c569c",
+                "name": "Styrke B · Functional 4 · 3 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 45,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": null,
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-04",
+            "weekday": "Tor",
+            "entries": [],
+            "restNote": "Fri — benene skal være friske søndag.",
+            "restId": "3256ece9",
+            "isToday": false
+          },
+          {
+            "date": "2027-03-05",
+            "weekday": "Fre",
+            "entries": [
+              {
+                "id": "6c2d2c61",
+                "name": "Shakeout løb + strides",
+                "type": "Run",
+                "disc": "run",
+                "mins": 20,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Shakeout med strides. Intet mere.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-06",
+            "weekday": "Lør",
+            "entries": [],
+            "restNote": "Fri dagen før løbet. Gå en tur, pak tasken.",
+            "restId": "0c101fe0",
+            "isToday": false
+          },
+          {
+            "date": "2027-03-07",
+            "weekday": "Søn",
+            "entries": [
+              {
+                "id": "aab651a7",
+                "name": "Hegnet Half — kontrolleret tempo",
+                "type": "Run",
+                "disc": "run",
+                "mins": 105,
+                "libraryId": null,
+                "load": "haard",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Hegnet Half, Tisvilde Hegn. Kontrolleret tempo — ikke et PR-forsøg.",
+                "isKey": true,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          }
+        ]
+      },
+      {
+        "week": 29,
+        "programId": "tds-2027",
+        "start": "2027-03-22",
+        "days": [
+          {
+            "date": "2027-03-22",
+            "weekday": "Man",
+            "entries": [],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-23",
+            "weekday": "Tir",
+            "entries": [],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-24",
+            "weekday": "Ons",
+            "entries": [],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-25",
+            "weekday": "Tor",
+            "entries": [],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-26",
+            "weekday": "Fre",
+            "entries": [
+              {
+                "id": "f000f724",
+                "name": "FaF 0 Test - FTP 20 min",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 53,
+                "libraryId": "test_ftp20",
+                "load": "haard",
+                "erg": false,
+                "purpose": "Nulpunkt. Alt i biblioteket skalerer efter den. Køres indendørs, altid — samme trainer, samme blæseropsætning, samme tid på dagen.",
+                "zwiftName": "FaF 0 Test - FTP 20 min",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "FTP-test indendørs, samme opsætning som 8/10, IKKE ERG. Fredag, fordi ugen siger første kvalitet tidligst fredag — tirsdag ville måle trætheden fra lejren, ikke FTP. Zoner sættes efter resultatet (set-zones.yml).",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-27",
+            "weekday": "Lør",
+            "entries": [],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-28",
+            "weekday": "Søn",
+            "entries": [],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          }
+        ]
       }
     ],
     "ctl": {
@@ -11980,35 +12203,35 @@
       "projection": [
         {
           "d": "2026-12-15",
-          "ctl": 33.9
+          "ctl": 33.8
         },
         {
           "d": "2026-12-16",
-          "ctl": 34.8
+          "ctl": 34.7
         },
         {
           "d": "2026-12-17",
-          "ctl": 35.7
+          "ctl": 35.6
         },
         {
           "d": "2026-12-18",
-          "ctl": 36.5
+          "ctl": 36.4
         },
         {
           "d": "2026-12-19",
-          "ctl": 37.4
+          "ctl": 37.3
         },
         {
           "d": "2026-12-20",
-          "ctl": 38.2
+          "ctl": 38.1
         },
         {
           "d": "2026-12-21",
-          "ctl": 38.5
+          "ctl": 38.4
         },
         {
           "d": "2026-12-22",
-          "ctl": 38.8
+          "ctl": 38.7
         },
         {
           "d": "2026-12-23",
@@ -12016,11 +12239,11 @@
         },
         {
           "d": "2026-12-24",
-          "ctl": 38.2
+          "ctl": 38.1
         },
         {
           "d": "2026-12-25",
-          "ctl": 37.3
+          "ctl": 37.2
         },
         {
           "d": "2026-12-26",
@@ -12028,15 +12251,15 @@
         },
         {
           "d": "2026-12-27",
-          "ctl": 38.0
+          "ctl": 37.9
         },
         {
           "d": "2026-12-28",
-          "ctl": 38.6
+          "ctl": 38.5
         },
         {
           "d": "2026-12-29",
-          "ctl": 39.2
+          "ctl": 39.1
         },
         {
           "d": "2026-12-30",
@@ -12044,11 +12267,11 @@
         },
         {
           "d": "2026-12-31",
-          "ctl": 40.3
+          "ctl": 40.2
         },
         {
           "d": "2027-01-01",
-          "ctl": 40.8
+          "ctl": 40.7
         },
         {
           "d": "2027-01-02",
@@ -12060,15 +12283,15 @@
         },
         {
           "d": "2027-01-04",
-          "ctl": 42.7
+          "ctl": 42.6
         },
         {
           "d": "2027-01-05",
-          "ctl": 43.5
+          "ctl": 43.4
         },
         {
           "d": "2027-01-06",
-          "ctl": 44.3
+          "ctl": 44.2
         },
         {
           "d": "2027-01-07",
@@ -12076,11 +12299,11 @@
         },
         {
           "d": "2027-01-08",
-          "ctl": 44.0
+          "ctl": 43.9
         },
         {
           "d": "2027-01-09",
-          "ctl": 44.8
+          "ctl": 44.7
         },
         {
           "d": "2027-01-10",
@@ -12088,11 +12311,11 @@
         },
         {
           "d": "2027-01-11",
-          "ctl": 46.1
+          "ctl": 46.0
         },
         {
           "d": "2027-01-12",
-          "ctl": 46.6
+          "ctl": 46.5
         },
         {
           "d": "2027-01-13",
@@ -12112,7 +12335,7 @@
         },
         {
           "d": "2027-01-17",
-          "ctl": 49.1
+          "ctl": 49.0
         },
         {
           "d": "2027-01-18",
@@ -12120,7 +12343,7 @@
         },
         {
           "d": "2027-01-19",
-          "ctl": 50.8
+          "ctl": 50.7
         },
         {
           "d": "2027-01-20",
@@ -12132,7 +12355,7 @@
         },
         {
           "d": "2027-01-22",
-          "ctl": 53.2
+          "ctl": 53.1
         },
         {
           "d": "2027-01-23",
@@ -12156,11 +12379,11 @@
         },
         {
           "d": "2027-01-28",
-          "ctl": 50.1
+          "ctl": 50.0
         },
         {
           "d": "2027-01-29",
-          "ctl": 51.3
+          "ctl": 51.2
         },
         {
           "d": "2027-01-30",
@@ -12168,7 +12391,7 @@
         },
         {
           "d": "2027-01-31",
-          "ctl": 48.9
+          "ctl": 48.8
         },
         {
           "d": "2027-02-01",
@@ -12184,7 +12407,7 @@
         },
         {
           "d": "2027-02-04",
-          "ctl": 47.5
+          "ctl": 47.4
         },
         {
           "d": "2027-02-05",
@@ -12537,6 +12760,42 @@
         "toDisc": "bike",
         "hours": 72,
         "ok": true
+      },
+      {
+        "fromId": "29c5e88f",
+        "fromName": "FaF 4 Tær - 2 x 20",
+        "fromDate": "2027-02-19",
+        "fromDisc": "bike",
+        "toId": "0f871f99",
+        "toName": "Løb VO2 taper 4×3 Z4",
+        "toDate": "2027-03-02",
+        "toDisc": "run",
+        "hours": 264,
+        "ok": true
+      },
+      {
+        "fromId": "0f871f99",
+        "fromName": "Løb VO2 taper 4×3 Z4",
+        "fromDate": "2027-03-02",
+        "fromDisc": "run",
+        "toId": "aab651a7",
+        "toName": "Hegnet Half — kontrolleret tempo",
+        "toDate": "2027-03-07",
+        "toDisc": "run",
+        "hours": 120,
+        "ok": true
+      },
+      {
+        "fromId": "aab651a7",
+        "fromName": "Hegnet Half — kontrolleret tempo",
+        "fromDate": "2027-03-07",
+        "fromDisc": "run",
+        "toId": "f000f724",
+        "toName": "FaF 0 Test - FTP 20 min",
+        "toDate": "2027-03-26",
+        "toDisc": "bike",
+        "hours": 456,
+        "ok": true
       }
     ]
   },
@@ -12796,7 +13055,7 @@
     },
     "strengthWeek": {
       "done": 0,
-      "target": 2
+      "target": 3
     },
     "strengthWeeks": {
       "2026-11-16": 3,
@@ -12825,7 +13084,7 @@
             3,
             4
           ],
-          "text": "3 og 4 pas de to seneste uger (mål 2)"
+          "text": "3 og 4 pas de to seneste uger (mål 3)"
         },
         "recovery": {
           "level": null,
@@ -13136,7 +13395,7 @@
       }
     ],
     "frequency": {
-      "target": 2,
+      "target": 3,
       "thisWeek": 0,
       "weeks": [
         {
@@ -13182,9 +13441,9 @@
       "Styrke 3/2 · check-in —",
       "Cut-tjek: warn — 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (52, RECOVERY): TSS-mål 260 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
-      "Planændringer siden sidst: 4 — se martin_signals.md"
+      "Planændringer siden sidst: 5 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-14T07:34:59Z"
+    "generatedAt": "2026-12-14T08:38:06Z"
   },
   "proposals": [],
   "ftp": {
@@ -13201,17 +13460,12 @@
     "primary": "wkg",
     "status": "bagud",
     "color": "#C0392B",
-    "nextTest": null,
+    "nextTest": "2027-03-26",
     "history": [
       {
         "date": "2026-07-28",
         "ftpW": 278,
         "source": "test_ftp20 indendørs (seed 11/9-2026)"
-      },
-      {
-        "date": "2026-10-08",
-        "ftpW": 284,
-        "source": "set_zones"
       },
       {
         "date": "2026-10-08",
