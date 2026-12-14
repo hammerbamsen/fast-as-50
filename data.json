@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14 07:22",
+    "updated": "2026-12-14 08:34",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "33,0",
+      "value": "32,9",
       "unit": "",
       "sub": "Uge 51-mål 55 · BASE+",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-13,4",
+      "value": "-13,3",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -70,16 +70,16 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "0",
+      "value": "58",
       "unit": "TSS",
-      "sub": "0 af 532 planlagt TSS",
-      "color": "#7A6A58"
+      "sub": "58 af 532 planlagt TSS",
+      "color": "#C0392B"
     },
     "bikeKm": {
-      "value": "0,0",
+      "value": "44,6",
       "unit": "km",
       "sub": "Cykel denne uge",
-      "color": "#7A6A58"
+      "color": "#E67E22"
     },
     "swimM": {
       "value": "0",
@@ -117,9 +117,9 @@
     "target": 6,
     "streak": 2
   },
-  "coachSpeech": "Uge 51, BASE+ mesouge 1/1 — volumen bygges nu, og readiness er grøn: brug det. {HL} Ugen starter i dag — ingen pas er gennemført endnu. Dagens plan er 80 min ren Z2 på ERG.",
-  "coachHighlight": "Ryd cyklen og kør FaF 1 Z2 - Grundtur 80 i 80 min på ERG. Ren Z2 — skal føles kedeligt.",
-  "weekFocus": "Byg Z2-fundament og hold AF resten af ugen",
+  "coachSpeech": "Uge 51, BASE+ mesouge 1/1 — cuttet er startet, og alkohol er den største trussel mod fremdriften lige nu. {HL} Dagens Z2-tur på 80 min er i hus — 81 min og 58 TSS, præcis som planlagt. CTL er 32,9 mod et mål på 55,0; i BASE+ bygger vi gradvist op, og ugen er netop startet.",
+  "coachHighlight": "Stop alkohol resten af ugen — i dag og frem til søndag: nul genstande.",
+  "weekFocus": "Nul alkohol, hold Z2-disciplin og beskyt søvnen",
   "today": [
     {
       "discipline": "bike",
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -135,11 +135,18 @@
       "day": "Man",
       "disc": "bike",
       "label": "FaF 1 Z2 - Grundtur 80",
-      "done": false,
+      "done": true,
       "planned_tss": 60,
       "planned_mins": 80,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 97,
+      "actual_tss": 58,
+      "actual_name": "FaF 1 Z2 - Grundtur 80",
+      "actual_mins": 81,
+      "actual_distance_m": 44621.35,
+      "intervals_compliance": 96.7
     },
     {
       "day": "Tir",
@@ -238,7 +245,7 @@
     30.0,
     31.0,
     32.3,
-    33.0
+    32.9
   ],
   "weightHistory": [
     {
@@ -1928,7 +1935,7 @@
     },
     {
       "date": "2026-12-14",
-      "v": -13.5,
+      "v": -13.2,
       "real": true
     }
   ],
@@ -2318,11 +2325,18 @@
           "day": "Man",
           "disc": "bike",
           "label": "FaF 1 Z2 - Grundtur 80",
-          "done": false,
+          "done": true,
           "planned_tss": 60,
           "planned_mins": 80,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 97,
+          "actual_tss": 58,
+          "actual_name": "FaF 1 Z2 - Grundtur 80",
+          "actual_mins": 81,
+          "actual_distance_m": 44621.35,
+          "intervals_compliance": 96.7
         },
         {
           "day": "Tir",
@@ -2407,7 +2421,7 @@
         }
       ],
       "blockType": "BASE+",
-      "focus": "Byg Z2-fundament og hold AF resten af ugen"
+      "focus": "Nul alkohol, hold Z2-disciplin og beskyt søvnen"
     },
     "16": {
       "sessions": [
@@ -2985,8 +2999,9 @@
     }
   ],
   "train_mins": {
+    "bike": 81.0,
     "planned": 708.0,
-    "actual_total": 0
+    "actual_total": 81.0
   },
   "fatHistory": [
     {
@@ -3324,8 +3339,8 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 99 af 357 · Mandag · Uge 51</strong></p><p class=\"coach-sec coach-big\">Uge 51, BASE+ mesouge 1/1 — volumen bygges nu, og readiness er grøn: brug det.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Ugen starter i dag — ingen pas er gennemført endnu. Dagens plan er 80 min ren Z2 på ERG. CTL er 33,0 mod et mål på 55,0, og det er netop derfor ugen har 532 planlagte TSS-point: BASE+ handler om at bygge volumen tålmodigt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 74,4 kg mod plan på 74,4 kg — du er præcis på sporet. Fedtsnit er 22,3 % mod forventet 22,4 % — ingen afvigelse at handle på.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 AF-dag denne uge mod et mål på 6 — og 1 dag med 3+ genstande de seneste 7 dage. En klynge på 4 drikkedage i træk rammer HRV hårdere end spredte dage; hold AF resten af ugen. Protein er registreret 5 af 6 dage — fortsæt det.</p>",
-  "coachAssessmentTs": "07:22",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 99 af 357 · Mandag · Uge 51</strong></p><p class=\"coach-sec coach-big\">Uge 51, BASE+ mesouge 1/1 — cuttet er startet, og alkohol er den største trussel mod fremdriften lige nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Dagens Z2-tur på 80 min er i hus — 81 min og 58 TSS, præcis som planlagt. CTL er 32,9 mod et mål på 55,0; i BASE+ bygger vi gradvist op, og ugen er netop startet.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 74,4 kg mod planlagt 74,4 kg — du er præcis på plan. Fedt-snittet er stabil — serien er for kort til at fastslå en retning.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 AF-dag denne uge mod et mål på 6, og der var 1 dag med 3+ genstande de seneste 7 dage — det er det der koster søvn og muskelproteinsyntese. Protein er registreret 5 af 6 dage, søvn-snittet er 8,2 t — det er solidt.</p>",
+  "coachAssessmentTs": "08:34",
   "commute_pairing_warnings": [],
   "warnings": [
     {
@@ -3343,7 +3358,7 @@
       "source": "rule"
     }
   ],
-  "tsb": -13.4,
+  "tsb": -13.3,
   "swimHistory": [
     {
       "week": 1,
@@ -3436,7 +3451,7 @@
       "cumulative": 5500.0
     }
   ],
-  "coachAssessmentLastActId": null,
+  "coachAssessmentLastActId": "i222459398",
   "weekFocusWeek": 15,
   "coachAssessmentPlanAtGen": "FaF 1 Z2 - Grundtur 80",
   "weightGoal": 69.5,
@@ -3690,8 +3705,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-14T06:22:41.280320",
-  "coachAssessmentTsFull": "2026-12-14T06:22:41",
+  "credentialsCheckedTs": "2026-12-14T07:35:16.058341",
+  "coachAssessmentTsFull": "2026-12-14T07:35:16",
   "coachAssessmentWeightAtGen": 74.3,
   "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
@@ -3791,7 +3806,8 @@
     "11": 226,
     "12": 305,
     "13": 300,
-    "14": 336
+    "14": 336,
+    "15": 58
   },
   "racesUpcoming": [
     {
@@ -4077,6 +4093,15 @@
         "hr": 138,
         "name": "FaF 1 Z2",
         "id": "i221578866"
+      },
+      {
+        "date": "2026-12-14",
+        "v": 1.348,
+        "real": true,
+        "mins": 81,
+        "hr": 135,
+        "name": "FaF 1 Z2 - Grundtur 80",
+        "id": "i222459398"
       }
     ]
   },
@@ -4091,10 +4116,10 @@
       "thin": true
     },
     "bike": {
-      "current": 1.2,
+      "current": 1.274,
       "previous": 1.469,
-      "pct": -18.3,
-      "n": 3,
+      "pct": -13.3,
+      "n": 4,
       "n_prev": 4,
       "window": 42,
       "thin": false
@@ -5292,7 +5317,7 @@
         "mesoWeek": "1/1",
         "ctlTarget": 55,
         "tssTarget": 500,
-        "tssActual": null,
+        "tssActual": 58,
         "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør, Tær 2×20 tor. Aktivering 60 tir (flyttet fra 22/12).",
         "note": null,
         "quota": {
@@ -5435,7 +5460,14 @@
           "FaF 5 VO2 - 5 x 3",
           "FaF 1 Z2 - Langtur 4 t"
         ],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "z5_per_session",
+            "text": "16 min Z5 i ét pas 2027-01-12 (FaF 5 VO2 - 5 x 3) — Friel: ca. 16 min",
+            "historic": false
+          }
+        ],
         "races": [],
         "travel": null,
         "isCurrent": false,
@@ -5588,7 +5620,14 @@
           "FaF 5 VO2 - 5 x 3",
           "FaF 4 Tær - 2 x 20"
         ],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "z5_per_session",
+            "text": "16 min Z5 i ét pas 2027-02-16 (FaF 5 VO2 - 5 x 3) — Friel: ca. 16 min",
+            "historic": false
+          }
+        ],
         "races": [],
         "travel": null,
         "isCurrent": false,
@@ -5648,7 +5687,14 @@
           "moderat": 0
         },
         "keySessions": [],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "race_tsb",
+            "text": "TSB 25.4 på race-dag (Hegnet Half) — over +25, mulig overtaper",
+            "historic": false
+          }
+        ],
         "races": [
           {
             "name": "Hegnet Half",
@@ -6035,7 +6081,7 @@
           {
             "level": "WARN",
             "rule": "race_tsb",
-            "text": "TSB 1.0 på race-dag (Santini Stelvio Gran Fondo (lang rute)) — mål +5 til +15",
+            "text": "TSB 4.6 på race-dag (Santini Stelvio Gran Fondo (lang rute)) — mål +5 til +15",
             "historic": false
           }
         ],
@@ -6396,7 +6442,7 @@
           {
             "level": "WARN",
             "rule": "race_tsb",
-            "text": "TSB 0.1 på race-dag (Tour des Stations Ultrafondo) — mål +5 til +15",
+            "text": "TSB 0.6 på race-dag (Tour des Stations Ultrafondo) — mål +5 til +15",
             "historic": false
           }
         ],
@@ -9499,14 +9545,15 @@
                 "erg": true,
                 "purpose": "Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
                 "zwiftName": "FaF 1 Z2 - Grundtur 80",
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 81,
+                "actualTss": 58,
                 "note": "Forkortet udgave af søndagens langtur. Ren Z2, ERG. Styrke B flyttet til tir 15/12.",
                 "isKey": false,
                 "optional": false,
                 "start": "07:00",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               }
             ],
             "restNote": null,
@@ -11927,7 +11974,7 @@
           "week": 15,
           "programId": "tds-2027",
           "start": "2026-12-14",
-          "ctl": 33.0
+          "ctl": 32.9
         }
       ],
       "projection": [
@@ -12013,143 +12060,143 @@
         },
         {
           "d": "2027-01-04",
-          "ctl": 40.9
+          "ctl": 42.7
         },
         {
           "d": "2027-01-05",
-          "ctl": 39.9
+          "ctl": 43.5
         },
         {
           "d": "2027-01-06",
-          "ctl": 38.9
+          "ctl": 44.3
         },
         {
           "d": "2027-01-07",
-          "ctl": 38.0
+          "ctl": 45.0
         },
         {
           "d": "2027-01-08",
-          "ctl": 37.1
+          "ctl": 44.0
         },
         {
           "d": "2027-01-09",
-          "ctl": 36.2
+          "ctl": 44.8
         },
         {
           "d": "2027-01-10",
-          "ctl": 35.4
+          "ctl": 45.5
         },
         {
           "d": "2027-01-11",
-          "ctl": 34.5
+          "ctl": 46.1
         },
         {
           "d": "2027-01-12",
-          "ctl": 33.7
+          "ctl": 46.6
         },
         {
           "d": "2027-01-13",
-          "ctl": 32.9
+          "ctl": 47.1
         },
         {
           "d": "2027-01-14",
-          "ctl": 32.1
+          "ctl": 47.6
         },
         {
           "d": "2027-01-15",
-          "ctl": 31.3
+          "ctl": 48.1
         },
         {
           "d": "2027-01-16",
-          "ctl": 30.6
+          "ctl": 48.6
         },
         {
           "d": "2027-01-17",
-          "ctl": 29.9
+          "ctl": 49.1
         },
         {
           "d": "2027-01-18",
-          "ctl": 29.2
+          "ctl": 49.9
         },
         {
           "d": "2027-01-19",
-          "ctl": 28.5
+          "ctl": 50.8
         },
         {
           "d": "2027-01-20",
-          "ctl": 27.8
+          "ctl": 51.6
         },
         {
           "d": "2027-01-21",
-          "ctl": 27.1
+          "ctl": 52.4
         },
         {
           "d": "2027-01-22",
-          "ctl": 26.5
+          "ctl": 53.2
         },
         {
           "d": "2027-01-23",
-          "ctl": 25.8
+          "ctl": 53.9
         },
         {
           "d": "2027-01-24",
-          "ctl": 25.2
+          "ctl": 52.6
         },
         {
           "d": "2027-01-25",
-          "ctl": 24.6
+          "ctl": 51.4
         },
         {
           "d": "2027-01-26",
-          "ctl": 24.0
+          "ctl": 52.5
         },
         {
           "d": "2027-01-27",
-          "ctl": 23.5
+          "ctl": 51.3
         },
         {
           "d": "2027-01-28",
-          "ctl": 22.9
+          "ctl": 50.1
         },
         {
           "d": "2027-01-29",
-          "ctl": 22.4
+          "ctl": 51.3
         },
         {
           "d": "2027-01-30",
-          "ctl": 21.8
+          "ctl": 50.0
         },
         {
           "d": "2027-01-31",
-          "ctl": 21.3
+          "ctl": 48.9
         },
         {
           "d": "2027-02-01",
-          "ctl": 20.8
+          "ctl": 47.7
         },
         {
           "d": "2027-02-02",
-          "ctl": 20.3
+          "ctl": 48.1
         },
         {
           "d": "2027-02-03",
-          "ctl": 19.8
+          "ctl": 47.0
         },
         {
           "d": "2027-02-04",
-          "ctl": 19.4
+          "ctl": 47.5
         },
         {
           "d": "2027-02-05",
-          "ctl": 18.9
+          "ctl": 46.3
         },
         {
           "d": "2027-02-06",
-          "ctl": 18.4
+          "ctl": 45.2
         },
         {
           "d": "2027-02-07",
-          "ctl": 18.0
+          "ctl": 45.7
         }
       ],
       "targets": [
@@ -12494,45 +12541,44 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-14T06:22:41Z",
-    "inputsHash": "b82fec75668d1491194f324abe0a5623bcefa934",
+    "generatedAt": "2026-12-14T07:35:16Z",
+    "inputsHash": "21fc0358956f8398f5df5f8ca75d35aeed272285",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Ryd cyklen og kør FaF 1 Z2 - Grundtur 80 i 80 min på ERG. Ren Z2 — skal føles kedeligt.",
-      "why": "Readiness er HIGH med HRV på 55 og hvilepuls på 43. Brug det til at bygge det fundament, der holder VO2max oppe de næste 30 år."
+      "action": "Stop alkohol resten af ugen — i dag og frem til søndag: nul genstande.",
+      "why": "4 drikkedage i træk presser HRV og muskelproteinsyntese midt i en aktiv cut-uge. Restitutionen skal beskyttes, ikke undermineres."
     },
     "training": {
-      "text": "Ugen starter i dag — ingen pas er gennemført endnu. Dagens plan er 80 min ren Z2 på ERG. CTL er 33,0 mod et mål på 55,0, og det er netop derfor ugen har 532 planlagte TSS-point: BASE+ handler om at bygge volumen tålmodigt.",
+      "text": "Dagens Z2-tur på 80 min er i hus — 81 min og 58 TSS, præcis som planlagt. CTL er 32,9 mod et mål på 55,0; i BASE+ bygger vi gradvist op, og ugen er netop startet.",
       "refs": [
         80.0,
-        33.0,
-        55.0,
-        532.0
+        81.0,
+        58.0,
+        32.9,
+        55.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 74,4 kg mod plan på 74,4 kg — du er præcis på sporet. Fedtsnit er 22,3 % mod forventet 22,4 % — ingen afvigelse at handle på.",
+      "text": "7-dages snit er 74,4 kg mod planlagt 74,4 kg — du er præcis på plan. Fedt-snittet er stabil — serien er for kort til at fastslå en retning.",
       "refs": [
         74.4,
-        74.4,
-        22.3,
-        22.4
+        74.4
       ]
     },
     "habits": {
-      "text": "1 AF-dag denne uge mod et mål på 6 — og 1 dag med 3+ genstande de seneste 7 dage. En klynge på 4 drikkedage i træk rammer HRV hårdere end spredte dage; hold AF resten af ugen. Protein er registreret 5 af 6 dage — fortsæt det.",
+      "text": "1 AF-dag denne uge mod et mål på 6, og der var 1 dag med 3+ genstande de seneste 7 dage — det er det der koster søvn og muskelproteinsyntese. Protein er registreret 5 af 6 dage, søvn-snittet er 8,2 t — det er solidt.",
       "refs": [
         1.0,
         6.0,
         1.0,
-        4.0,
         5.0,
-        6.0
+        6.0,
+        8.2
       ]
     },
-    "bigPicture": "Uge 51, BASE+ mesouge 1/1 — volumen bygges nu, og readiness er grøn: brug det.",
-    "weekFocus": "Byg Z2-fundament og hold AF resten af ugen",
+    "bigPicture": "Uge 51, BASE+ mesouge 1/1 — cuttet er startet, og alkohol er den største trussel mod fremdriften lige nu.",
+    "weekFocus": "Nul alkohol, hold Z2-disciplin og beskyt søvnen",
     "weekFocusFor": 15,
     "warnings": [
       {
@@ -13122,14 +13168,14 @@
     }
   },
   "weekTss": {
-    "actual": 0,
+    "actual": 58,
     "planned": 532
   },
   "martinMail": {
     "week": 15,
     "isoWeek": 51,
     "lines": [
-      "Uge 51: TSS 0 af 532 (0 %) · CTL 33,0 (mål 55) · TSB −13,4",
+      "Uge 51: TSS 58 af 532 (11 %) · CTL 32,9 (mål 55) · TSB −13,3",
       "Vægt 7d 74,4 kg · fedt 14d 22,4 % · på plan mod glidepath (74,4)",
       "HRV 7d 37 (28d 37) · hvilepuls 47 · søvn 7d 8,2 t",
       "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
@@ -13138,7 +13184,7 @@
       "Næste uge (52, RECOVERY): TSS-mål 260 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
       "Planændringer siden sidst: 4 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-14T06:22:23Z"
+    "generatedAt": "2026-12-14T07:34:59Z"
   },
   "proposals": [],
   "ftp": {
@@ -13256,8 +13302,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-14",
-    "ctl": 33.0,
-    "atl": 46.4
+    "ctl": 32.9,
+    "atl": 46.2
   },
   "vo2": {
     "weeks": [
@@ -13461,5 +13507,23 @@
       }
     ],
     "kolonne": ">4t"
+  },
+  "aerobicFlag": {
+    "date": "2026-12-14",
+    "discipline": "bike",
+    "name": "FaF 1 Z2 - Grundtur 80",
+    "id": "i222459398",
+    "ef": 1.348,
+    "baseline": 1.2,
+    "pct": 12.3,
+    "n_baseline": 3,
+    "level": "ok",
+    "flagged": false,
+    "avg_hr": 135,
+    "start_hour": 7,
+    "temp_c": null,
+    "afternoon": false,
+    "warm": false,
+    "time_of_day_comparable": true
   }
 }
