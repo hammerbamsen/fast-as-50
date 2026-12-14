@@ -414,7 +414,7 @@
           "tssTarget": 500,
           "location": "Gentofte",
           "wkgTarget": 3.6,
-          "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør. Fartlek 5 min Z5 tir. Tærskelpasset fre udgår — laktattærskel står slet ikke på Preparation-listen.",
+          "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør, Tær 2×20 tor. Aktivering 60 tir (flyttet fra 22/12).",
           "quota": {
             "haard": 1,
             "moderat": 2
@@ -431,7 +431,7 @@
           "location": "Gentofte / jul",
           "note": "Jul. Planlagt lav — ikke en fiasko.",
           "wkgTarget": 3.6,
-          "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, aktivering tir. Lav uge med vilje.",
+          "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, VO2 10×1 tir. Lav uge med vilje.",
           "quota": {
             "haard": 0,
             "moderat": 1
@@ -10803,6 +10803,81 @@
                 "name": "Styrke B · Functional 4 · 3 runder",
                 "type": "WeightTraining"
               }
+            },
+            {
+              "id": "514a8dd7",
+              "libraryId": "z2_aabnere_60",
+              "workout": {
+                "name": "FaF 1 Z2 - Aktivering 60",
+                "type": "Ride",
+                "moving_time": 3600,
+                "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 20m 62% FTP\n\n4x \n- Aktivering 95+ rpm 2m 85% FTP @ 95 rpm\n- Let 3m 48% FTP\n\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.\n\nBenene skal føles lette bagefter — ellers var det for hårdt. Ikke et træningspas.",
+                "workout_doc": {
+                  "steps": [
+                    {
+                      "ramp": true,
+                      "power": {
+                        "start": 45,
+                        "end": 62,
+                        "units": "%ftp"
+                      },
+                      "duration": 600,
+                      "warmup": true,
+                      "text": "Varm-op"
+                    },
+                    {
+                      "power": {
+                        "start": 62,
+                        "end": 62,
+                        "units": "%ftp"
+                      },
+                      "duration": 1200,
+                      "text": "Zone 2 62% FTP"
+                    },
+                    {
+                      "reps": 4,
+                      "text": "4x",
+                      "steps": [
+                        {
+                          "power": {
+                            "start": 85,
+                            "end": 85,
+                            "units": "%ftp"
+                          },
+                          "duration": 120,
+                          "text": "Aktivering 95+ rpm 85% FTP",
+                          "cadence": {
+                            "start": 95,
+                            "end": 95,
+                            "units": "rpm"
+                          }
+                        },
+                        {
+                          "power": {
+                            "start": 48,
+                            "end": 48,
+                            "units": "%ftp"
+                          },
+                          "duration": 180,
+                          "text": "Let 48% FTP"
+                        }
+                      ]
+                    },
+                    {
+                      "ramp": true,
+                      "power": {
+                        "start": 62,
+                        "end": 40,
+                        "units": "%ftp"
+                      },
+                      "duration": 600,
+                      "cooldown": true,
+                      "text": "Cool-down"
+                    }
+                  ]
+                }
+              },
+              "note": "Flyttet fra tir 22/12 — lagt i uge 51, så juleugen kun har nøglepasset."
             }
           ]
         },
@@ -11245,81 +11320,6 @@
         {
           "date": "2026-12-22",
           "entries": [
-            {
-              "id": "009aaf10",
-              "libraryId": "z2_aabnere_60",
-              "workout": {
-                "name": "FaF 1 Z2 - Aktivering 60",
-                "type": "Ride",
-                "moving_time": 3600,
-                "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 20m 62% FTP\n\n4x \n- Aktivering 95+ rpm 2m 85% FTP @ 95 rpm\n- Let 3m 48% FTP\n\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.\n\nBenene skal føles lette bagefter — ellers var det for hårdt. Ikke et træningspas.",
-                "workout_doc": {
-                  "steps": [
-                    {
-                      "ramp": true,
-                      "power": {
-                        "start": 45,
-                        "end": 62,
-                        "units": "%ftp"
-                      },
-                      "duration": 600,
-                      "warmup": true,
-                      "text": "Varm-op"
-                    },
-                    {
-                      "power": {
-                        "start": 62,
-                        "end": 62,
-                        "units": "%ftp"
-                      },
-                      "duration": 1200,
-                      "text": "Zone 2 62% FTP"
-                    },
-                    {
-                      "reps": 4,
-                      "text": "4x",
-                      "steps": [
-                        {
-                          "power": {
-                            "start": 85,
-                            "end": 85,
-                            "units": "%ftp"
-                          },
-                          "duration": 120,
-                          "text": "Aktivering 95+ rpm 85% FTP",
-                          "cadence": {
-                            "start": 95,
-                            "end": 95,
-                            "units": "rpm"
-                          }
-                        },
-                        {
-                          "power": {
-                            "start": 48,
-                            "end": 48,
-                            "units": "%ftp"
-                          },
-                          "duration": 180,
-                          "text": "Let 48% FTP"
-                        }
-                      ]
-                    },
-                    {
-                      "ramp": true,
-                      "power": {
-                        "start": 62,
-                        "end": 40,
-                        "units": "%ftp"
-                      },
-                      "duration": 600,
-                      "cooldown": true,
-                      "text": "Cool-down"
-                    }
-                  ]
-                }
-              },
-              "note": "Recovery — benene skal føles lette bagefter."
-            },
             {
               "id": "76da359d",
               "libraryId": "vo2_10x1",
@@ -13327,7 +13327,7 @@
         "tssTarget": 500,
         "location": "Gentofte",
         "wkgTarget": 3.6,
-        "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør. Fartlek 5 min Z5 tir. Tærskelpasset fre udgår — laktattærskel står slet ikke på Preparation-listen.",
+        "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør, Tær 2×20 tor. Aktivering 60 tir (flyttet fra 22/12).",
         "quota": {
           "haard": 1,
           "moderat": 2
@@ -13344,7 +13344,7 @@
         "location": "Gentofte / jul",
         "note": "Jul. Planlagt lav — ikke en fiasko.",
         "wkgTarget": 3.6,
-        "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, aktivering tir. Lav uge med vilje.",
+        "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, VO2 10×1 tir. Lav uge med vilje.",
         "quota": {
           "haard": 0,
           "moderat": 1
