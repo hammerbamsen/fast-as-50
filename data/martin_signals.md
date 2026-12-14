@@ -395,3 +395,7 @@
 - **onsdag 2027-03-03** (uge 26, apply_proposal): hviledag → Styrke B · Functional 4 · 3 runder (45 min)
 - **søndag 2027-03-07** (uge 26, apply_proposal): hviledag → Hegnet Half — kontrolleret tempo (105 min) [hårdt, langt]
 - **fredag 2027-03-26** (uge 29, apply_proposal): hviledag → FaF 0 Test - FTP 20 min (53 min)
+
+### Planændring 14/12 11:42
+- **torsdag 2027-01-21** (uge 20, apply_proposal): FaF 6 Bjerg - TdS 2 x 45 træning (134 min) [langt] → Svøm 1500m let teknisk (45 min)
+- **fredag 2027-01-22** (uge 20, apply_proposal): Svøm 1500m let teknisk (45 min) → FaF 6 Bjerg - TdS 2 x 45 træning (134 min) [langt]
