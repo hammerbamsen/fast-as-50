@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14 06:38",
+    "updated": "2026-12-14 06:40",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "33,4",
+      "value": "33,0",
       "unit": "",
       "sub": "Uge 51-mål 55 · BASE+",
       "color": "#C0392B"
     },
     "tsb": {
-      "value": "-15,1",
+      "value": "-13,4",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -72,7 +72,7 @@
     "tssComp": {
       "value": "0",
       "unit": "TSS",
-      "sub": "0 af 527 planlagt TSS",
+      "sub": "0 af 487 planlagt TSS",
       "color": "#7A6A58"
     },
     "bikeKm": {
@@ -88,9 +88,9 @@
       "color": "#7A6A58"
     },
     "afStreak": {
-      "value": "0",
+      "value": "1",
       "unit": "",
-      "sub": "af 6 denne uge · snit 4 uger 3,0 · streak 1",
+      "sub": "af 6 denne uge · snit 4 uger 3,0 · streak 2",
       "color": "#59182A"
     },
     "ftp": {
@@ -106,20 +106,20 @@
       "color": "#7F8C8D"
     },
     "protein": {
-      "value": "4",
+      "value": "5",
       "unit": "/7",
-      "sub": "3/3-dage · 4 uger 5,2",
-      "color": "#E67E22"
+      "sub": "3/3-dage · 4 uger 5,5",
+      "color": "#27AE60"
     }
   },
   "af": {
-    "weekDone": 0,
+    "weekDone": 1,
     "target": 6,
-    "streak": 1
+    "streak": 2
   },
-  "coachSpeech": "Uge 51, BASE+, uge 1/1 — cuttet kører, men alkohol-klyngen de seneste 4 dage kræver handling nu. {HL} Ugen starter blank — 0 af 9 pas er gennemført. I dag venter 80 min ren Z2 på cyklen (ERG). CTL er 33,4 mod et mål på 55,0 — det hentes med tålmodighed, ikke ved at skrue op for intensiteten.",
-  "coachHighlight": "Ryd cyklen frem og gennemfør FaF 1 Z2 - Grundtur 80 i ERG, 80 min ren Z2 — kedeligt er korrekt.",
-  "weekFocus": "Byg aerob base — alkoholfri uge holder cuttet på sporet",
+  "coachSpeech": "Uge 51, BASE+ uge 1/1 — volumen og Z2 er valutaen; CTL er 33 mod mål 55, og cut kræver alkoholfri uge nu. {HL} Ugen starter i dag — ingen pas er gennemført endnu. Dagens plan er 80 min Z2 på cyklen (ERG). CTL er 33,0 mod et mål på 55,0 — det er BASE+, og underskuddet lukkes med volumen, ikke intensitet.",
+  "coachHighlight": "Ryd på cyklen: 80 min Z2, ERG — ren zone 2, det skal føles kedeligt.",
+  "weekFocus": "Byg Z2-volumen, hold alkohol-fri og beskyt tærskelpas torsdag",
   "today": [
     {
       "discipline": "bike",
@@ -140,15 +140,6 @@
       "planned_mins": 80,
       "planned_distance_m": null,
       "today": true
-    },
-    {
-      "day": "Tir",
-      "disc": "bike",
-      "label": "FaF 5 VO2 - 10 x 1",
-      "done": false,
-      "planned_tss": 40,
-      "planned_mins": 53,
-      "planned_distance_m": null
     },
     {
       "day": "Tir",
@@ -237,8 +228,8 @@
     28.1,
     30.0,
     31.0,
-    32.7,
-    33.4
+    32.3,
+    33.0
   ],
   "weightHistory": [
     {
@@ -1923,12 +1914,12 @@
     },
     {
       "date": "2026-12-13",
-      "v": -14.0,
+      "v": -12.0,
       "real": true
     },
     {
       "date": "2026-12-14",
-      "v": -15.1,
+      "v": -13.5,
       "real": true
     }
   ],
@@ -2126,7 +2117,8 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-12": 1,
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-14": 0
   },
   "all_weeks": {
     "13": {
@@ -2325,15 +2317,6 @@
         },
         {
           "day": "Tir",
-          "disc": "bike",
-          "label": "FaF 5 VO2 - 10 x 1",
-          "done": false,
-          "planned_tss": 40,
-          "planned_mins": 53,
-          "planned_distance_m": null
-        },
-        {
-          "day": "Tir",
           "disc": "strength",
           "label": "Styrke B · Functional 4 · 3 runder",
           "done": false,
@@ -2406,7 +2389,7 @@
         }
       ],
       "blockType": "BASE+",
-      "focus": "Byg aerob base — alkoholfri uge holder cuttet på sporet"
+      "focus": "Byg Z2-volumen, hold alkohol-fri og beskyt tærskelpas torsdag"
     },
     "16": {
       "sessions": [
@@ -2428,6 +2411,16 @@
           "today": false,
           "planned_tss": 45,
           "planned_mins": 60,
+          "planned_distance_m": null
+        },
+        {
+          "day": "Tir",
+          "disc": "bike",
+          "label": "FaF 5 VO2 - 10 x 1",
+          "done": false,
+          "today": false,
+          "planned_tss": 40,
+          "planned_mins": 53,
           "planned_distance_m": null
         },
         {
@@ -2684,13 +2677,13 @@
       "week": 15,
       "iso": 51,
       "monday": "2026-12-14",
-      "done": 0,
+      "done": 1,
       "total": 1,
       "label": "Uge 51"
     }
   ],
   "train_mins": {
-    "planned": 701.0,
+    "planned": 648.0,
     "actual_total": 0
   },
   "fatHistory": [
@@ -3029,8 +3022,8 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 99 af 357 · Mandag · Uge 51</strong></p><p class=\"coach-sec coach-big\">Uge 51, BASE+, uge 1/1 — cuttet kører, men alkohol-klyngen de seneste 4 dage kræver handling nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Ugen starter blank — 0 af 9 pas er gennemført. I dag venter 80 min ren Z2 på cyklen (ERG). CTL er 33,4 mod et mål på 55,0 — det hentes med tålmodighed, ikke ved at skrue op for intensiteten.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 2,4 kg over planens forventning på 72,1 kg — raten er 0,38 kg/uge mod målet på 0,27 kg/uge, og det går den forkerte vej. Fedt-snittet er stabil (28-dages ændring på -0,2 procentpoint er under tærsklen).</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med 3+ genstande og 4 drikkedage i træk (9/12–12/12) — klynger rammer HRV og muskelproteinsyntese hårdere end spredte dage. Protein registreret 4 af 7 dage — mangler mindst én dag.</p>",
-  "coachAssessmentTs": "06:38",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 99 af 357 · Mandag · Uge 51</strong></p><p class=\"coach-sec coach-big\">Uge 51, BASE+ uge 1/1 — volumen og Z2 er valutaen; CTL er 33 mod mål 55, og cut kræver alkoholfri uge nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Ugen starter i dag — ingen pas er gennemført endnu. Dagens plan er 80 min Z2 på cyklen (ERG). CTL er 33,0 mod et mål på 55,0 — det er BASE+, og underskuddet lukkes med volumen, ikke intensitet. Tærskelpas torsdag er ugens eneste hårde pas.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 2,4 kg over planen og stiger — det er et reelt signal under dit cut. Protein ved hvert måltid og AF resten af ugen er de to håndtag.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 AF-dag denne uge mod et mål på 6, og 1 dag med 3+ genstande de seneste 7 dage — alkohol i klynger rammer HRV hårdere end spredte dage. Protein er registreret 5 af 6 dage — det holder. Søvn 8,2 timer i snit og energi 3,3 — begge OK.</p>",
+  "coachAssessmentTs": "06:40",
   "commute_pairing_warnings": [],
   "warnings": [
     {
@@ -3046,23 +3039,9 @@
       "message": "Cut-tjek: 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
       "action": null,
       "source": "rule"
-    },
-    {
-      "type": "quota",
-      "level": "warn",
-      "message": "Kvoten for hårde pas er 1 denne uge — planen indeholder allerede 2 hårde (VO2 tirsdag + tærskel torsdag). Tirsdag–torsdag er kun 48 t, hvilket også bryder 72 t-reglen.",
-      "action": {
-        "label": "Flyt tærskel til fredag",
-        "edit": {
-          "action": "move",
-          "entryId": "59ffd727",
-          "toDate": "2026-12-19"
-        }
-      },
-      "source": "ai"
     }
   ],
-  "tsb": -15.1,
+  "tsb": -13.4,
   "swimHistory": [
     {
       "week": 1,
@@ -3409,10 +3388,10 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-14T05:38:39.027818",
-  "coachAssessmentTsFull": "2026-12-14T05:38:39",
+  "credentialsCheckedTs": "2026-12-14T05:41:14.305685",
+  "coachAssessmentTsFull": "2026-12-14T05:41:14",
   "coachAssessmentWeightAtGen": 74.4,
-  "coachAssessmentAfAtGen": 0,
+  "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
   "coachAssessmentFatAtGen": 22.5,
   "zones": {
@@ -4524,13 +4503,13 @@
     },
     {
       "date": "2026-12-14",
-      "alkohol": null,
-      "protein": null,
-      "energi": null,
+      "alkohol": 0,
+      "protein": 2,
+      "energi": 4,
       "sult": null
     }
   ],
-  "energy7": 3.2,
+  "energy7": 3.3,
   "af_kind": {
     "2026-11-20": "faa",
     "2026-11-28": "faa",
@@ -5019,21 +4998,14 @@
           "moderat": 2
         },
         "quotaUsed": {
-          "haard": 2,
+          "haard": 1,
           "moderat": 1
         },
         "keySessions": [
-          "FaF 5 VO2 - 10 x 1",
-          "FaF 4 Tær - 2 x 20"
+          "FaF 4 Tær - 2 x 20",
+          "FaF 1 Z2 - Lang Z2 2 t"
         ],
-        "flags": [
-          {
-            "level": "WARN",
-            "rule": "low_readiness",
-            "text": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
-            "historic": false
-          }
-        ],
+        "flags": [],
         "races": [],
         "travel": null,
         "isCurrent": true,
@@ -5058,10 +5030,11 @@
           "moderat": 1
         },
         "quotaUsed": {
-          "haard": 0,
+          "haard": 1,
           "moderat": 0
         },
         "keySessions": [
+          "FaF 5 VO2 - 10 x 1",
           "FaF 1 Z2 - Lang Z2 2 t"
         ],
         "flags": [],
@@ -9227,26 +9200,6 @@
             "weekday": "Tir",
             "entries": [
               {
-                "id": "76da359d",
-                "name": "FaF 5 VO2 - 10 x 1",
-                "type": "Ride",
-                "disc": "bike",
-                "mins": 53,
-                "libraryId": "vo2_10x1",
-                "load": "haard",
-                "erg": true,
-                "purpose": "Kort og brutalt. 55 minutter i alt — passer efter en lang arbejdsdag.",
-                "zwiftName": "FaF 5 VO2 - 10 x 1",
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
-                "note": "Ugens hårde pas. Kun hvis HRV er i normalområdet og hvilepulsen normal i morges — ellers Z2 Rolig 60. Kør i ERG.",
-                "isKey": true,
-                "optional": false,
-                "start": "07:30",
-                "startFixed": false
-              },
-              {
                 "id": "f7a41407",
                 "name": "Styrke B · Functional 4 · 3 runder",
                 "type": "WeightTraining",
@@ -9514,6 +9467,26 @@
                 "isKey": false,
                 "optional": false,
                 "start": "07:00",
+                "startFixed": false
+              },
+              {
+                "id": "76da359d",
+                "name": "FaF 5 VO2 - 10 x 1",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 53,
+                "libraryId": "vo2_10x1",
+                "load": "haard",
+                "erg": true,
+                "purpose": "Kort og brutalt. 55 minutter i alt — passer efter en lang arbejdsdag.",
+                "zwiftName": "FaF 5 VO2 - 10 x 1",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Ugens hårde pas. Kun hvis HRV er i normalområdet og hvilepulsen normal i morges — ellers Z2 Rolig 60. Kør i ERG.",
+                "isKey": true,
+                "optional": false,
+                "start": "08:15",
                 "startFixed": false
               }
             ],
@@ -9963,13 +9936,13 @@
           "week": 14,
           "programId": "tds-2027",
           "start": "2026-12-07",
-          "ctl": 32.7
+          "ctl": 32.3
         },
         {
           "week": 15,
           "programId": "tds-2027",
           "start": "2026-12-14",
-          "ctl": 33.4
+          "ctl": 33.0
         }
       ],
       "projection": [
@@ -10454,9 +10427,21 @@
         "fromName": "FaF 5 VO2 - 4 x 4",
         "fromDate": "2026-12-10",
         "fromDisc": "bike",
+        "toId": "59ffd727",
+        "toName": "FaF 4 Tær - 2 x 20",
+        "toDate": "2026-12-17",
+        "toDisc": "bike",
+        "hours": 168,
+        "ok": true
+      },
+      {
+        "fromId": "59ffd727",
+        "fromName": "FaF 4 Tær - 2 x 20",
+        "fromDate": "2026-12-17",
+        "fromDisc": "bike",
         "toId": "76da359d",
         "toName": "FaF 5 VO2 - 10 x 1",
-        "toDate": "2026-12-15",
+        "toDate": "2026-12-22",
         "toDisc": "bike",
         "hours": 120,
         "ok": true
@@ -10464,67 +10449,54 @@
       {
         "fromId": "76da359d",
         "fromName": "FaF 5 VO2 - 10 x 1",
-        "fromDate": "2026-12-15",
-        "fromDisc": "bike",
-        "toId": "59ffd727",
-        "toName": "FaF 4 Tær - 2 x 20",
-        "toDate": "2026-12-17",
-        "toDisc": "bike",
-        "hours": 48,
-        "ok": false
-      },
-      {
-        "fromId": "59ffd727",
-        "fromName": "FaF 4 Tær - 2 x 20",
-        "fromDate": "2026-12-17",
+        "fromDate": "2026-12-22",
         "fromDisc": "bike",
         "toId": "0e70b0ac",
         "toName": "FaF 4 Tær - 3 x 12",
         "toDate": "2026-12-29",
         "toDisc": "bike",
-        "hours": 288,
+        "hours": 168,
         "ok": true
       }
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-14T05:38:39Z",
-    "inputsHash": "4207205f259ed883480dd91877178177d6d97e59",
+    "generatedAt": "2026-12-14T05:41:14Z",
+    "inputsHash": "1278a9651c003d62dbf9202f2a25cbd679e3d838",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Ryd cyklen frem og gennemfør FaF 1 Z2 - Grundtur 80 i ERG, 80 min ren Z2 — kedeligt er korrekt.",
-      "why": "Readiness er HIGH (HRV 55, hvilepuls 43), og Z2-fundamentet er det der bedst bremser VO2max-fald med alderen."
+      "action": "Ryd på cyklen: 80 min Z2, ERG — ren zone 2, det skal føles kedeligt.",
+      "why": "Readiness er HIGH med HRV 55 og hvilepuls 43 — det er præcis den dag du lægger fundamentet, ikke trykker på."
     },
     "training": {
-      "text": "Ugen starter blank — 0 af 9 pas er gennemført. I dag venter 80 min ren Z2 på cyklen (ERG). CTL er 33,4 mod et mål på 55,0 — det hentes med tålmodighed, ikke ved at skrue op for intensiteten.",
+      "text": "Ugen starter i dag — ingen pas er gennemført endnu. Dagens plan er 80 min Z2 på cyklen (ERG). CTL er 33,0 mod et mål på 55,0 — det er BASE+, og underskuddet lukkes med volumen, ikke intensitet. Tærskelpas torsdag er ugens eneste hårde pas.",
       "refs": [
         80.0,
-        33.4,
-        55.0,
-        9.0
+        33.0,
+        55.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 2,4 kg over planens forventning på 72,1 kg — raten er 0,38 kg/uge mod målet på 0,27 kg/uge, og det går den forkerte vej. Fedt-snittet er stabil (28-dages ændring på -0,2 procentpoint er under tærsklen).",
+      "text": "7-dages snit er 2,4 kg over planen og stiger — det er et reelt signal under dit cut. Protein ved hvert måltid og AF resten af ugen er de to håndtag.",
       "refs": [
-        2.4,
-        72.1,
-        0.38,
-        0.27,
-        0.2
+        2.4
       ]
     },
     "habits": {
-      "text": "1 dag med 3+ genstande og 4 drikkedage i træk (9/12–12/12) — klynger rammer HRV og muskelproteinsyntese hårdere end spredte dage. Protein registreret 4 af 7 dage — mangler mindst én dag.",
+      "text": "1 AF-dag denne uge mod et mål på 6, og 1 dag med 3+ genstande de seneste 7 dage — alkohol i klynger rammer HRV hårdere end spredte dage. Protein er registreret 5 af 6 dage — det holder. Søvn 8,2 timer i snit og energi 3,3 — begge OK.",
       "refs": [
         1.0,
-        4.0,
-        4.0
+        6.0,
+        1.0,
+        5.0,
+        6.0,
+        8.2,
+        3.3
       ]
     },
-    "bigPicture": "Uge 51, BASE+, uge 1/1 — cuttet kører, men alkohol-klyngen de seneste 4 dage kræver handling nu.",
-    "weekFocus": "Byg aerob base — alkoholfri uge holder cuttet på sporet",
+    "bigPicture": "Uge 51, BASE+ uge 1/1 — volumen og Z2 er valutaen; CTL er 33 mod mål 55, og cut kræver alkoholfri uge nu.",
+    "weekFocus": "Byg Z2-volumen, hold alkohol-fri og beskyt tærskelpas torsdag",
     "weekFocusFor": 15,
     "warnings": [
       {
@@ -10540,20 +10512,6 @@
         "message": "Cut-tjek: 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
         "action": null,
         "source": "rule"
-      },
-      {
-        "type": "quota",
-        "level": "warn",
-        "message": "Kvoten for hårde pas er 1 denne uge — planen indeholder allerede 2 hårde (VO2 tirsdag + tærskel torsdag). Tirsdag–torsdag er kun 48 t, hvilket også bryder 72 t-reglen.",
-        "action": {
-          "label": "Flyt tærskel til fredag",
-          "edit": {
-            "action": "move",
-            "entryId": "59ffd727",
-            "toDate": "2026-12-19"
-          }
-        },
-        "source": "ai"
       }
     ],
     "error": null,
@@ -11140,22 +11098,22 @@
   },
   "weekTss": {
     "actual": 0,
-    "planned": 527
+    "planned": 487
   },
   "martinMail": {
     "week": 15,
     "isoWeek": 51,
     "lines": [
-      "Uge 51: TSS 0 af 527 (0 %) · CTL 33,4 (mål 55) · TSB −15,1",
+      "Uge 51: TSS 0 af 487 (0 %) · CTL 33,0 (mål 55) · TSB −13,4",
       "Vægt 7d 74,4 kg · fedt 14d 22,4 % · på plan mod glidepath (72,1)",
       "HRV 7d 37 (28d 37) · hvilepuls 47 · søvn 7d 8,2 t",
-      "AF 2/7 · protein 3/3 4/7 · aftensult —/7",
+      "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
       "Styrke 3/2 · check-in —",
       "Cut-tjek: warn — 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "Næste uge (52, RECOVERY): TSS-mål 260 · hårde/lange dage: søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
-      "Planændringer siden sidst: 1 — se martin_signals.md"
+      "Næste uge (52, RECOVERY): TSS-mål 260 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
+      "Planændringer siden sidst: 2 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-14T05:38:18Z"
+    "generatedAt": "2026-12-14T05:40:55Z"
   },
   "proposals": [],
   "ftp": {
@@ -11273,8 +11231,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-14",
-    "ctl": 33.4,
-    "atl": 48.5
+    "ctl": 33.0,
+    "atl": 46.4
   },
   "vo2": {
     "weeks": [
