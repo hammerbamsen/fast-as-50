@@ -379,6 +379,7 @@ def _body_ctx(data, program, today, weight, fat, weight_date, fat_date, goals):
         cut = dict(cut)
         cut.update(_compact({
             'phase': g.get('phase'), 'status': g.get('status'),
+            'statusConfirmed': g.get('confirmed'),
             'expectedKg': _num(g.get('expectedKg')) if g.get('expectedKg') is not None else cut.get('expectedKg'),
             'corridorKg': _num(g.get('corridorKg')), 'actualRatePerWeek4w': _num(g.get('actualRate4w'), 2),
             'ffmKg': _num(m.get('now')), 'ffmChange28d': _num(m.get('change28d')), 'ffmTargetKg': _num(m.get('target')),

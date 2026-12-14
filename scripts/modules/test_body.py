@@ -104,24 +104,36 @@ def test_status_inside_corridor_is_plan():
     assert g["status"] == "plan" and g["note"] is None
 
 
-def test_status_foran_requires_two_mondays():
-    # 0,8 kg under hele vejen -> begge mandage under -> foran
+def test_status_foran_bekraeftes_af_to_mandage():
+    # 0,8 kg under hele vejen -> begge mandage under -> foran, bekræftet
     g = body.glidepath(WP, date(2026, 10, 14), on_glidepath("2026-10-14", 60, offset=-0.8))
-    assert g["status"] == "foran"
+    assert g["status"] == "foran" and g["confirmed"] is True and g["note"] is None
     assert [m["status"] for m in g["mondays"]] == ["foran", "foran"]
-    # kun de sidste 4 dage under -> forrige mandag var på plan -> 'plan' med note
+    # kun de sidste 4 dage under -> forrige mandag var på plan -> stadig 'foran'
+    # i overskriften, men ubekræftet (14/12-2026: korridoren styrer status)
     end = date(2026, 10, 14)
     s = series(end, 60, lambda i: (body.expected_kg(WP, end - timedelta(days=59 - i)) or 72.2)
                + (-1.5 if i >= 56 else 0.0))
     g2 = body.glidepath(WP, end, s)
     assert g2["delta"] < -0.5
-    assert g2["status"] == "plan"
-    assert "efter to mandage" in g2["note"]
+    assert g2["status"] == "foran" and g2["confirmed"] is False
+    assert "under korridoren" in g2["note"] and "bekræftes tidligst mandag" in g2["note"]
 
 
 def test_status_bagud_two_mondays():
     g = body.glidepath(WP, date(2026, 10, 12), on_glidepath("2026-10-12", 60, offset=0.9))
-    assert g["status"] == "bagud" and g["delta"] == 0.9
+    assert g["status"] == "bagud" and g["delta"] == 0.9 and g["confirmed"] is True
+
+
+def test_status_uden_for_korridoren_er_aldrig_paa_plan():
+    """14/12-2026: kortet sagde 'På plan' med 7d-snittet 2,3 kg over glidepath'en.
+    Overskriften følger nu korridoren; 2-mandags-reglen sidder i 'confirmed'."""
+    end = date(2026, 10, 14)
+    s = series(end, 60, lambda i: (body.expected_kg(WP, end - timedelta(days=59 - i)) or 72.2)
+               + (2.3 if i >= 56 else 0.0))
+    g = body.glidepath(WP, end, s)
+    assert g["status"] == "bagud" and g["confirmed"] is False
+    assert body.status_word(g["status"]) == "Bagud"
 
 
 def test_hold_phase_corridor():

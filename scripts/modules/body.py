@@ -10,8 +10,9 @@ Ren beregning — ingen netværk. Kan køres offline mod plan.json + data.json:
 Nøgler i `body`:
   glidepath   lineær forventet vægt fra weightPlan.startKg (cutStartsFrom) til
               targetKg (targetDate). phase 'pre' | 'cut' | 'hold'. status
-              'foran' | 'plan' | 'bagud' | None efter korridor ±0,5 kg OG
-              2-mandags-reglen (uden for korridoren to mandage i træk).
+              'foran' | 'plan' | 'bagud' | None efter korridor ±0,5 kg alene.
+              confirmed = 2-mandags-reglen (uden for korridoren to mandage i
+              træk); False = stillingen afventer næste mandag.
   fat         14-dages snit, ændring over 28 d, lineær forventning, status.
   ffm         fedtfri masse = avg14(vægt) × (1 − avg14(fedt)/100). Hold-mål
               (blok 8): baseline = avg14 ved cut-start (i pre: nu), floor =
@@ -249,7 +250,8 @@ def glidepath(wp, today, weight_history):
         'cutStartsFrom': d0.isoformat() if d0 else None, 'targetDate': d1.isoformat() if d1 else None,
         'cutStartIsoWeek': iso_week(d0) if d0 else None, 'startKg': _r(s), 'targetKg': _r(t),
         'expectedKg': None, 'corridorKg': CORRIDOR_KG, 'avg7': None, 'avg7Date': None,
-        'delta': None, 'status': None, 'note': None, 'ratePerWeek': None, 'actualRate4w': None,
+        'delta': None, 'status': None, 'confirmed': None, 'note': None,
+        'ratePerWeek': None, 'actualRate4w': None,
         'series': [],
     }
     avg7 = avg_at(pts, today, 7)
@@ -290,8 +292,12 @@ def glidepath(wp, today, weight_history):
     out['delta'] = _r(delta)
     today_status = _corridor_status(delta, corridor)
 
-    # 2-mandags-reglen: 'foran'/'bagud' kræver samme retning uden for korridoren
-    # på de to seneste mandage (inkl. i dag hvis det er mandag).
+    # Korridoren styrer status: 'status' er altid dagens stilling mod
+    # korridoren. 2-mandags-reglen ('foran'/'bagud' kræver samme retning uden
+    # for korridoren på de to seneste mandage, i dag medregnet hvis det er
+    # mandag) er et støjfilter, ikke en overskrift — den afgør kun, om
+    # stillingen er bekræftet ('confirmed'). Rettet 14/12-2026: før viste
+    # kortet "På plan" selv når 7d-snittet lå uden for korridoren.
     m1 = monday_of(today)
     m2 = m1 - timedelta(days=7)
     mondays = []
@@ -302,14 +308,14 @@ def glidepath(wp, today, weight_history):
         a, e = avg_at(pts, m, 7), expected_for_avg(wp, m)
         mondays.append(_corridor_status(a - e, corridor) if (a is not None and e is not None) else None)
     out['mondays'] = [{'date': m.isoformat(), 'status': st} for m, st in zip((m1, m2), mondays)]
+    out['status'] = today_status
     if today_status == 'plan':
-        out['status'] = 'plan'
-    elif mondays[0] == today_status and mondays[1] == today_status:
-        out['status'] = today_status
+        out['confirmed'] = True
     else:
-        out['status'] = 'plan'
-        out['note'] = (f"{'under' if today_status == 'foran' else 'over'} korridoren — "
-                       f"tæller som {today_status} efter to mandage")
+        out['confirmed'] = bool(mondays[0] == today_status and mondays[1] == today_status)
+        if not out['confirmed']:
+            out['note'] = (f"{'under' if today_status == 'foran' else 'over'} korridoren — "
+                           f"bekræftes tidligst mandag {dk_short(m1 + timedelta(days=7))}")
     return out
 
 

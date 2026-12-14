@@ -1,0 +1,226 @@
+{
+  "id": "2026-12-14-aktivering-til-tir-15",
+  "createdAt": "2026-12-14T06:00:00Z",
+  "createdBy": "claude-chat",
+  "title": "Aktivering 60 flyttet fra tir 22/12 til tir 15/12",
+  "note": "Kennet flytter det lette cykelpas en uge frem. VO2 10×1 bliver stående tirsdag 22/12 som ugens nøglepas. Uge 51 får dermed tre cykelpas (let man, let tir, hård tor) — inden for max 2 hårde, og ugens to hårde dage (tor 17/12, søn 20/12) røres ikke.",
+  "summary": [
+    "tir 15/12: Aktivering 60 lagt til ved siden af Styrke B",
+    "tir 22/12: kun FaF 5 VO2 - 10 x 1 tilbage",
+    "Ugetekst uge 51 og 52 rettet, så passene passer med dagene",
+    "Ugemål (CTL/TSS) uændrede"
+  ],
+  "status": "pending",
+  "changes": [
+    {
+      "action": "set_day",
+      "date": "2026-12-15",
+      "entries": [
+        {
+          "note": "Styrke 3×/uge. Flyttet fra man 14/12 — lagt efter VO2, så de hårde timer ligger samme dag.",
+          "templateId": "styrke-fs4-b-3r",
+          "workout": {
+            "description": "- Opvarmning 10m freeride\n\n3x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride",
+            "moving_time": 2700,
+            "name": "Styrke B · Functional 4 · 3 runder",
+            "type": "WeightTraining"
+          }
+        },
+        {
+          "libraryId": "z2_aabnere_60",
+          "workout": {
+            "name": "FaF 1 Z2 - Aktivering 60",
+            "type": "Ride",
+            "moving_time": 3600,
+            "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 20m 62% FTP\n\n4x \n- Aktivering 95+ rpm 2m 85% FTP @ 95 rpm\n- Let 3m 48% FTP\n\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.\n\nBenene skal føles lette bagefter — ellers var det for hårdt. Ikke et træningspas.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "power": {
+                    "start": 62,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 1200,
+                  "text": "Zone 2 62% FTP"
+                },
+                {
+                  "reps": 4,
+                  "text": "4x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 85,
+                        "end": 85,
+                        "units": "%ftp"
+                      },
+                      "duration": 120,
+                      "text": "Aktivering 95+ rpm 85% FTP",
+                      "cadence": {
+                        "start": 95,
+                        "end": 95,
+                        "units": "rpm"
+                      }
+                    },
+                    {
+                      "power": {
+                        "start": 48,
+                        "end": 48,
+                        "units": "%ftp"
+                      },
+                      "duration": 180,
+                      "text": "Let 48% FTP"
+                    }
+                  ]
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 62,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Flyttet fra tir 22/12 — lagt i uge 51, så juleugen kun har nøglepasset."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2026-12-22",
+      "entries": [
+        {
+          "libraryId": "vo2_10x1",
+          "workout": {
+            "name": "FaF 5 VO2 - 10 x 1",
+            "type": "Ride",
+            "moving_time": 3180,
+            "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 90% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 60% FTP\n\n10x 10 x 1 min @ 125% — de første tre føles for lette\n- 1 min 1m 125% FTP\n- Pause 1m 50% FTP\n\n- Ud 5m 55% FTP\n- Cool-down 7m ramp 60-40% FTP\n\nFORMÅL: Kort og brutalt. 55 minutter i alt — passer efter en lang arbejdsdag.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "reps": 3,
+                  "text": "3x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 90,
+                        "end": 90,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Aktivering 90% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 55,
+                        "end": 55,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 55% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 60,
+                    "end": 60,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Let 60% FTP"
+                },
+                {
+                  "reps": 10,
+                  "text": "10 x 1 min @ 125% — de første tre føles for lette",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 125,
+                        "end": 125,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "1 min 125% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 50,
+                        "end": 50,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 50% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Ud 55% FTP"
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 60,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 420,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Ugens hårde pas. Kun hvis HRV er i normalområdet og hvilepulsen normal i morges — ellers Z2 Rolig 60. Kør i ERG."
+        }
+      ]
+    },
+    {
+      "action": "set_week_targets",
+      "week": 15,
+      "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør, Tær 2×20 tor. Aktivering 60 tir (flyttet fra 22/12).",
+      "programId": "tds-2027"
+    },
+    {
+      "action": "set_week_targets",
+      "week": 16,
+      "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, VO2 10×1 tir. Lav uge med vilje.",
+      "programId": "tds-2027"
+    }
+  ]
+}
