@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14 09:38",
+    "updated": "2026-12-14 17:06",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -2821,16 +2821,6 @@
         },
         {
           "day": "Tor",
-          "disc": "bike",
-          "label": "FaF 6 Bjerg - TdS 2 x 45 træning",
-          "done": false,
-          "today": false,
-          "planned_tss": 101,
-          "planned_mins": 134,
-          "planned_distance_m": null
-        },
-        {
-          "day": "Fre",
           "disc": "swim",
           "label": "Svøm 1500m let teknisk",
           "done": false,
@@ -2838,6 +2828,16 @@
           "planned_tss": 38,
           "planned_mins": 45,
           "planned_distance_m": 1500
+        },
+        {
+          "day": "Fre",
+          "disc": "bike",
+          "label": "FaF 6 Bjerg - TdS 2 x 45 træning",
+          "done": false,
+          "today": false,
+          "planned_tss": 101,
+          "planned_mins": 134,
+          "planned_distance_m": null
         },
         {
           "day": "Lør",
@@ -3691,7 +3691,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-14T08:38:06.039777",
+  "credentialsCheckedTs": "2026-12-14T16:06:35.924510",
   "coachAssessmentTsFull": "2026-12-14T07:35:16",
   "coachAssessmentWeightAtGen": 74.3,
   "coachAssessmentAfAtGen": 1,
@@ -5471,7 +5471,7 @@
         "ctlTarget": 60,
         "tssTarget": 510,
         "tssActual": null,
-        "purpose": "Early Base 3/6. VO2 4×4 tir, bjergtempo 2×45 tor, Lang Z2 2 t lør 23/1. Søndag 24/1 er rejsedag til Japan. Fjerde stigende uge: stop hvis HRV falder flere dage i træk.",
+        "purpose": "Early Base 3/6. VO2 4×4 tir, svøm tor (Martin-møde 08:30), bjergtempo 2×45 fre, Lang Z2 2 t lør 23/1. Søndag 24/1 er rejsedag til Japan. Fjerde stigende uge: stop hvis HRV falder flere dage i træk.",
         "note": "Fly til Japan søn 24/1 efter den lange tur — eller lør, så søndag bliver fri.",
         "quota": {
           "haard": 1,
@@ -5676,14 +5676,7 @@
           "Løb VO2 taper 4×3 Z4",
           "Hegnet Half — kontrolleret tempo"
         ],
-        "flags": [
-          {
-            "level": "WARN",
-            "rule": "race_tsb",
-            "text": "TSB 25.4 på race-dag (Hegnet Half) — over +25, mulig overtaper",
-            "historic": false
-          }
-        ],
+        "flags": [],
         "races": [
           {
             "name": "Hegnet Half",
@@ -6068,14 +6061,7 @@
           "moderat": 0
         },
         "keySessions": [],
-        "flags": [
-          {
-            "level": "WARN",
-            "rule": "race_tsb",
-            "text": "TSB 4.6 på race-dag (Santini Stelvio Gran Fondo (lang rute)) — mål +5 til +15",
-            "historic": false
-          }
-        ],
+        "flags": [],
         "races": [
           {
             "name": "Santini Stelvio Gran Fondo (lang rute)",
@@ -6433,7 +6419,7 @@
           {
             "level": "WARN",
             "rule": "race_tsb",
-            "text": "TSB 0.6 på race-dag (Tour des Stations Ultrafondo) — mål +5 til +15",
+            "text": "TSB 0.9 på race-dag (Tour des Stations Ultrafondo) — mål +5 til +15",
             "historic": false
           }
         ],
@@ -10841,36 +10827,7 @@
             "weekday": "Tor",
             "entries": [
               {
-                "id": "531d9088",
-                "name": "FaF 6 Bjerg - TdS 2 x 45 træning",
-                "type": "Ride",
-                "disc": "bike",
-                "mins": 134,
-                "libraryId": "bjerg_tds_2x45",
-                "load": "moderat",
-                "erg": true,
-                "purpose": "To stigninger af 45 minutter på 80%. Dette er et TRÆNINGSPAS, ikke en racesimulering — 80% kan ikke holdes i 13 timer af nogen.",
-                "zwiftName": "FaF 6 Bjerg - TdS 2 x 45 træning",
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
-                "note": "Moderat bjergtempo — TdS-specifikt. Check-in med Martin i dag.",
-                "isKey": true,
-                "optional": false,
-                "start": "07:00",
-                "startFixed": false
-              }
-            ],
-            "restNote": null,
-            "restId": null,
-            "isToday": false
-          },
-          {
-            "date": "2027-01-22",
-            "weekday": "Fre",
-            "entries": [
-              {
-                "id": "4003a9d1",
+                "id": "d3a2b030",
                 "name": "Svøm 1500m let teknisk",
                 "type": "Swim",
                 "disc": "swim",
@@ -10883,10 +10840,39 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Svøm teknik — én cue pr. uge (catch → hoved → hofte)",
+                "note": "Byttet med torsdagens bjergpas — Martin-mødet ligger 08:30-09:30.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-01-22",
+            "weekday": "Fre",
+            "entries": [
+              {
+                "id": "b398b777",
+                "name": "FaF 6 Bjerg - TdS 2 x 45 træning",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 134,
+                "libraryId": "bjerg_tds_2x45",
+                "load": "moderat",
+                "erg": true,
+                "purpose": "To stigninger af 45 minutter på 80%. Dette er et TRÆNINGSPAS, ikke en racesimulering — 80% kan ikke holdes i 13 timer af nogen.",
+                "zwiftName": "FaF 6 Bjerg - TdS 2 x 45 træning",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Flyttet fra tor 21/1. Moderat bjergtempo — TdS-specifikt.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
                 "startFixed": false
               }
             ],
@@ -12027,11 +12013,11 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Hegnet Half, Tisvilde Hegn. Kontrolleret tempo — ikke et PR-forsøg.",
+                "note": "Hegnet Half, Tisvilde Hegn. Start kl. 9. Kontrolleret tempo — ikke et PR-forsøg.",
                 "isKey": true,
                 "optional": false,
-                "start": "06:30",
-                "startFixed": false
+                "start": "08:40",
+                "startFixed": true
               }
             ],
             "restNote": null,
@@ -13441,9 +13427,9 @@
       "Styrke 3/2 · check-in —",
       "Cut-tjek: warn — 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (52, RECOVERY): TSS-mål 260 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
-      "Planændringer siden sidst: 5 — se martin_signals.md"
+      "Planændringer siden sidst: 6 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-14T08:38:06Z"
+    "generatedAt": "2026-12-14T16:06:35Z"
   },
   "proposals": [],
   "ftp": {
