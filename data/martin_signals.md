@@ -386,3 +386,12 @@
 - **torsdag 2027-02-25** (uge 25, apply_proposal): hviledag → Styrke B · Functional 4 · 3 runder (45 min)
 - **fredag 2027-02-26** (uge 25, apply_proposal): hviledag → Svøm 1500m let teknisk (45 min)
 - **søndag 2027-02-28** (uge 25, apply_proposal): hviledag → FaF 1 Z2 - Lang Z2 2 t (130 min) [langt]
+
+### Planændring 14/12 10:36
+- **torsdag 2027-01-07** (uge 18, apply_proposal): Cykel Z2 120 min Mallorca (120 min) [langt]; Styrke A · Functional 4 · 2 runder (25 min) → Cykel Z2 90 min Mallorca (90 min) [langt]; Styrke A · Functional 4 · 2 runder (25 min)
+- **lørdag 2027-01-09** (uge 18, apply_proposal): Styrke B · Functional 4 · 3 runder (45 min); Løb Z2 45 min (45 min) → Styrke B · Functional 4 · 3 runder (45 min)
+- **mandag 2027-03-01** (uge 26, apply_proposal): hviledag → Styrke A · Functional 4 · 3 runder (45 min)
+- **tirsdag 2027-03-02** (uge 26, apply_proposal): hviledag → Løb VO2 taper 4×3 Z4 (55 min) [hårdt]
+- **onsdag 2027-03-03** (uge 26, apply_proposal): hviledag → Styrke B · Functional 4 · 3 runder (45 min)
+- **søndag 2027-03-07** (uge 26, apply_proposal): hviledag → Hegnet Half — kontrolleret tempo (105 min) [hårdt, langt]
+- **fredag 2027-03-26** (uge 29, apply_proposal): hviledag → FaF 0 Test - FTP 20 min (53 min)
