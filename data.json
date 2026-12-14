@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14 06:49",
+    "updated": "2026-12-14 06:52",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -24,8 +24,8 @@
     "weight": {
       "value": "74,4",
       "unit": "kg",
-      "sub": "forventet 72,1 · på plan",
-      "color": "#27AE60"
+      "sub": "forventet 72,1 · bagud 2,3",
+      "color": "#E67E22"
     },
     "fat": {
       "value": "22,4",
@@ -72,7 +72,7 @@
     "tssComp": {
       "value": "0",
       "unit": "TSS",
-      "sub": "0 af 487 planlagt TSS",
+      "sub": "0 af 532 planlagt TSS",
       "color": "#7A6A58"
     },
     "bikeKm": {
@@ -148,6 +148,15 @@
       "done": false,
       "planned_tss": 30,
       "planned_mins": 45,
+      "planned_distance_m": null
+    },
+    {
+      "day": "Tir",
+      "disc": "bike",
+      "label": "FaF 1 Z2 - Aktivering 60",
+      "done": false,
+      "planned_tss": 45,
+      "planned_mins": 60,
       "planned_distance_m": null
     },
     {
@@ -2325,6 +2334,15 @@
           "planned_distance_m": null
         },
         {
+          "day": "Tir",
+          "disc": "bike",
+          "label": "FaF 1 Z2 - Aktivering 60",
+          "done": false,
+          "planned_tss": 45,
+          "planned_mins": 60,
+          "planned_distance_m": null
+        },
+        {
           "day": "Ons",
           "disc": "run",
           "label": "Løb Z2 45 min",
@@ -2401,16 +2419,6 @@
           "today": false,
           "planned_tss": 17,
           "planned_mins": 25,
-          "planned_distance_m": null
-        },
-        {
-          "day": "Tir",
-          "disc": "bike",
-          "label": "FaF 1 Z2 - Aktivering 60",
-          "done": false,
-          "today": false,
-          "planned_tss": 45,
-          "planned_mins": 60,
           "planned_distance_m": null
         },
         {
@@ -2683,7 +2691,7 @@
     }
   ],
   "train_mins": {
-    "planned": 648.0,
+    "planned": 708.0,
     "actual_total": 0
   },
   "fatHistory": [
@@ -3384,7 +3392,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-14T05:49:26.040398",
+  "credentialsCheckedTs": "2026-12-14T05:53:02.007128",
   "coachAssessmentTsFull": "2026-12-14T05:41:14",
   "coachAssessmentWeightAtGen": 74.4,
   "coachAssessmentAfAtGen": 1,
@@ -4987,7 +4995,7 @@
         "ctlTarget": 55,
         "tssTarget": 500,
         "tssActual": null,
-        "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør. Fartlek 5 min Z5 tir. Tærskelpasset fre udgår — laktattærskel står slet ikke på Preparation-listen.",
+        "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør, Tær 2×20 tor. Aktivering 60 tir (flyttet fra 22/12).",
         "note": null,
         "quota": {
           "haard": 1,
@@ -5019,7 +5027,7 @@
         "ctlTarget": 52,
         "tssTarget": 260,
         "tssActual": null,
-        "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, aktivering tir. Lav uge med vilje.",
+        "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, VO2 10×1 tir. Lav uge med vilje.",
         "note": "Jul. Planlagt lav — ikke en fiasko.",
         "quota": {
           "haard": 0,
@@ -9214,6 +9222,26 @@
                 "optional": false,
                 "start": "06:30",
                 "startFixed": false
+              },
+              {
+                "id": "514a8dd7",
+                "name": "FaF 1 Z2 - Aktivering 60",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 60,
+                "libraryId": "z2_aabnere_60",
+                "load": "let",
+                "erg": true,
+                "purpose": "Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.",
+                "zwiftName": "FaF 1 Z2 - Aktivering 60",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Flyttet fra tir 22/12 — lagt i uge 51, så juleugen kun har nøglepasset.",
+                "isKey": false,
+                "optional": false,
+                "start": "07:30",
+                "startFixed": false
               }
             ],
             "restNote": null,
@@ -9446,26 +9474,6 @@
             "weekday": "Tir",
             "entries": [
               {
-                "id": "009aaf10",
-                "name": "FaF 1 Z2 - Aktivering 60",
-                "type": "Ride",
-                "disc": "bike",
-                "mins": 60,
-                "libraryId": "z2_aabnere_60",
-                "load": "let",
-                "erg": true,
-                "purpose": "Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.",
-                "zwiftName": "FaF 1 Z2 - Aktivering 60",
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
-                "note": "Recovery — benene skal føles lette bagefter.",
-                "isKey": false,
-                "optional": false,
-                "start": "07:00",
-                "startFixed": false
-              },
-              {
                 "id": "76da359d",
                 "name": "FaF 5 VO2 - 10 x 1",
                 "type": "Ride",
@@ -9482,7 +9490,7 @@
                 "note": "Ugens hårde pas. Kun hvis HRV er i normalområdet og hvilepulsen normal i morges — ellers Z2 Rolig 60. Kør i ERG.",
                 "isKey": true,
                 "optional": false,
-                "start": "08:15",
+                "start": "07:00",
                 "startFixed": false
               }
             ],
@@ -10643,8 +10651,9 @@
       "avg7": 74.4,
       "avg7Date": "2026-12-14",
       "delta": 2.3,
-      "status": "plan",
-      "note": "over korridoren — tæller som bagud efter to mandage",
+      "status": "bagud",
+      "confirmed": false,
+      "note": "over korridoren — bekræftes tidligst mandag 21/12",
       "ratePerWeek": -0.27,
       "actualRate4w": 0.38,
       "series": [
@@ -11094,22 +11103,22 @@
   },
   "weekTss": {
     "actual": 0,
-    "planned": 487
+    "planned": 532
   },
   "martinMail": {
     "week": 15,
     "isoWeek": 51,
     "lines": [
-      "Uge 51: TSS 0 af 487 (0 %) · CTL 33,0 (mål 55) · TSB −13,4",
-      "Vægt 7d 74,4 kg · fedt 14d 22,4 % · på plan mod glidepath (72,1)",
+      "Uge 51: TSS 0 af 532 (0 %) · CTL 33,0 (mål 55) · TSB −13,4",
+      "Vægt 7d 74,4 kg · fedt 14d 22,4 % · bagud 2,3 kg mod glidepath (72,1)",
       "HRV 7d 37 (28d 37) · hvilepuls 47 · søvn 7d 8,2 t",
       "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
       "Styrke 3/2 · check-in —",
       "Cut-tjek: warn — 4 drikkedage på 7 dage · 4 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (52, RECOVERY): TSS-mål 260 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
-      "Planændringer siden sidst: 2 — se martin_signals.md"
+      "Planændringer siden sidst: 3 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-14T05:49:25Z"
+    "generatedAt": "2026-12-14T05:53:01Z"
   },
   "proposals": [],
   "ftp": {
