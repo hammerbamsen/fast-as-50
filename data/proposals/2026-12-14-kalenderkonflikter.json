@@ -1,197 +1,206 @@
 {
- "id": "2026-12-14-kalenderkonflikter",
- "createdAt": "2026-12-14T10:35:00Z",
- "createdBy": "claude-chat",
- "title": "Kalenderkonflikter: Hegnet-starttid og bjergpas uden om Martin-mødet",
- "note": "Passet lå 06:30-08:15, men løbet starter kl. 9 (dit eget kalenderpunkt 09:00-13:00). Starttiden sættes til 08:40, så de 12 min opvarmning rammer startskuddet. Tempoet er samtidig rettet: banen er Danmarks fladeste halvmarathon med 13 højdemeter, og den første version var sat efter terræn. Samtidig flyttes bjergpasset tor 21/1 til fre 22/1 og svømningen den anden vej: passet lå 07:00-09:14 oven i dit møde med Martin 08:30-09:30. Ugens hårde pas (VO2 tir) er urørt, og bjergpasset er moderat, så 72-timers reglen gælder ikke.",
- "summary": [
-  "7/3: starttid 08:40 i stedet for 06:30",
-  "Tempo 4:38-4:45 og 4:32-4:40 i stedet for terrænbånd",
-  "21/1: svøm i stedet for bjergpas (Martin-møde 08:30)",
-  "22/1: bjergtempo 2×45 i stedet for svøm"
- ],
- "status": "pending",
- "changes": [
-  {
-   "action": "set_day",
-   "date": "2027-03-07",
-   "time": {
-    "Run": [
-     8,
-     40
-    ]
-   },
-   "entries": [
+  "id": "2026-12-14-kalenderkonflikter",
+  "createdAt": "2026-12-14T10:35:00Z",
+  "createdBy": "claude-chat",
+  "title": "Kalenderkonflikter: Hegnet-starttid og bjergpas uden om Martin-mødet",
+  "note": "Passet lå 06:30-08:15, men løbet starter kl. 9 (dit eget kalenderpunkt 09:00-13:00). Starttiden sættes til 08:40, så de 12 min opvarmning rammer startskuddet. Tempoet er samtidig rettet: banen er Danmarks fladeste halvmarathon med 13 højdemeter, og den første version var sat efter terræn. Samtidig flyttes bjergpasset tor 21/1 til fre 22/1 og svømningen den anden vej: passet lå 07:00-09:14 oven i dit møde med Martin 08:30-09:30. Ugens hårde pas (VO2 tir) er urørt, og bjergpasset er moderat, så 72-timers reglen gælder ikke.",
+  "summary": [
+    "7/3: starttid 08:40 i stedet for 06:30",
+    "Tempo 4:38-4:45 og 4:32-4:40 i stedet for terrænbånd",
+    "21/1: svøm i stedet for bjergpas (Martin-møde 08:30)",
+    "22/1: bjergtempo 2×45 i stedet for svøm"
+  ],
+  "status": "accepted",
+  "changes": [
     {
-     "workout": {
-      "name": "Hegnet Half — kontrolleret tempo",
-      "type": "Run",
-      "moving_time": 6300,
-      "description": "- Opvarmning 12m >5:29/km Pace\n- 0-7 km: find rytmen 32m 4:38-4:45/km Pace\n- 7-17 km: hold tempoet 46m 4:32-4:40/km Pace\n- 17-21,1 km: efter benene 18m freeride\n- Cool-down 8m >5:29/km Pace\n\nB/C-løb: kontrolleret tempo, ikke et PR-forsøg. Fladt (13 hm), så tempoet skal være jævnt hele vejen. Tærskel er 4:16/km — du løber hele vejen under tærskel. Gel ved 10 km."
-     },
-     "note": "Hegnet Half, Tisvilde Hegn. Start kl. 9. Kontrolleret tempo — ikke et PR-forsøg."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-01-21",
-   "entries": [
-    {
-     "workout": {
-      "name": "Svøm 1500m let teknisk",
-      "type": "Swim",
-      "moving_time": 2700,
-      "description": "- 400m varm-op Z1 8m freeride\n\n5x\n- 100m teknik Z1-Z2 2m freeride\n\n- 300m cool 6m freeride",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2027-03-07",
+      "time": {
+        "Run": [
+          8,
+          40
+        ]
+      },
+      "entries": [
         {
-         "text": "400m varm-op Z1",
-         "duration": 480
-        },
-        {
-         "reps": 5,
-         "text": "5x",
-         "steps": [
-          {
-           "text": "100m teknik Z1-Z2",
-           "duration": 120
-          }
-         ]
-        },
-        {
-         "text": "300m cool",
-         "duration": 360
-        }
-       ]
-      }
-     },
-     "note": "Byttet med torsdagens bjergpas — Martin-mødet ligger 08:30-09:30."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-01-22",
-   "entries": [
-    {
-     "libraryId": "bjerg_tds_2x45",
-     "workout": {
-      "name": "FaF 6 Bjerg - TdS 2 x 45 træning",
-      "type": "Ride",
-      "moving_time": 8040,
-      "description": "- Varm-op 15m ramp 45-68% FTP\n\n2x \n- Aktivering 1m 95% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- STIGNING 1 45m 80% FTP @ 74 rpm\n- Nedkørsel 10m 55% FTP @ 95 rpm\n- STIGNING 2 45m 80% FTP @ 74 rpm\n- Cool-down 10m ramp 60-40% FTP\n\nFORMÅL: To stigninger af 45 minutter på 80%. Dette er et TRÆNINGSPAS, ikke en racesimulering — 80% kan ikke holdes i 13 timer af nogen.",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 68,
-          "units": "%ftp"
-         },
-         "duration": 900,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "reps": 2,
-         "text": "2x",
-         "steps": [
-          {
-           "power": {
-            "start": 95,
-            "end": 95,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Aktivering 95% FTP"
+          "workout": {
+            "name": "Hegnet Half — kontrolleret tempo",
+            "type": "Run",
+            "moving_time": 6300,
+            "description": "- Opvarmning 12m >5:29/km Pace\n- 0-7 km: find rytmen 32m 4:38-4:45/km Pace\n- 7-17 km: hold tempoet 46m 4:32-4:40/km Pace\n- 17-21,1 km: efter benene 18m freeride\n- Cool-down 8m >5:29/km Pace\n\nB/C-løb: kontrolleret tempo, ikke et PR-forsøg. Fladt (13 hm), så tempoet skal være jævnt hele vejen. Tærskel er 4:16/km — du løber hele vejen under tærskel. Gel ved 10 km."
           },
-          {
-           "power": {
-            "start": 55,
-            "end": 55,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Pause 55% FTP"
-          }
-         ]
-        },
-        {
-         "power": {
-          "start": 62,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Let 62% FTP"
-        },
-        {
-         "power": {
-          "start": 80,
-          "end": 80,
-          "units": "%ftp"
-         },
-         "duration": 2700,
-         "text": "STIGNING 1 80% FTP",
-         "cadence": {
-          "start": 74,
-          "end": 74,
-          "units": "rpm"
-         }
-        },
-        {
-         "power": {
-          "start": 55,
-          "end": 55,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "text": "Nedkørsel 55% FTP",
-         "cadence": {
-          "start": 95,
-          "end": 95,
-          "units": "rpm"
-         }
-        },
-        {
-         "power": {
-          "start": 80,
-          "end": 80,
-          "units": "%ftp"
-         },
-         "duration": 2700,
-         "text": "STIGNING 2 80% FTP",
-         "cadence": {
-          "start": 74,
-          "end": 74,
-          "units": "rpm"
-         }
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 60,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "cooldown": true,
-         "text": "Cool-down"
+          "note": "Hegnet Half, Tisvilde Hegn. Start kl. 9. Kontrolleret tempo — ikke et PR-forsøg."
         }
-       ]
-      }
-     },
-     "note": "Flyttet fra tor 21/1. Moderat bjergtempo — TdS-specifikt."
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-01-21",
+      "entries": [
+        {
+          "workout": {
+            "name": "Svøm 1500m let teknisk",
+            "type": "Swim",
+            "moving_time": 2700,
+            "description": "- 400m varm-op Z1 8m freeride\n\n5x\n- 100m teknik Z1-Z2 2m freeride\n\n- 300m cool 6m freeride",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "400m varm-op Z1",
+                  "duration": 480
+                },
+                {
+                  "reps": 5,
+                  "text": "5x",
+                  "steps": [
+                    {
+                      "text": "100m teknik Z1-Z2",
+                      "duration": 120
+                    }
+                  ]
+                },
+                {
+                  "text": "300m cool",
+                  "duration": 360
+                }
+              ]
+            }
+          },
+          "note": "Byttet med torsdagens bjergpas — Martin-mødet ligger 08:30-09:30."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-01-22",
+      "entries": [
+        {
+          "libraryId": "bjerg_tds_2x45",
+          "workout": {
+            "name": "FaF 6 Bjerg - TdS 2 x 45 træning",
+            "type": "Ride",
+            "moving_time": 8040,
+            "description": "- Varm-op 15m ramp 45-68% FTP\n\n2x \n- Aktivering 1m 95% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- STIGNING 1 45m 80% FTP @ 74 rpm\n- Nedkørsel 10m 55% FTP @ 95 rpm\n- STIGNING 2 45m 80% FTP @ 74 rpm\n- Cool-down 10m ramp 60-40% FTP\n\nFORMÅL: To stigninger af 45 minutter på 80%. Dette er et TRÆNINGSPAS, ikke en racesimulering — 80% kan ikke holdes i 13 timer af nogen.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 900,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "reps": 2,
+                  "text": "2x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 95,
+                        "end": 95,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Aktivering 95% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 55,
+                        "end": 55,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 55% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 62,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Let 62% FTP"
+                },
+                {
+                  "power": {
+                    "start": 80,
+                    "end": 80,
+                    "units": "%ftp"
+                  },
+                  "duration": 2700,
+                  "text": "STIGNING 1 80% FTP",
+                  "cadence": {
+                    "start": 74,
+                    "end": 74,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "text": "Nedkørsel 55% FTP",
+                  "cadence": {
+                    "start": 95,
+                    "end": 95,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 80,
+                    "end": 80,
+                    "units": "%ftp"
+                  },
+                  "duration": 2700,
+                  "text": "STIGNING 2 80% FTP",
+                  "cadence": {
+                    "start": 74,
+                    "end": 74,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 60,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Flyttet fra tor 21/1. Moderat bjergtempo — TdS-specifikt."
+        }
+      ]
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 20,
+      "purpose": "Early Base 3/6. VO2 4×4 tir, svøm tor (Martin-møde 08:30), bjergtempo 2×45 fre, Lang Z2 2 t lør 23/1. Søndag 24/1 er rejsedag til Japan. Fjerde stigende uge: stop hvis HRV falder flere dage i træk."
     }
-   ]
-  },
-  {
-   "action": "set_week_targets",
-   "programId": "tds-2027",
-   "week": 20,
-   "purpose": "Early Base 3/6. VO2 4×4 tir, svøm tor (Martin-møde 08:30), bjergtempo 2×45 fre, Lang Z2 2 t lør 23/1. Søndag 24/1 er rejsedag til Japan. Fjerde stigende uge: stop hvis HRV falder flere dage i træk."
+  ],
+  "decidedAt": "2026-12-14T09:42:39+00:00",
+  "result": {
+    "dates_changed": [
+      "2027-03-07",
+      "2027-01-21",
+      "2027-01-22"
+    ],
+    "commit": "5ddb54898a9173fd2b715805be944cfd306c0ef8"
   }
- ]
 }
