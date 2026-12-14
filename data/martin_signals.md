@@ -338,3 +338,7 @@
 ### Planændring 14/12 07:40
 - **tirsdag 2026-12-15** (uge 15, move): FaF 5 VO2 - 10 x 1 (53 min) [hårdt]; Styrke B · Functional 4 · 3 runder (45 min) → Styrke B · Functional 4 · 3 runder (45 min)
 - **tirsdag 2026-12-22** (uge 16, move): FaF 1 Z2 - Aktivering 60 (60 min) → FaF 1 Z2 - Aktivering 60 (60 min); FaF 5 VO2 - 10 x 1 (53 min) [hårdt]
+
+### Planændring 14/12 07:51
+- **tirsdag 2026-12-15** (uge 15, apply_proposal): Styrke B · Functional 4 · 3 runder (45 min) → Styrke B · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Aktivering 60 (60 min)
+- **tirsdag 2026-12-22** (uge 16, apply_proposal): FaF 1 Z2 - Aktivering 60 (60 min); FaF 5 VO2 - 10 x 1 (53 min) [hårdt] → FaF 5 VO2 - 10 x 1 (53 min) [hårdt]
