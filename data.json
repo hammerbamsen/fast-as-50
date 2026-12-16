@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-16 08:18",
+    "updated": "2026-12-16 16:34",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 3
   },
-  "coachSpeech": "Uge 51, BASE+ uge 1/1: alle dagens pas klaret, men alkohol-klyngen er den eneste ting der kan spoile cuttet og torsdagens hårde pas. {HL} Begge dagens pas er i hus: løb Z2 45 min (51 TSS) og styrke A 27 min (11 TSS). Styrke blev kortere end planlagt — 27 mod 45 min. Tær 2×20 venter på torsdag som ugens hårde pas, og readiness er HIGH med HRV 49.",
-  "coachHighlight": "Spis protein ved alle tre måltider i dag og hold dig AF resten af ugen.",
+  "coachSpeech": "Onsdag — uge 51. {HL} Fokus: 165 af 532 TSS er i hus — 5 sessioner tilbage, heriblandt FaF 4 Tær - 2 x 20, Svøm 1500m let teknisk. Vægt på 74,6 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 2 AF-dage i 3 afsluttede dage — 4 mangler i 4 dage tilbage. Hård uge — men det er sådan formen bygges. Hold ved.  \"Sæt målet højt, men sæt i dag realistisk.\"",
+  "coachHighlight": "Søvn på 8,8 timer er solid",
   "weekFocus": "Nul alkohol, hold Z2-disciplin og beskyt søvnen",
   "today": [
     {
@@ -3399,18 +3399,14 @@
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "alcohol_cluster",
-      "level": "critical",
-      "message": "3 drikkedage i træk 10/12–12/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere"
+    },
+    {
+      "type": "alcohol_cluster",
+      "level": "critical",
+      "message": "3 drikkedage i træk 10/12–12/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -18.6,
@@ -3760,7 +3756,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-16T07:18:34.345356",
+  "credentialsCheckedTs": "2026-12-16T15:34:43.324687",
   "coachAssessmentTsFull": "2026-12-16T07:18:34",
   "coachAssessmentWeightAtGen": 74.6,
   "coachAssessmentAfAtGen": 2,
@@ -5795,7 +5791,7 @@
         },
         "quotaUsed": {
           "haard": 0,
-          "moderat": 0
+          "moderat": 1
         },
         "keySessions": [],
         "flags": [],
@@ -5803,7 +5799,7 @@
         "travel": "Mallorca lejr #1",
         "isCurrent": false,
         "isPast": false,
-        "hasDays": false
+        "hasDays": true
       },
       {
         "week": 28,
@@ -5826,13 +5822,16 @@
           "haard": 0,
           "moderat": 0
         },
-        "keySessions": [],
+        "keySessions": [
+          "Cykel Z2 180 min Mallorca",
+          "Cykel Sa Calobra tempo-benchmark"
+        ],
         "flags": [],
         "races": [],
         "travel": "Mallorca lejr #1",
         "isCurrent": false,
         "isPast": false,
-        "hasDays": false
+        "hasDays": true
       },
       {
         "week": 29,
@@ -5856,7 +5855,8 @@
           "moderat": 0
         },
         "keySessions": [
-          "FaF 0 Test - FTP 20 min"
+          "FaF 0 Test - FTP 20 min",
+          "FaF 6 Bjerg - TdS racepace 3 x 50"
         ],
         "flags": [],
         "races": [],
@@ -5883,16 +5883,19 @@
           "moderat": 2
         },
         "quotaUsed": {
-          "haard": 0,
-          "moderat": 0
+          "haard": 2,
+          "moderat": 1
         },
-        "keySessions": [],
+        "keySessions": [
+          "FaF 4 Tær - 2 x 20",
+          "FaF 5 VO2 - 10 x 1"
+        ],
         "flags": [],
         "races": [],
         "travel": null,
         "isCurrent": false,
         "isPast": false,
-        "hasDays": false
+        "hasDays": true
       },
       {
         "week": 31,
@@ -10010,7 +10013,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Løb Z2 let — 2. juledag",
+                "note": "Løb Z2 let — 2. juledag Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
                 "isKey": false,
                 "optional": false,
                 "start": "07:15",
@@ -10231,7 +10234,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Løb Z2 — ugens løb, let",
+                "note": "Løb Z2 — ugens løb, let Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:30",
@@ -10632,7 +10635,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": null,
+                "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
                 "isKey": false,
                 "optional": false,
                 "start": "07:30",
@@ -10882,7 +10885,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": null,
+                "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
                 "isKey": false,
                 "optional": false,
                 "start": "07:30",
@@ -11362,7 +11365,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": null,
+                "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:30",
@@ -11591,7 +11594,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": null,
+                "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:30",
@@ -11841,7 +11844,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": null,
+                "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:30",
@@ -12001,7 +12004,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Åbnere i løbsugen: holder TSB nede i +5 til +15. Uden dem er du for frisk på løbsdagen.",
+                "note": "Åbnere i løbsugen: holder TSB nede i +5 til +15. Uden dem er du for frisk på løbsdagen. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
                 "isKey": true,
                 "optional": false,
                 "start": "06:30",
@@ -12067,7 +12070,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Shakeout med strides. Intet mere.",
+                "note": "Shakeout med strides. Intet mere. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:30",
@@ -12118,6 +12121,443 @@
         ]
       },
       {
+        "week": 27,
+        "programId": "tds-2027",
+        "start": "2027-03-08",
+        "days": [
+          {
+            "date": "2027-03-08",
+            "weekday": "Man",
+            "entries": [],
+            "restNote": "Fri efter Hegnet Half. Gå en tur hvis benene vil.",
+            "restId": "9cddbc27",
+            "isToday": false
+          },
+          {
+            "date": "2027-03-09",
+            "weekday": "Tir",
+            "entries": [
+              {
+                "id": "a6ee3c03",
+                "name": "Styrke A · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Styrke A — 2 runder resten af foråret.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              },
+              {
+                "id": "dca6bef2",
+                "name": "FaF 1 Z2 - Rolig 60",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 60,
+                "libraryId": "z2_rolig_60",
+                "load": "let",
+                "erg": true,
+                "purpose": "Restitutionsuger. Ren zone 2 i 60 min uden aktiveringer. Bygget 13/11-2026 til uge 47, hvor kroppen mangler restitution.",
+                "zwiftName": "FaF 1 Z2 - Rolig 60",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Første pas efter løbet. Kun Z1-2, mærk efter.",
+                "isKey": false,
+                "optional": false,
+                "start": "07:15",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-10",
+            "weekday": "Ons",
+            "entries": [
+              {
+                "id": "9f8073c8",
+                "name": "Løb Z2 40 min",
+                "type": "Run",
+                "disc": "run",
+                "mins": 40,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Ugens løb, let. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-11",
+            "weekday": "Tor",
+            "entries": [
+              {
+                "id": "6606c829",
+                "name": "FaF 3 SS - 3 x 15",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 84,
+                "libraryId": "ss_3x15",
+                "load": "moderat",
+                "erg": true,
+                "purpose": "Sweet spot som volumenværktøj — ikke som rygrad. Evidensen er svagere end populariteten: restitutionsprisen nærmer sig tærskelarbejdets uden stimulussen.",
+                "zwiftName": "FaF 3 SS - 3 x 15",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Ugens eneste kvalitet. Moderat — lejren skal mødes frisk.",
+                "isKey": false,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-12",
+            "weekday": "Fre",
+            "entries": [
+              {
+                "id": "da4c1363",
+                "name": "Svøm 1500m let teknisk",
+                "type": "Swim",
+                "disc": "swim",
+                "mins": 45,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Svøm teknik — én cue (catch → hoved → hofte).",
+                "isKey": false,
+                "optional": false,
+                "start": "06:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-13",
+            "weekday": "Lør",
+            "entries": [
+              {
+                "id": "d0bcaf43",
+                "name": "Styrke B · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Styrke B før rejsedagen.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              },
+              {
+                "id": "a82d2d82",
+                "name": "FaF 1 Z2 - Grundtur 80",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 80,
+                "libraryId": "z2_grundtur_80",
+                "load": "let",
+                "erg": true,
+                "purpose": "Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
+                "zwiftName": "FaF 1 Z2 - Grundtur 80",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Lørdagens Z2. 80 min er bibliotekets nærmeste til ugens 90.",
+                "isKey": false,
+                "optional": false,
+                "start": "07:15",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-14",
+            "weekday": "Søn",
+            "entries": [],
+            "restNote": "Rejsedag til Mallorca. Ingen træning — lejren starter i morgen.",
+            "restId": "b5d5b55b",
+            "isToday": false
+          }
+        ]
+      },
+      {
+        "week": 28,
+        "programId": "tds-2027",
+        "start": "2027-03-15",
+        "days": [
+          {
+            "date": "2027-03-15",
+            "weekday": "Man",
+            "entries": [
+              {
+                "id": "7bbfa036",
+                "name": "Cykel Z2 180 min Mallorca",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 180,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Lejr dag 1: Z1-2, fladt. Ingen stigninger på tid.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-16",
+            "weekday": "Tir",
+            "entries": [
+              {
+                "id": "0cc42c67",
+                "name": "Cykel Sa Calobra tempo-benchmark",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 150,
+                "libraryId": null,
+                "load": "moderat",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Ugens eneste hårde pas, på friske ben. Sa Calobra som tempo-benchmark — ikke PR-forsøg. Resten af turen Z2.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-17",
+            "weekday": "Ons",
+            "entries": [
+              {
+                "id": "d609f276",
+                "name": "Styrke A · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Styrke A på lejren. Hotellets udstyr eller kropsvægt.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              },
+              {
+                "id": "e957f6d8",
+                "name": "Cykel Z2 150 min Mallorca",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 150,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Let dag efter benchmarken. Kun Z1-2.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:15",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-18",
+            "weekday": "Tor",
+            "entries": [
+              {
+                "id": "d497a3d7",
+                "name": "Cykel Z2 240 min Mallorca",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 240,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Lang Z2 i bjergene. Varighed er målet, ikke watt.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-19",
+            "weekday": "Fre",
+            "entries": [
+              {
+                "id": "87ae052d",
+                "name": "Styrke B · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Styrke B — lagt fredag, så lørdagens 4,5 t er på friske ben.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              },
+              {
+                "id": "3d2530d9",
+                "name": "Cykel Z2 120 min Mallorca",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 120,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Kort og let. Ben til i morgen.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:15",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-20",
+            "weekday": "Lør",
+            "entries": [
+              {
+                "id": "615d2a86",
+                "name": "Cykel Z2 270 min Mallorca",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 270,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Lejrens længste. 4,5 t Z2 — spis fra time ét.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-21",
+            "weekday": "Søn",
+            "entries": [],
+            "restNote": "Hjemrejse fra Mallorca lejr #1. Fri.",
+            "restId": "4de7489f",
+            "isToday": false
+          }
+        ]
+      },
+      {
         "week": 29,
         "programId": "tds-2027",
         "start": "2027-03-22",
@@ -12126,14 +12566,35 @@
             "date": "2027-03-22",
             "weekday": "Man",
             "entries": [],
-            "restNote": null,
-            "restId": null,
+            "restNote": "Fri. Første af 3-5 dages aktiv restitution efter lejren.",
+            "restId": "744dca04",
             "isToday": false
           },
           {
             "date": "2027-03-23",
             "weekday": "Tir",
-            "entries": [],
+            "entries": [
+              {
+                "id": "7bb4847d",
+                "name": "Styrke A · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Styrke A. Ingen cykel i dag.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
             "restNote": null,
             "restId": null,
             "isToday": false
@@ -12141,7 +12602,48 @@
           {
             "date": "2027-03-24",
             "weekday": "Ons",
-            "entries": [],
+            "entries": [
+              {
+                "id": "238f2991",
+                "name": "FaF 1 Z2 - Rolig 60",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 60,
+                "libraryId": "z2_rolig_60",
+                "load": "let",
+                "erg": true,
+                "purpose": "Restitutionsuger. Ren zone 2 i 60 min uden aktiveringer. Bygget 13/11-2026 til uge 47, hvor kroppen mangler restitution.",
+                "zwiftName": "FaF 1 Z2 - Rolig 60",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Rolig åbner. Stadig restitution.",
+                "isKey": false,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              },
+              {
+                "id": "72062adc",
+                "name": "Svøm 1500m let teknisk",
+                "type": "Swim",
+                "disc": "swim",
+                "mins": 45,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Svøm teknik — én cue.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:00",
+                "startFixed": false
+              }
+            ],
             "restNote": null,
             "restId": null,
             "isToday": false
@@ -12149,7 +12651,28 @@
           {
             "date": "2027-03-25",
             "weekday": "Tor",
-            "entries": [],
+            "entries": [
+              {
+                "id": "874b60a5",
+                "name": "Løb Z2 40 min",
+                "type": "Run",
+                "disc": "run",
+                "mins": 40,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Let løb dagen før FTP-testen. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
             "restNote": null,
             "restId": null,
             "isToday": false
@@ -12186,7 +12709,28 @@
           {
             "date": "2027-03-27",
             "weekday": "Lør",
-            "entries": [],
+            "entries": [
+              {
+                "id": "b6ced932",
+                "name": "Styrke B · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Styrke B. Fri på cyklen efter gårsdagens test.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
             "restNote": null,
             "restId": null,
             "isToday": false
@@ -12194,7 +12738,257 @@
           {
             "date": "2027-03-28",
             "weekday": "Søn",
+            "entries": [
+              {
+                "id": "ca555cac",
+                "name": "FaF 6 Bjerg - TdS racepace 3 x 50",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 185,
+                "libraryId": "bjerg_tds_racepace",
+                "load": "let",
+                "erg": false,
+                "purpose": "Det faktiske Ultrafondo-tempo: 66-68% FTP i tre lange blokke. Formålet er pacing-disciplin, ikke belastning. Du skal lære hvor lavt det føles.",
+                "zwiftName": "FaF 6 Bjerg - TdS racepace 3 x 50",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Søndagens 3 t let — TdS-racepace, ingen kvalitet.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          }
+        ]
+      },
+      {
+        "week": 30,
+        "programId": "tds-2027",
+        "start": "2027-03-29",
+        "days": [
+          {
+            "date": "2027-03-29",
+            "weekday": "Man",
+            "entries": [
+              {
+                "id": "7204776d",
+                "name": "Styrke A · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Styrke A.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              },
+              {
+                "id": "f289ec3c",
+                "name": "FaF 1 Z2 - Aktivering 60",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 60,
+                "libraryId": "z2_aabnere_60",
+                "load": "let",
+                "erg": true,
+                "purpose": "Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.",
+                "zwiftName": "FaF 1 Z2 - Aktivering 60",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Aktivering efter aflastningsugen.",
+                "isKey": false,
+                "optional": false,
+                "start": "07:15",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-30",
+            "weekday": "Tir",
+            "entries": [
+              {
+                "id": "9285ac7a",
+                "name": "FaF 4 Tær - 2 x 20",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 79,
+                "libraryId": "tae_2x20",
+                "load": "haard",
+                "erg": true,
+                "purpose": "Klassikeren. Kan du køre den uden at falde fra hinanden, er dit FTP sat for lavt.",
+                "zwiftName": "FaF 4 Tær - 2 x 20",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Ugens første hårde: tærskel 2×20 på nye zoner fra testen 26/3.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-03-31",
+            "weekday": "Ons",
+            "entries": [
+              {
+                "id": "6a585902",
+                "name": "Løb Z2 45 min",
+                "type": "Run",
+                "disc": "run",
+                "mins": 45,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Ugens løb. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt.",
+                "isKey": false,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              },
+              {
+                "id": "8baaf284",
+                "name": "Svøm 1500m let teknisk",
+                "type": "Swim",
+                "disc": "swim",
+                "mins": 45,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Svøm teknik — én cue.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-04-01",
+            "weekday": "Tor",
             "entries": [],
+            "restNote": "Fri. Ben til VO2 i morgen.",
+            "restId": "8be3862a",
+            "isToday": false
+          },
+          {
+            "date": "2027-04-02",
+            "weekday": "Fre",
+            "entries": [
+              {
+                "id": "7b86f210",
+                "name": "FaF 5 VO2 - 10 x 1",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 53,
+                "libraryId": "vo2_10x1",
+                "load": "haard",
+                "erg": true,
+                "purpose": "Kort og brutalt. 55 minutter i alt — passer efter en lang arbejdsdag.",
+                "zwiftName": "FaF 5 VO2 - 10 x 1",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "VO2 som vedligehold, ikke udvikling. 72 t efter tærskelpasset.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-04-03",
+            "weekday": "Lør",
+            "entries": [
+              {
+                "id": "9392cfeb",
+                "name": "Styrke B · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Styrke B.",
+                "isKey": false,
+                "optional": false,
+                "start": "06:30",
+                "startFixed": false
+              }
+            ],
+            "restNote": null,
+            "restId": null,
+            "isToday": false
+          },
+          {
+            "date": "2027-04-04",
+            "weekday": "Søn",
+            "entries": [
+              {
+                "id": "5eac6c4c",
+                "name": "FaF 6 Bjerg - TdS 2 x 45 træning",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 134,
+                "libraryId": "bjerg_tds_2x45",
+                "load": "moderat",
+                "erg": true,
+                "purpose": "To stigninger af 45 minutter på 80%. Dette er et TRÆNINGSPAS, ikke en racesimulering — 80% kan ikke holdes i 13 timer af nogen.",
+                "zwiftName": "FaF 6 Bjerg - TdS 2 x 45 træning",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Ugens nøglepas: 2×45 bjergtempo. Biblioteket har ikke et 4,5 t pas med 2×45 — dette er det nærmeste.",
+                "isKey": true,
+                "optional": false,
+                "start": "07:00",
+                "startFixed": false
+              }
+            ],
             "restNote": null,
             "restId": null,
             "isToday": false
@@ -12280,143 +13074,143 @@
       "projection": [
         {
           "d": "2026-12-17",
-          "ctl": 34.2
+          "ctl": 34.4
         },
         {
           "d": "2026-12-18",
-          "ctl": 35.1
+          "ctl": 35.3
         },
         {
           "d": "2026-12-19",
-          "ctl": 36.0
-        },
-        {
-          "d": "2026-12-20",
-          "ctl": 36.8
-        },
-        {
-          "d": "2026-12-21",
-          "ctl": 37.2
-        },
-        {
-          "d": "2026-12-22",
-          "ctl": 37.5
-        },
-        {
-          "d": "2026-12-23",
-          "ctl": 37.9
-        },
-        {
-          "d": "2026-12-24",
-          "ctl": 37.0
-        },
-        {
-          "d": "2026-12-25",
           "ctl": 36.1
         },
         {
+          "d": "2026-12-20",
+          "ctl": 37.0
+        },
+        {
+          "d": "2026-12-21",
+          "ctl": 37.3
+        },
+        {
+          "d": "2026-12-22",
+          "ctl": 37.7
+        },
+        {
+          "d": "2026-12-23",
+          "ctl": 38.0
+        },
+        {
+          "d": "2026-12-24",
+          "ctl": 37.1
+        },
+        {
+          "d": "2026-12-25",
+          "ctl": 36.2
+        },
+        {
           "d": "2026-12-26",
-          "ctl": 36.5
+          "ctl": 36.6
         },
         {
           "d": "2026-12-27",
-          "ctl": 36.8
+          "ctl": 37.0
         },
         {
           "d": "2026-12-28",
-          "ctl": 37.5
+          "ctl": 37.6
         },
         {
           "d": "2026-12-29",
-          "ctl": 38.1
+          "ctl": 38.2
         },
         {
           "d": "2026-12-30",
-          "ctl": 38.6
+          "ctl": 38.8
         },
         {
           "d": "2026-12-31",
-          "ctl": 39.2
+          "ctl": 39.4
         },
         {
           "d": "2027-01-01",
-          "ctl": 39.8
+          "ctl": 39.9
         },
         {
           "d": "2027-01-02",
-          "ctl": 40.3
+          "ctl": 40.5
         },
         {
           "d": "2027-01-03",
-          "ctl": 40.9
+          "ctl": 41.0
         },
         {
           "d": "2027-01-04",
-          "ctl": 41.7
+          "ctl": 41.8
         },
         {
           "d": "2027-01-05",
-          "ctl": 42.6
+          "ctl": 42.7
         },
         {
           "d": "2027-01-06",
-          "ctl": 43.4
+          "ctl": 43.5
         },
         {
           "d": "2027-01-07",
-          "ctl": 44.2
+          "ctl": 44.3
         },
         {
           "d": "2027-01-08",
-          "ctl": 43.1
+          "ctl": 43.2
         },
         {
           "d": "2027-01-09",
-          "ctl": 43.9
+          "ctl": 44.0
         },
         {
           "d": "2027-01-10",
-          "ctl": 44.7
+          "ctl": 44.8
         },
         {
           "d": "2027-01-11",
-          "ctl": 45.3
+          "ctl": 45.4
         },
         {
           "d": "2027-01-12",
-          "ctl": 45.8
+          "ctl": 45.9
         },
         {
           "d": "2027-01-13",
-          "ctl": 46.4
+          "ctl": 46.5
         },
         {
           "d": "2027-01-14",
-          "ctl": 46.9
+          "ctl": 47.0
         },
         {
           "d": "2027-01-15",
-          "ctl": 47.4
+          "ctl": 47.5
         },
         {
           "d": "2027-01-16",
-          "ctl": 47.9
+          "ctl": 48.0
         },
         {
           "d": "2027-01-17",
-          "ctl": 48.4
+          "ctl": 48.5
         },
         {
           "d": "2027-01-18",
-          "ctl": 49.3
+          "ctl": 49.4
         },
         {
           "d": "2027-01-19",
-          "ctl": 50.1
+          "ctl": 50.2
         },
         {
           "d": "2027-01-20",
-          "ctl": 50.9
+          "ctl": 51.0
         },
         {
           "d": "2027-01-21",
@@ -12428,7 +13222,7 @@
         },
         {
           "d": "2027-01-23",
-          "ctl": 53.3
+          "ctl": 53.4
         },
         {
           "d": "2027-01-24",
@@ -12436,27 +13230,27 @@
         },
         {
           "d": "2027-01-25",
-          "ctl": 50.8
+          "ctl": 50.9
         },
         {
           "d": "2027-01-26",
-          "ctl": 52.0
+          "ctl": 52.1
         },
         {
           "d": "2027-01-27",
-          "ctl": 50.7
+          "ctl": 50.8
         },
         {
           "d": "2027-01-28",
-          "ctl": 49.5
+          "ctl": 49.6
         },
         {
           "d": "2027-01-29",
-          "ctl": 50.7
+          "ctl": 50.8
         },
         {
           "d": "2027-01-30",
-          "ctl": 49.5
+          "ctl": 49.6
         },
         {
           "d": "2027-01-31",
@@ -12464,7 +13258,7 @@
         },
         {
           "d": "2027-02-01",
-          "ctl": 47.2
+          "ctl": 47.3
         },
         {
           "d": "2027-02-02",
@@ -12472,11 +13266,11 @@
         },
         {
           "d": "2027-02-03",
-          "ctl": 46.5
+          "ctl": 46.6
         },
         {
           "d": "2027-02-04",
-          "ctl": 47.0
+          "ctl": 47.1
         },
         {
           "d": "2027-02-05",
@@ -12484,11 +13278,11 @@
         },
         {
           "d": "2027-02-06",
-          "ctl": 44.8
+          "ctl": 44.9
         },
         {
           "d": "2027-02-07",
-          "ctl": 45.3
+          "ctl": 45.4
         }
       ],
       "targets": [
@@ -12864,6 +13658,30 @@
         "toDate": "2027-03-26",
         "toDisc": "bike",
         "hours": 456,
+        "ok": true
+      },
+      {
+        "fromId": "f000f724",
+        "fromName": "FaF 0 Test - FTP 20 min",
+        "fromDate": "2027-03-26",
+        "fromDisc": "bike",
+        "toId": "9285ac7a",
+        "toName": "FaF 4 Tær - 2 x 20",
+        "toDate": "2027-03-30",
+        "toDisc": "bike",
+        "hours": 96,
+        "ok": true
+      },
+      {
+        "fromId": "9285ac7a",
+        "fromName": "FaF 4 Tær - 2 x 20",
+        "fromDate": "2027-03-30",
+        "fromDisc": "bike",
+        "toId": "7b86f210",
+        "toName": "FaF 5 VO2 - 10 x 1",
+        "toDate": "2027-04-02",
+        "toDisc": "bike",
+        "hours": 72,
         "ok": true
       }
     ]
@@ -13513,9 +14331,9 @@
       "Styrke 4/2 · check-in —",
       "Cut-tjek: warn — 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (52, RECOVERY): TSS-mål 260 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
-      "Planændringer siden sidst: 6 — se martin_signals.md"
+      "Planændringer siden sidst: 7 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-16T07:18:17Z"
+    "generatedAt": "2026-12-16T15:34:43Z"
   },
   "proposals": [],
   "ftp": {
