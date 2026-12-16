@@ -1,2392 +1,2434 @@
 {
- "id": "2027-03-trinvis-loeb-og-marts",
- "createdAt": "2026-12-16T08:15:00Z",
- "createdBy": "claude-chat",
- "title": "Trinvis op-/nedtrapning på alle løbepas + plan 8/3-4/4 2027",
- "note": "To ting. (1) Løbepassene havde ét fast tempo i varm-op og cool-down (\">5:29/km\"). De får nu tre trin op og tre trin ned, svarende til 9,0 → 10,0 → 10,5 → 11,0 km/t på Technogym-båndet og retur. Trin, ikke ægte ramp: på båndet skiftes hastigheden i hånden, så et glidende mål kan ikke følges, og trin giver samme fysiologiske effekt med tre knaptryk. Alle bånd er udregnet af thresholdSec (256 s), ikke hårdkodet. (2) Marts 8.-31. bygges efter ugemetadataens eget formål: uge 27 nedtrapning før lejr, uge 28 Mallorca-volumenlejr 18,5 t med Sa Calobra-benchmark tir 16/3 som eneste hårde pas, uge 29 efterlejr-aflastning med FTP-test fre 26/3 (urørt) og 3 t let søndag, uge 30 (29/3-4/4) åbner Build 1 med tærskel 2×20 tirsdag og 2×45 bjergtempo søndag. Ugen bygges helt til 4/4, fordi project_fitness fordeler ugens tssTarget jævnt på de dage der HAR et pas: en halv uge gav 520/3 = 173 TSS pr. dag og ramte TSB-gulvet (HARD, -37 mod -30). Indendørs cykelpas kommer fra bike_library via libraryId; Mallorca-turene er udendørs Z2 uden libraryId.",
- "summary": [
-  "9 løbepas 26/12-5/3: tre trin op (9,0 → 10,0 → 10,5 km/t) og tre trin ned, varighed uændret",
-  "uge 27 (8.-14/3): fri man, rolig 60 tir, løb 40 ons, SS 3×15 tor, svøm fre, grundtur 80 lør, rejsedag søn",
-  "uge 28 (15.-21/3): Mallorca 180/Sa Calobra/150/240/120/270 min = 18,5 t, ét hårdt pas",
-  "uge 29 (22.-28/3): R&R man-ons, let løb tor, FTP-test fre 26/3 urørt, 3 t let søn",
-  "uge 30 (29/3-4/4): aktivering man, tærskel 2×20 tir, løb + svøm ons, VO2 10×1 fre, 2×45 bjergtempo søn",
-  "Styrke 2×/uge hele vejen; svøm 1×/uge undtagen på lejren"
- ],
- "status": "pending",
- "changes": [
-  {
-   "action": "set_day",
-   "date": "2026-12-26",
-   "entries": [
+  "id": "2027-03-trinvis-loeb-og-marts",
+  "createdAt": "2026-12-16T08:15:00Z",
+  "createdBy": "claude-chat",
+  "title": "Trinvis op-/nedtrapning på alle løbepas + plan 8/3-4/4 2027",
+  "note": "To ting. (1) Løbepassene havde ét fast tempo i varm-op og cool-down (\">5:29/km\"). De får nu tre trin op og tre trin ned, svarende til 9,0 → 10,0 → 10,5 → 11,0 km/t på Technogym-båndet og retur. Trin, ikke ægte ramp: på båndet skiftes hastigheden i hånden, så et glidende mål kan ikke følges, og trin giver samme fysiologiske effekt med tre knaptryk. Alle bånd er udregnet af thresholdSec (256 s), ikke hårdkodet. (2) Marts 8.-31. bygges efter ugemetadataens eget formål: uge 27 nedtrapning før lejr, uge 28 Mallorca-volumenlejr 18,5 t med Sa Calobra-benchmark tir 16/3 som eneste hårde pas, uge 29 efterlejr-aflastning med FTP-test fre 26/3 (urørt) og 3 t let søndag, uge 30 (29/3-4/4) åbner Build 1 med tærskel 2×20 tirsdag og 2×45 bjergtempo søndag. Ugen bygges helt til 4/4, fordi project_fitness fordeler ugens tssTarget jævnt på de dage der HAR et pas: en halv uge gav 520/3 = 173 TSS pr. dag og ramte TSB-gulvet (HARD, -37 mod -30). Indendørs cykelpas kommer fra bike_library via libraryId; Mallorca-turene er udendørs Z2 uden libraryId.",
+  "summary": [
+    "9 løbepas 26/12-5/3: tre trin op (9,0 → 10,0 → 10,5 km/t) og tre trin ned, varighed uændret",
+    "uge 27 (8.-14/3): fri man, rolig 60 tir, løb 40 ons, SS 3×15 tor, svøm fre, grundtur 80 lør, rejsedag søn",
+    "uge 28 (15.-21/3): Mallorca 180/Sa Calobra/150/240/120/270 min = 18,5 t, ét hårdt pas",
+    "uge 29 (22.-28/3): R&R man-ons, let løb tor, FTP-test fre 26/3 urørt, 3 t let søn",
+    "uge 30 (29/3-4/4): aktivering man, tærskel 2×20 tir, løb + svøm ons, VO2 10×1 fre, 2×45 bjergtempo søn",
+    "Styrke 2×/uge hele vejen; svøm 1×/uge undtagen på lejren"
+  ],
+  "status": "accepted",
+  "changes": [
     {
-     "workout": {
-      "name": "Løb Z2 40 min",
-      "type": "Run",
-      "moving_time": 2400,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 2m 5:33-5:50/km Pace\n- Base 27m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2026-12-26",
+      "entries": [
         {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1620
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Løb Z2 let — 2. juledag Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    },
-    {
-     "note": "Recovery: 2 runder.",
-     "templateId": "styrke-fs4-a-2r",
-     "workout": {
-      "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride",
-      "moving_time": 1500,
-      "name": "Styrke A · Functional 4 · 2 runder",
-      "type": "WeightTraining"
-     }
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-01-01",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb Z2 45 min",
-      "type": "Run",
-      "moving_time": 2700,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 240
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1800
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Løb Z2 — ugens løb, let Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-01-13",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb Z2 45 min",
-      "type": "Run",
-      "moving_time": 2700,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 240
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1800
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    },
-    {
-     "workout": {
-      "name": "Styrke B · Functional 4 · 3 runder",
-      "type": "WeightTraining",
-      "moving_time": 2700,
-      "description": "- Opvarmning 10m freeride\n\n3x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-b-3r"
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-01-20",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb Z2 45 min",
-      "type": "Run",
-      "moving_time": 2700,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 240
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1800
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    },
-    {
-     "workout": {
-      "name": "Styrke B · Functional 4 · 3 runder",
-      "type": "WeightTraining",
-      "moving_time": 2700,
-      "description": "- Opvarmning 10m freeride\n\n3x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-b-3r"
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-02-10",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb Z2 45 min",
-      "type": "Run",
-      "moving_time": 2700,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 240
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1800
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-02-17",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb Z2 45 min",
-      "type": "Run",
-      "moving_time": 2700,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 240
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1800
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-02-24",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb Z2 45 min",
-      "type": "Run",
-      "moving_time": 2700,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 240
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1800
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-02",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb VO2 taper 4×3 Z4",
-      "type": "Run",
-      "moving_time": 3300,
-      "description": "- Varm-op 1 5m 6:28-6:52/km Pace\n- Varm-op 2 5m 5:51-6:11/km Pace\n- Varm-op 3 5m 5:33-5:50/km Pace\n\n4x\n- Interval 3m 4:09-4:21/km Pace\n- Pause 3m 5:51-6:11/km Pace\n\n- Cool 1 4m 5:51-6:11/km Pace\n- Cool 2 4m 6:28-6:52/km Pace\n- Cool 3 2m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 300
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 300
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 300
-        },
-        {
-         "reps": 4,
-         "text": "4x",
-         "steps": [
-          {
-           "text": "Interval 4:09-4:21/km",
-           "pace": {
-            "start": 98,
-            "end": 103,
-            "units": "%pace"
-           },
-           "duration": 180
+          "workout": {
+            "name": "Løb Z2 40 min",
+            "type": "Run",
+            "moving_time": 2400,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 2m 5:33-5:50/km Pace\n- Base 27m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1620
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
           },
-          {
-           "text": "Pause 5:51-6:11/km",
-           "pace": {
-            "start": 69,
-            "end": 73,
-            "units": "%pace"
-           },
-           "duration": 180
+          "note": "Løb Z2 let — 2. juledag Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
+        },
+        {
+          "note": "Recovery: 2 runder.",
+          "templateId": "styrke-fs4-a-2r",
+          "workout": {
+            "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride",
+            "moving_time": 1500,
+            "name": "Styrke A · Functional 4 · 2 runder",
+            "type": "WeightTraining"
           }
-         ]
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 240
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 240
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 120
         }
-       ]
-      }
-     },
-     "note": "Åbnere i løbsugen: holder TSB nede i +5 til +15. Uden dem er du for frisk på løbsdagen. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-05",
-   "entries": [
-    {
-     "workout": {
-      "name": "Shakeout løb + strides",
-      "type": "Run",
-      "moving_time": 1200,
-      "description": "- Varm-op 1 2m 7:07-7:37/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Let løb 7m 5:33-5:50/km Pace\n\n4x\n- Stride 20 sek 1m freeride\n- Jog 40 sek 1m freeride\n\n- Cool 4m 6:28-6:52/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Let løb 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 420
-        },
-        {
-         "reps": 4,
-         "text": "4x",
-         "steps": [
-          {
-           "text": "Stride 20 sek",
-           "duration": 60
-          },
-          {
-           "text": "Jog 40 sek",
-           "duration": 60
-          }
-         ]
-        },
-        {
-         "text": "Cool 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 240
-        }
-       ]
-      }
-     },
-     "note": "Shakeout med strides. Intet mere. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-08",
-   "entries": [
-    {
-     "workout": null,
-     "note": "Fri efter Hegnet Half. Gå en tur hvis benene vil."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-09",
-   "entries": [
-    {
-     "workout": {
-      "name": "Styrke A · Functional 4 · 2 runder",
-      "type": "WeightTraining",
-      "moving_time": 1500,
-      "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-a-2r",
-     "note": "Styrke A — 2 runder resten af foråret."
+      ]
     },
     {
-     "libraryId": "z2_rolig_60",
-     "workout": {
-      "name": "FaF 1 Z2 - Rolig 60",
-      "type": "Ride",
-      "moving_time": 3600,
-      "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 40m 64% FTP\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Restitutionsuger. Ren zone 2 i 60 min uden aktiveringer. Bygget 13/11-2026 til uge 47, hvor kroppen mangler restitution.\n\nSkal føles let. Stop eller kør kortere, hvis pulsen er 10 slag højere end normalt ved samme watt.",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2027-01-01",
+      "entries": [
         {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "power": {
-          "start": 64,
-          "end": 64,
-          "units": "%ftp"
-         },
-         "duration": 2400,
-         "text": "Zone 2 64% FTP"
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 62,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "cooldown": true,
-         "text": "Cool-down"
-        }
-       ]
-      }
-     },
-     "note": "Første pas efter løbet. Kun Z1-2, mærk efter."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-10",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb Z2 40 min",
-      "type": "Run",
-      "moving_time": 2400,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 2m 5:33-5:50/km Pace\n- Base 27m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1620
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Ugens løb, let. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-11",
-   "entries": [
-    {
-     "libraryId": "ss_3x15",
-     "workout": {
-      "name": "FaF 3 SS - 3 x 15",
-      "type": "Ride",
-      "moving_time": 5040,
-      "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 95% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- BLOK 1 15m 89% FTP\n- Pause 5m 55% FTP\n- BLOK 2 15m 89% FTP\n- Pause 5m 55% FTP\n- BLOK 3 15m 90% FTP\n- Cool-down 8m ramp 60-40% FTP\n\nFORMÅL: Sweet spot som volumenværktøj — ikke som rygrad. Evidensen er svagere end populariteten: restitutionsprisen nærmer sig tærskelarbejdets uden stimulussen.\n\nKun ét sweet spot-pas i biblioteket, med vilje. Laktat i 3-6 mmol hæmmer CPT1/CPT2 og modarbejder fedtoxidationen Ultrafondo lever af.",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 70,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "reps": 3,
-         "text": "3x",
-         "steps": [
-          {
-           "power": {
-            "start": 95,
-            "end": 95,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Aktivering 95% FTP"
+          "workout": {
+            "name": "Løb Z2 45 min",
+            "type": "Run",
+            "moving_time": 2700,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1800
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
           },
-          {
-           "power": {
-            "start": 55,
-            "end": 55,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Pause 55% FTP"
-          }
-         ]
-        },
-        {
-         "power": {
-          "start": 62,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Let 62% FTP"
-        },
-        {
-         "power": {
-          "start": 89,
-          "end": 89,
-          "units": "%ftp"
-         },
-         "duration": 900,
-         "text": "BLOK 1 89% FTP"
-        },
-        {
-         "power": {
-          "start": 55,
-          "end": 55,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Pause 55% FTP"
-        },
-        {
-         "power": {
-          "start": 89,
-          "end": 89,
-          "units": "%ftp"
-         },
-         "duration": 900,
-         "text": "BLOK 2 89% FTP"
-        },
-        {
-         "power": {
-          "start": 55,
-          "end": 55,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Pause 55% FTP"
-        },
-        {
-         "power": {
-          "start": 90,
-          "end": 90,
-          "units": "%ftp"
-         },
-         "duration": 900,
-         "text": "BLOK 3 90% FTP"
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 60,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 480,
-         "cooldown": true,
-         "text": "Cool-down"
+          "note": "Løb Z2 — ugens løb, let Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
         }
-       ]
-      }
-     },
-     "note": "Ugens eneste kvalitet. Moderat — lejren skal mødes frisk."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-12",
-   "entries": [
-    {
-     "workout": {
-      "name": "Svøm 1500m let teknisk",
-      "type": "Swim",
-      "moving_time": 2700,
-      "description": "- 400m varm-op Z1 8m freeride\n\n5x\n- 100m teknik Z1-Z2 2m freeride\n\n- 300m cool 6m freeride",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "400m varm-op Z1",
-         "duration": 480
-        },
-        {
-         "reps": 5,
-         "text": "5x",
-         "steps": [
-          {
-           "text": "100m teknik Z1-Z2",
-           "duration": 120
-          }
-         ]
-        },
-        {
-         "text": "300m cool",
-         "duration": 360
-        }
-       ]
-      }
-     },
-     "note": "Svøm teknik — én cue (catch → hoved → hofte)."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-13",
-   "entries": [
-    {
-     "workout": {
-      "name": "Styrke B · Functional 4 · 2 runder",
-      "type": "WeightTraining",
-      "moving_time": 1500,
-      "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-b-2r",
-     "note": "Styrke B før rejsedagen."
+      ]
     },
     {
-     "libraryId": "z2_grundtur_80",
-     "workout": {
-      "name": "FaF 1 Z2 - Grundtur 80",
-      "type": "Ride",
-      "moving_time": 4800,
-      "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2027-01-13",
+      "entries": [
         {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
+          "workout": {
+            "name": "Løb Z2 45 min",
+            "type": "Run",
+            "moving_time": 2700,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1800
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
+          },
+          "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
         },
         {
-         "power": {
-          "start": 66,
-          "end": 66,
-          "units": "%ftp"
-         },
-         "duration": 1500,
-         "text": "Zone 2 66% FTP"
-        },
-        {
-         "power": {
-          "start": 70,
-          "end": 70,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Kadence 100 70% FTP",
-         "cadence": {
-          "start": 100,
-          "end": 100,
-          "units": "rpm"
-         }
-        },
-        {
-         "power": {
-          "start": 66,
-          "end": 66,
-          "units": "%ftp"
-         },
-         "duration": 1500,
-         "text": "Zone 2 66% FTP"
-        },
-        {
-         "power": {
-          "start": 70,
-          "end": 70,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Kadence 100 70% FTP",
-         "cadence": {
-          "start": 100,
-          "end": 100,
-          "units": "rpm"
-         }
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 62,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "cooldown": true,
-         "text": "Cool-down"
+          "workout": {
+            "name": "Styrke B · Functional 4 · 3 runder",
+            "type": "WeightTraining",
+            "moving_time": 2700,
+            "description": "- Opvarmning 10m freeride\n\n3x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-b-3r"
         }
-       ]
-      }
-     },
-     "note": "Lørdagens Z2. 80 min er bibliotekets nærmeste til ugens 90."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-14",
-   "entries": [
-    {
-     "workout": null,
-     "note": "Rejsedag til Mallorca. Ingen træning — lejren starter i morgen."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-15",
-   "entries": [
-    {
-     "workout": {
-      "name": "Cykel Z2 180 min Mallorca",
-      "type": "Ride",
-      "moving_time": 10800,
-      "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 165m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 68,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "text": "Aerob base 56-76% FTP",
-         "power": {
-          "start": 56,
-          "end": 76,
-          "units": "%ftp"
-         },
-         "duration": 9900
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 68,
-          "end": 45,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "cooldown": true
-        }
-       ]
-      }
-     },
-     "note": "Lejr dag 1: Z1-2, fladt. Ingen stigninger på tid."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-16",
-   "entries": [
-    {
-     "workout": {
-      "name": "Cykel Sa Calobra tempo-benchmark",
-      "type": "Ride",
-      "moving_time": 9000,
-      "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 135m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 68,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "text": "Aerob base 56-76% FTP",
-         "power": {
-          "start": 56,
-          "end": 76,
-          "units": "%ftp"
-         },
-         "duration": 8100
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 68,
-          "end": 45,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "cooldown": true
-        }
-       ]
-      }
-     },
-     "note": "Ugens eneste hårde pas, på friske ben. Sa Calobra som tempo-benchmark — ikke PR-forsøg. Resten af turen Z2."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-17",
-   "entries": [
-    {
-     "workout": {
-      "name": "Styrke A · Functional 4 · 2 runder",
-      "type": "WeightTraining",
-      "moving_time": 1500,
-      "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-a-2r",
-     "note": "Styrke A på lejren. Hotellets udstyr eller kropsvægt."
+      ]
     },
     {
-     "workout": {
-      "name": "Cykel Z2 150 min Mallorca",
-      "type": "Ride",
-      "moving_time": 9000,
-      "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 135m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2027-01-20",
+      "entries": [
         {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 68,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
+          "workout": {
+            "name": "Løb Z2 45 min",
+            "type": "Run",
+            "moving_time": 2700,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1800
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
+          },
+          "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
         },
         {
-         "text": "Aerob base 56-76% FTP",
-         "power": {
-          "start": 56,
-          "end": 76,
-          "units": "%ftp"
-         },
-         "duration": 8100
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 68,
-          "end": 45,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "cooldown": true
+          "workout": {
+            "name": "Styrke B · Functional 4 · 3 runder",
+            "type": "WeightTraining",
+            "moving_time": 2700,
+            "description": "- Opvarmning 10m freeride\n\n3x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-b-3r"
         }
-       ]
-      }
-     },
-     "note": "Let dag efter benchmarken. Kun Z1-2."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-18",
-   "entries": [
-    {
-     "workout": {
-      "name": "Cykel Z2 240 min Mallorca",
-      "type": "Ride",
-      "moving_time": 14400,
-      "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 225m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 68,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "text": "Aerob base 56-76% FTP",
-         "power": {
-          "start": 56,
-          "end": 76,
-          "units": "%ftp"
-         },
-         "duration": 13500
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 68,
-          "end": 45,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "cooldown": true
-        }
-       ]
-      }
-     },
-     "note": "Lang Z2 i bjergene. Varighed er målet, ikke watt."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-19",
-   "entries": [
-    {
-     "workout": {
-      "name": "Styrke B · Functional 4 · 2 runder",
-      "type": "WeightTraining",
-      "moving_time": 1500,
-      "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-b-2r",
-     "note": "Styrke B — lagt fredag, så lørdagens 4,5 t er på friske ben."
+      ]
     },
     {
-     "workout": {
-      "name": "Cykel Z2 120 min Mallorca",
-      "type": "Ride",
-      "moving_time": 7200,
-      "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 105m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2027-02-10",
+      "entries": [
         {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 68,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "text": "Aerob base 56-76% FTP",
-         "power": {
-          "start": 56,
-          "end": 76,
-          "units": "%ftp"
-         },
-         "duration": 6300
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 68,
-          "end": 45,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "cooldown": true
+          "workout": {
+            "name": "Løb Z2 45 min",
+            "type": "Run",
+            "moving_time": 2700,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1800
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
+          },
+          "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
         }
-       ]
-      }
-     },
-     "note": "Kort og let. Ben til i morgen."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-20",
-   "entries": [
-    {
-     "workout": {
-      "name": "Cykel Z2 270 min Mallorca",
-      "type": "Ride",
-      "moving_time": 16200,
-      "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 255m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 68,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "text": "Aerob base 56-76% FTP",
-         "power": {
-          "start": 56,
-          "end": 76,
-          "units": "%ftp"
-         },
-         "duration": 15300
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 68,
-          "end": 45,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "cooldown": true
-        }
-       ]
-      }
-     },
-     "note": "Lejrens længste. 4,5 t Z2 — spis fra time ét."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-21",
-   "entries": [
-    {
-     "workout": null,
-     "note": "Hjemrejse fra Mallorca lejr #1. Fri."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-22",
-   "entries": [
-    {
-     "workout": null,
-     "note": "Fri. Første af 3-5 dages aktiv restitution efter lejren."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-23",
-   "entries": [
-    {
-     "workout": {
-      "name": "Styrke A · Functional 4 · 2 runder",
-      "type": "WeightTraining",
-      "moving_time": 1500,
-      "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-a-2r",
-     "note": "Styrke A. Ingen cykel i dag."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-24",
-   "entries": [
-    {
-     "libraryId": "z2_rolig_60",
-     "workout": {
-      "name": "FaF 1 Z2 - Rolig 60",
-      "type": "Ride",
-      "moving_time": 3600,
-      "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 40m 64% FTP\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Restitutionsuger. Ren zone 2 i 60 min uden aktiveringer. Bygget 13/11-2026 til uge 47, hvor kroppen mangler restitution.\n\nSkal føles let. Stop eller kør kortere, hvis pulsen er 10 slag højere end normalt ved samme watt.",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "power": {
-          "start": 64,
-          "end": 64,
-          "units": "%ftp"
-         },
-         "duration": 2400,
-         "text": "Zone 2 64% FTP"
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 62,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "cooldown": true,
-         "text": "Cool-down"
-        }
-       ]
-      }
-     },
-     "note": "Rolig åbner. Stadig restitution."
+      ]
     },
     {
-     "workout": {
-      "name": "Svøm 1500m let teknisk",
-      "type": "Swim",
-      "moving_time": 2700,
-      "description": "- 400m varm-op Z1 8m freeride\n\n5x\n- 100m teknik Z1-Z2 2m freeride\n\n- 300m cool 6m freeride",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2027-02-17",
+      "entries": [
         {
-         "text": "400m varm-op Z1",
-         "duration": 480
-        },
-        {
-         "reps": 5,
-         "text": "5x",
-         "steps": [
-          {
-           "text": "100m teknik Z1-Z2",
-           "duration": 120
-          }
-         ]
-        },
-        {
-         "text": "300m cool",
-         "duration": 360
+          "workout": {
+            "name": "Løb Z2 45 min",
+            "type": "Run",
+            "moving_time": 2700,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1800
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
+          },
+          "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
         }
-       ]
-      }
-     },
-     "note": "Svøm teknik — én cue."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-25",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb Z2 40 min",
-      "type": "Run",
-      "moving_time": 2400,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 2m 5:33-5:50/km Pace\n- Base 27m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1620
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Let løb dagen før FTP-testen. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-27",
-   "entries": [
-    {
-     "workout": {
-      "name": "Styrke B · Functional 4 · 2 runder",
-      "type": "WeightTraining",
-      "moving_time": 1500,
-      "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-b-2r",
-     "note": "Styrke B. Fri på cyklen efter gårsdagens test."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-28",
-   "entries": [
-    {
-     "libraryId": "bjerg_tds_racepace",
-     "workout": {
-      "name": "FaF 6 Bjerg - TdS racepace 3 x 50",
-      "type": "Ride",
-      "moving_time": 11100,
-      "description": "- Varm-op 15m ramp 45-62% FTP\n- BLOK 1 50m 67% FTP @ 74 rpm\n- Depot 10m 55% FTP\n- BLOK 2 50m 67% FTP @ 74 rpm\n- Depot 10m 55% FTP\n- BLOK 3 40m 68% FTP @ 74 rpm\n- Cool-down 10m ramp 58-40% FTP\n\nFORMÅL: Det faktiske Ultrafondo-tempo: 66-68% FTP i tre lange blokke. Formålet er pacing-disciplin, ikke belastning. Du skal lære hvor lavt det føles.\n\n⚠ IKKE ERG-MODE — du styrer selv effekten.\n\nIKKE ERG — hele pointen er at DU styrer watt. Ti års race-evalueringer siger du kører 20 W under target når det gælder; her øver du det modsatte problem: at blive på et lavt tal når benene vil mere.",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 900,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "power": {
-          "start": 67,
-          "end": 67,
-          "units": "%ftp"
-         },
-         "duration": 3000,
-         "text": "BLOK 1 67% FTP",
-         "cadence": {
-          "start": 74,
-          "end": 74,
-          "units": "rpm"
-         }
-        },
-        {
-         "power": {
-          "start": 55,
-          "end": 55,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "text": "Depot 55% FTP"
-        },
-        {
-         "power": {
-          "start": 67,
-          "end": 67,
-          "units": "%ftp"
-         },
-         "duration": 3000,
-         "text": "BLOK 2 67% FTP",
-         "cadence": {
-          "start": 74,
-          "end": 74,
-          "units": "rpm"
-         }
-        },
-        {
-         "power": {
-          "start": 55,
-          "end": 55,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "text": "Depot 55% FTP"
-        },
-        {
-         "power": {
-          "start": 68,
-          "end": 68,
-          "units": "%ftp"
-         },
-         "duration": 2400,
-         "text": "BLOK 3 68% FTP",
-         "cadence": {
-          "start": 74,
-          "end": 74,
-          "units": "rpm"
-         }
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 58,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "cooldown": true,
-         "text": "Cool-down"
-        }
-       ]
-      }
-     },
-     "note": "Søndagens 3 t let — TdS-racepace, ingen kvalitet."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-29",
-   "entries": [
-    {
-     "workout": {
-      "name": "Styrke A · Functional 4 · 2 runder",
-      "type": "WeightTraining",
-      "moving_time": 1500,
-      "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-a-2r",
-     "note": "Styrke A."
+      ]
     },
     {
-     "libraryId": "z2_aabnere_60",
-     "workout": {
-      "name": "FaF 1 Z2 - Aktivering 60",
-      "type": "Ride",
-      "moving_time": 3600,
-      "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 20m 62% FTP\n\n4x \n- Aktivering 95+ rpm 2m 85% FTP @ 95 rpm\n- Let 3m 48% FTP\n\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.\n\nBenene skal føles lette bagefter — ellers var det for hårdt. Ikke et træningspas.",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2027-02-24",
+      "entries": [
         {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "power": {
-          "start": 62,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 1200,
-         "text": "Zone 2 62% FTP"
-        },
-        {
-         "reps": 4,
-         "text": "4x",
-         "steps": [
-          {
-           "power": {
-            "start": 85,
-            "end": 85,
-            "units": "%ftp"
-           },
-           "duration": 120,
-           "text": "Aktivering 95+ rpm 85% FTP",
-           "cadence": {
-            "start": 95,
-            "end": 95,
-            "units": "rpm"
-           }
+          "workout": {
+            "name": "Løb Z2 45 min",
+            "type": "Run",
+            "moving_time": 2700,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1800
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
           },
-          {
-           "power": {
-            "start": 48,
-            "end": 48,
-            "units": "%ftp"
-           },
-           "duration": 180,
-           "text": "Let 48% FTP"
-          }
-         ]
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 62,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "cooldown": true,
-         "text": "Cool-down"
+          "note": "Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
         }
-       ]
-      }
-     },
-     "note": "Aktivering efter aflastningsugen."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-30",
-   "entries": [
-    {
-     "libraryId": "tae_2x20",
-     "workout": {
-      "name": "FaF 4 Tær - 2 x 20",
-      "type": "Ride",
-      "moving_time": 4740,
-      "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 100% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- BLOK 1 20m 95% FTP\n- Pause 10m 55% FTP\n- BLOK 2 20m 95% FTP\n- Cool-down 8m ramp 60-40% FTP\n\nFORMÅL: Klassikeren. Kan du køre den uden at falde fra hinanden, er dit FTP sat for lavt.",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 70,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "reps": 3,
-         "text": "3x",
-         "steps": [
-          {
-           "power": {
-            "start": 100,
-            "end": 100,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Aktivering 100% FTP"
-          },
-          {
-           "power": {
-            "start": 55,
-            "end": 55,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Pause 55% FTP"
-          }
-         ]
-        },
-        {
-         "power": {
-          "start": 62,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Let 62% FTP"
-        },
-        {
-         "power": {
-          "start": 95,
-          "end": 95,
-          "units": "%ftp"
-         },
-         "duration": 1200,
-         "text": "BLOK 1 95% FTP"
-        },
-        {
-         "power": {
-          "start": 55,
-          "end": 55,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "text": "Pause 55% FTP"
-        },
-        {
-         "power": {
-          "start": 95,
-          "end": 95,
-          "units": "%ftp"
-         },
-         "duration": 1200,
-         "text": "BLOK 2 95% FTP"
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 60,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 480,
-         "cooldown": true,
-         "text": "Cool-down"
-        }
-       ]
-      }
-     },
-     "note": "Ugens første hårde: tærskel 2×20 på nye zoner fra testen 26/3."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-03-31",
-   "entries": [
-    {
-     "workout": {
-      "name": "Løb Z2 45 min",
-      "type": "Run",
-      "moving_time": 2700,
-      "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-      "workout_doc": {
-       "steps": [
-        {
-         "text": "Varm-op 1 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 2 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 180
-        },
-        {
-         "text": "Varm-op 3 5:33-5:50/km",
-         "pace": {
-          "start": 73,
-          "end": 77,
-          "units": "%pace"
-         },
-         "duration": 240
-        },
-        {
-         "text": "Base 4:51-5:28/km",
-         "pace": {
-          "start": 78,
-          "end": 88,
-          "units": "%pace"
-         },
-         "duration": 1800
-        },
-        {
-         "text": "Cool 1 5:51-6:11/km",
-         "pace": {
-          "start": 69,
-          "end": 73,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 2 6:28-6:52/km",
-         "pace": {
-          "start": 62,
-          "end": 66,
-          "units": "%pace"
-         },
-         "duration": 120
-        },
-        {
-         "text": "Cool 3 7:07-7:37/km",
-         "pace": {
-          "start": 56,
-          "end": 60,
-          "units": "%pace"
-         },
-         "duration": 60
-        }
-       ]
-      }
-     },
-     "note": "Ugens løb. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
+      ]
     },
     {
-     "workout": {
-      "name": "Svøm 1500m let teknisk",
-      "type": "Swim",
-      "moving_time": 2700,
-      "description": "- 400m varm-op Z1 8m freeride\n\n5x\n- 100m teknik Z1-Z2 2m freeride\n\n- 300m cool 6m freeride",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2027-03-02",
+      "entries": [
         {
-         "text": "400m varm-op Z1",
-         "duration": 480
-        },
-        {
-         "reps": 5,
-         "text": "5x",
-         "steps": [
-          {
-           "text": "100m teknik Z1-Z2",
-           "duration": 120
-          }
-         ]
-        },
-        {
-         "text": "300m cool",
-         "duration": 360
-        }
-       ]
-      }
-     },
-     "note": "Svøm teknik — én cue."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-04-01",
-   "entries": [
-    {
-     "workout": null,
-     "note": "Fri. Ben til VO2 i morgen."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-04-02",
-   "entries": [
-    {
-     "libraryId": "vo2_10x1",
-     "workout": {
-      "name": "FaF 5 VO2 - 10 x 1",
-      "type": "Ride",
-      "moving_time": 3180,
-      "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 90% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 60% FTP\n\n10x 10 x 1 min @ 125% — de første tre føles for lette\n- 1 min 1m 125% FTP\n- Pause 1m 50% FTP\n\n- Ud 5m 55% FTP\n- Cool-down 7m ramp 60-40% FTP\n\nFORMÅL: Kort og brutalt. 55 minutter i alt — passer efter en lang arbejdsdag.",
-      "workout_doc": {
-       "steps": [
-        {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 70,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "reps": 3,
-         "text": "3x",
-         "steps": [
-          {
-           "power": {
-            "start": 90,
-            "end": 90,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Aktivering 90% FTP"
+          "workout": {
+            "name": "Løb VO2 taper 4×3 Z4",
+            "type": "Run",
+            "moving_time": 3300,
+            "description": "- Varm-op 1 5m 6:28-6:52/km Pace\n- Varm-op 2 5m 5:51-6:11/km Pace\n- Varm-op 3 5m 5:33-5:50/km Pace\n\n4x\n- Interval 3m 4:09-4:21/km Pace\n- Pause 3m 5:51-6:11/km Pace\n\n- Cool 1 4m 5:51-6:11/km Pace\n- Cool 2 4m 6:28-6:52/km Pace\n- Cool 3 2m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 300
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 300
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 300
+                },
+                {
+                  "reps": 4,
+                  "text": "4x",
+                  "steps": [
+                    {
+                      "text": "Interval 4:09-4:21/km",
+                      "pace": {
+                        "start": 98,
+                        "end": 103,
+                        "units": "%pace"
+                      },
+                      "duration": 180
+                    },
+                    {
+                      "text": "Pause 5:51-6:11/km",
+                      "pace": {
+                        "start": 69,
+                        "end": 73,
+                        "units": "%pace"
+                      },
+                      "duration": 180
+                    }
+                  ]
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                }
+              ]
+            }
           },
-          {
-           "power": {
-            "start": 55,
-            "end": 55,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Pause 55% FTP"
-          }
-         ]
-        },
-        {
-         "power": {
-          "start": 60,
-          "end": 60,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Let 60% FTP"
-        },
-        {
-         "reps": 10,
-         "text": "10 x 1 min @ 125% — de første tre føles for lette",
-         "steps": [
-          {
-           "power": {
-            "start": 125,
-            "end": 125,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "1 min 125% FTP"
-          },
-          {
-           "power": {
-            "start": 50,
-            "end": 50,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Pause 50% FTP"
-          }
-         ]
-        },
-        {
-         "power": {
-          "start": 55,
-          "end": 55,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Ud 55% FTP"
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 60,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 420,
-         "cooldown": true,
-         "text": "Cool-down"
+          "note": "Åbnere i løbsugen: holder TSB nede i +5 til +15. Uden dem er du for frisk på løbsdagen. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
         }
-       ]
-      }
-     },
-     "note": "VO2 som vedligehold, ikke udvikling. 72 t efter tærskelpasset."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-04-03",
-   "entries": [
+      ]
+    },
     {
-     "workout": {
-      "name": "Styrke B · Functional 4 · 2 runder",
-      "type": "WeightTraining",
-      "moving_time": 1500,
-      "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
-     },
-     "templateId": "styrke-fs4-b-2r",
-     "note": "Styrke B."
-    }
-   ]
-  },
-  {
-   "action": "set_day",
-   "date": "2027-04-04",
-   "entries": [
-    {
-     "libraryId": "bjerg_tds_2x45",
-     "workout": {
-      "name": "FaF 6 Bjerg - TdS 2 x 45 træning",
-      "type": "Ride",
-      "moving_time": 8040,
-      "description": "- Varm-op 15m ramp 45-68% FTP\n\n2x \n- Aktivering 1m 95% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- STIGNING 1 45m 80% FTP @ 74 rpm\n- Nedkørsel 10m 55% FTP @ 95 rpm\n- STIGNING 2 45m 80% FTP @ 74 rpm\n- Cool-down 10m ramp 60-40% FTP\n\nFORMÅL: To stigninger af 45 minutter på 80%. Dette er et TRÆNINGSPAS, ikke en racesimulering — 80% kan ikke holdes i 13 timer af nogen.",
-      "workout_doc": {
-       "steps": [
+      "action": "set_day",
+      "date": "2027-03-05",
+      "entries": [
         {
-         "ramp": true,
-         "power": {
-          "start": 45,
-          "end": 68,
-          "units": "%ftp"
-         },
-         "duration": 900,
-         "warmup": true,
-         "text": "Varm-op"
-        },
-        {
-         "reps": 2,
-         "text": "2x",
-         "steps": [
-          {
-           "power": {
-            "start": 95,
-            "end": 95,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Aktivering 95% FTP"
+          "workout": {
+            "name": "Shakeout løb + strides",
+            "type": "Run",
+            "moving_time": 1200,
+            "description": "- Varm-op 1 2m 7:07-7:37/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Let løb 7m 5:33-5:50/km Pace\n\n4x\n- Stride 20 sek 1m freeride\n- Jog 40 sek 1m freeride\n\n- Cool 4m 6:28-6:52/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Let løb 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 420
+                },
+                {
+                  "reps": 4,
+                  "text": "4x",
+                  "steps": [
+                    {
+                      "text": "Stride 20 sek",
+                      "duration": 60
+                    },
+                    {
+                      "text": "Jog 40 sek",
+                      "duration": 60
+                    }
+                  ]
+                },
+                {
+                  "text": "Cool 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                }
+              ]
+            }
           },
-          {
-           "power": {
-            "start": 55,
-            "end": 55,
-            "units": "%ftp"
-           },
-           "duration": 60,
-           "text": "Pause 55% FTP"
-          }
-         ]
-        },
-        {
-         "power": {
-          "start": 62,
-          "end": 62,
-          "units": "%ftp"
-         },
-         "duration": 300,
-         "text": "Let 62% FTP"
-        },
-        {
-         "power": {
-          "start": 80,
-          "end": 80,
-          "units": "%ftp"
-         },
-         "duration": 2700,
-         "text": "STIGNING 1 80% FTP",
-         "cadence": {
-          "start": 74,
-          "end": 74,
-          "units": "rpm"
-         }
-        },
-        {
-         "power": {
-          "start": 55,
-          "end": 55,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "text": "Nedkørsel 55% FTP",
-         "cadence": {
-          "start": 95,
-          "end": 95,
-          "units": "rpm"
-         }
-        },
-        {
-         "power": {
-          "start": 80,
-          "end": 80,
-          "units": "%ftp"
-         },
-         "duration": 2700,
-         "text": "STIGNING 2 80% FTP",
-         "cadence": {
-          "start": 74,
-          "end": 74,
-          "units": "rpm"
-         }
-        },
-        {
-         "ramp": true,
-         "power": {
-          "start": 60,
-          "end": 40,
-          "units": "%ftp"
-         },
-         "duration": 600,
-         "cooldown": true,
-         "text": "Cool-down"
+          "note": "Shakeout med strides. Intet mere. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
         }
-       ]
-      }
-     },
-     "note": "Ugens nøglepas: 2×45 bjergtempo. Biblioteket har ikke et 4,5 t pas med 2×45 — dette er det nærmeste."
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-08",
+      "entries": [
+        {
+          "workout": null,
+          "note": "Fri efter Hegnet Half. Gå en tur hvis benene vil."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-09",
+      "entries": [
+        {
+          "workout": {
+            "name": "Styrke A · Functional 4 · 2 runder",
+            "type": "WeightTraining",
+            "moving_time": 1500,
+            "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-a-2r",
+          "note": "Styrke A — 2 runder resten af foråret."
+        },
+        {
+          "libraryId": "z2_rolig_60",
+          "workout": {
+            "name": "FaF 1 Z2 - Rolig 60",
+            "type": "Ride",
+            "moving_time": 3600,
+            "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 40m 64% FTP\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Restitutionsuger. Ren zone 2 i 60 min uden aktiveringer. Bygget 13/11-2026 til uge 47, hvor kroppen mangler restitution.\n\nSkal føles let. Stop eller kør kortere, hvis pulsen er 10 slag højere end normalt ved samme watt.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "power": {
+                    "start": 64,
+                    "end": 64,
+                    "units": "%ftp"
+                  },
+                  "duration": 2400,
+                  "text": "Zone 2 64% FTP"
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 62,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Første pas efter løbet. Kun Z1-2, mærk efter."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-10",
+      "entries": [
+        {
+          "workout": {
+            "name": "Løb Z2 40 min",
+            "type": "Run",
+            "moving_time": 2400,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 2m 5:33-5:50/km Pace\n- Base 27m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1620
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
+          },
+          "note": "Ugens løb, let. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-11",
+      "entries": [
+        {
+          "libraryId": "ss_3x15",
+          "workout": {
+            "name": "FaF 3 SS - 3 x 15",
+            "type": "Ride",
+            "moving_time": 5040,
+            "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 95% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- BLOK 1 15m 89% FTP\n- Pause 5m 55% FTP\n- BLOK 2 15m 89% FTP\n- Pause 5m 55% FTP\n- BLOK 3 15m 90% FTP\n- Cool-down 8m ramp 60-40% FTP\n\nFORMÅL: Sweet spot som volumenværktøj — ikke som rygrad. Evidensen er svagere end populariteten: restitutionsprisen nærmer sig tærskelarbejdets uden stimulussen.\n\nKun ét sweet spot-pas i biblioteket, med vilje. Laktat i 3-6 mmol hæmmer CPT1/CPT2 og modarbejder fedtoxidationen Ultrafondo lever af.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "reps": 3,
+                  "text": "3x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 95,
+                        "end": 95,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Aktivering 95% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 55,
+                        "end": 55,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 55% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 62,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Let 62% FTP"
+                },
+                {
+                  "power": {
+                    "start": 89,
+                    "end": 89,
+                    "units": "%ftp"
+                  },
+                  "duration": 900,
+                  "text": "BLOK 1 89% FTP"
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Pause 55% FTP"
+                },
+                {
+                  "power": {
+                    "start": 89,
+                    "end": 89,
+                    "units": "%ftp"
+                  },
+                  "duration": 900,
+                  "text": "BLOK 2 89% FTP"
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Pause 55% FTP"
+                },
+                {
+                  "power": {
+                    "start": 90,
+                    "end": 90,
+                    "units": "%ftp"
+                  },
+                  "duration": 900,
+                  "text": "BLOK 3 90% FTP"
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 60,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 480,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Ugens eneste kvalitet. Moderat — lejren skal mødes frisk."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-12",
+      "entries": [
+        {
+          "workout": {
+            "name": "Svøm 1500m let teknisk",
+            "type": "Swim",
+            "moving_time": 2700,
+            "description": "- 400m varm-op Z1 8m freeride\n\n5x\n- 100m teknik Z1-Z2 2m freeride\n\n- 300m cool 6m freeride",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "400m varm-op Z1",
+                  "duration": 480
+                },
+                {
+                  "reps": 5,
+                  "text": "5x",
+                  "steps": [
+                    {
+                      "text": "100m teknik Z1-Z2",
+                      "duration": 120
+                    }
+                  ]
+                },
+                {
+                  "text": "300m cool",
+                  "duration": 360
+                }
+              ]
+            }
+          },
+          "note": "Svøm teknik — én cue (catch → hoved → hofte)."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-13",
+      "entries": [
+        {
+          "workout": {
+            "name": "Styrke B · Functional 4 · 2 runder",
+            "type": "WeightTraining",
+            "moving_time": 1500,
+            "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-b-2r",
+          "note": "Styrke B før rejsedagen."
+        },
+        {
+          "libraryId": "z2_grundtur_80",
+          "workout": {
+            "name": "FaF 1 Z2 - Grundtur 80",
+            "type": "Ride",
+            "moving_time": 4800,
+            "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "power": {
+                    "start": 66,
+                    "end": 66,
+                    "units": "%ftp"
+                  },
+                  "duration": 1500,
+                  "text": "Zone 2 66% FTP"
+                },
+                {
+                  "power": {
+                    "start": 70,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Kadence 100 70% FTP",
+                  "cadence": {
+                    "start": 100,
+                    "end": 100,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 66,
+                    "end": 66,
+                    "units": "%ftp"
+                  },
+                  "duration": 1500,
+                  "text": "Zone 2 66% FTP"
+                },
+                {
+                  "power": {
+                    "start": 70,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Kadence 100 70% FTP",
+                  "cadence": {
+                    "start": 100,
+                    "end": 100,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 62,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Lørdagens Z2. 80 min er bibliotekets nærmeste til ugens 90."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-14",
+      "entries": [
+        {
+          "workout": null,
+          "note": "Rejsedag til Mallorca. Ingen træning — lejren starter i morgen."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-15",
+      "entries": [
+        {
+          "workout": {
+            "name": "Cykel Z2 180 min Mallorca",
+            "type": "Ride",
+            "moving_time": 10800,
+            "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 165m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "text": "Aerob base 56-76% FTP",
+                  "power": {
+                    "start": 56,
+                    "end": 76,
+                    "units": "%ftp"
+                  },
+                  "duration": 9900
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 68,
+                    "end": 45,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "cooldown": true
+                }
+              ]
+            }
+          },
+          "note": "Lejr dag 1: Z1-2, fladt. Ingen stigninger på tid."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-16",
+      "entries": [
+        {
+          "workout": {
+            "name": "Cykel Sa Calobra tempo-benchmark",
+            "type": "Ride",
+            "moving_time": 9000,
+            "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 135m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "text": "Aerob base 56-76% FTP",
+                  "power": {
+                    "start": 56,
+                    "end": 76,
+                    "units": "%ftp"
+                  },
+                  "duration": 8100
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 68,
+                    "end": 45,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "cooldown": true
+                }
+              ]
+            }
+          },
+          "note": "Ugens eneste hårde pas, på friske ben. Sa Calobra som tempo-benchmark — ikke PR-forsøg. Resten af turen Z2."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-17",
+      "entries": [
+        {
+          "workout": {
+            "name": "Styrke A · Functional 4 · 2 runder",
+            "type": "WeightTraining",
+            "moving_time": 1500,
+            "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-a-2r",
+          "note": "Styrke A på lejren. Hotellets udstyr eller kropsvægt."
+        },
+        {
+          "workout": {
+            "name": "Cykel Z2 150 min Mallorca",
+            "type": "Ride",
+            "moving_time": 9000,
+            "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 135m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "text": "Aerob base 56-76% FTP",
+                  "power": {
+                    "start": 56,
+                    "end": 76,
+                    "units": "%ftp"
+                  },
+                  "duration": 8100
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 68,
+                    "end": 45,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "cooldown": true
+                }
+              ]
+            }
+          },
+          "note": "Let dag efter benchmarken. Kun Z1-2."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-18",
+      "entries": [
+        {
+          "workout": {
+            "name": "Cykel Z2 240 min Mallorca",
+            "type": "Ride",
+            "moving_time": 14400,
+            "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 225m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "text": "Aerob base 56-76% FTP",
+                  "power": {
+                    "start": 56,
+                    "end": 76,
+                    "units": "%ftp"
+                  },
+                  "duration": 13500
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 68,
+                    "end": 45,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "cooldown": true
+                }
+              ]
+            }
+          },
+          "note": "Lang Z2 i bjergene. Varighed er målet, ikke watt."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-19",
+      "entries": [
+        {
+          "workout": {
+            "name": "Styrke B · Functional 4 · 2 runder",
+            "type": "WeightTraining",
+            "moving_time": 1500,
+            "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-b-2r",
+          "note": "Styrke B — lagt fredag, så lørdagens 4,5 t er på friske ben."
+        },
+        {
+          "workout": {
+            "name": "Cykel Z2 120 min Mallorca",
+            "type": "Ride",
+            "moving_time": 7200,
+            "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 105m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "text": "Aerob base 56-76% FTP",
+                  "power": {
+                    "start": 56,
+                    "end": 76,
+                    "units": "%ftp"
+                  },
+                  "duration": 6300
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 68,
+                    "end": 45,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "cooldown": true
+                }
+              ]
+            }
+          },
+          "note": "Kort og let. Ben til i morgen."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-20",
+      "entries": [
+        {
+          "workout": {
+            "name": "Cykel Z2 270 min Mallorca",
+            "type": "Ride",
+            "moving_time": 16200,
+            "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 255m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "text": "Aerob base 56-76% FTP",
+                  "power": {
+                    "start": 56,
+                    "end": 76,
+                    "units": "%ftp"
+                  },
+                  "duration": 15300
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 68,
+                    "end": 45,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "cooldown": true
+                }
+              ]
+            }
+          },
+          "note": "Lejrens længste. 4,5 t Z2 — spis fra time ét."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-21",
+      "entries": [
+        {
+          "workout": null,
+          "note": "Hjemrejse fra Mallorca lejr #1. Fri."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-22",
+      "entries": [
+        {
+          "workout": null,
+          "note": "Fri. Første af 3-5 dages aktiv restitution efter lejren."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-23",
+      "entries": [
+        {
+          "workout": {
+            "name": "Styrke A · Functional 4 · 2 runder",
+            "type": "WeightTraining",
+            "moving_time": 1500,
+            "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-a-2r",
+          "note": "Styrke A. Ingen cykel i dag."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-24",
+      "entries": [
+        {
+          "libraryId": "z2_rolig_60",
+          "workout": {
+            "name": "FaF 1 Z2 - Rolig 60",
+            "type": "Ride",
+            "moving_time": 3600,
+            "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 40m 64% FTP\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Restitutionsuger. Ren zone 2 i 60 min uden aktiveringer. Bygget 13/11-2026 til uge 47, hvor kroppen mangler restitution.\n\nSkal føles let. Stop eller kør kortere, hvis pulsen er 10 slag højere end normalt ved samme watt.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "power": {
+                    "start": 64,
+                    "end": 64,
+                    "units": "%ftp"
+                  },
+                  "duration": 2400,
+                  "text": "Zone 2 64% FTP"
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 62,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Rolig åbner. Stadig restitution."
+        },
+        {
+          "workout": {
+            "name": "Svøm 1500m let teknisk",
+            "type": "Swim",
+            "moving_time": 2700,
+            "description": "- 400m varm-op Z1 8m freeride\n\n5x\n- 100m teknik Z1-Z2 2m freeride\n\n- 300m cool 6m freeride",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "400m varm-op Z1",
+                  "duration": 480
+                },
+                {
+                  "reps": 5,
+                  "text": "5x",
+                  "steps": [
+                    {
+                      "text": "100m teknik Z1-Z2",
+                      "duration": 120
+                    }
+                  ]
+                },
+                {
+                  "text": "300m cool",
+                  "duration": 360
+                }
+              ]
+            }
+          },
+          "note": "Svøm teknik — én cue."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-25",
+      "entries": [
+        {
+          "workout": {
+            "name": "Løb Z2 40 min",
+            "type": "Run",
+            "moving_time": 2400,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 2m 5:33-5:50/km Pace\n- Base 27m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1620
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
+          },
+          "note": "Let løb dagen før FTP-testen. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-27",
+      "entries": [
+        {
+          "workout": {
+            "name": "Styrke B · Functional 4 · 2 runder",
+            "type": "WeightTraining",
+            "moving_time": 1500,
+            "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-b-2r",
+          "note": "Styrke B. Fri på cyklen efter gårsdagens test."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-28",
+      "entries": [
+        {
+          "libraryId": "bjerg_tds_racepace",
+          "workout": {
+            "name": "FaF 6 Bjerg - TdS racepace 3 x 50",
+            "type": "Ride",
+            "moving_time": 11100,
+            "description": "- Varm-op 15m ramp 45-62% FTP\n- BLOK 1 50m 67% FTP @ 74 rpm\n- Depot 10m 55% FTP\n- BLOK 2 50m 67% FTP @ 74 rpm\n- Depot 10m 55% FTP\n- BLOK 3 40m 68% FTP @ 74 rpm\n- Cool-down 10m ramp 58-40% FTP\n\nFORMÅL: Det faktiske Ultrafondo-tempo: 66-68% FTP i tre lange blokke. Formålet er pacing-disciplin, ikke belastning. Du skal lære hvor lavt det føles.\n\n⚠ IKKE ERG-MODE — du styrer selv effekten.\n\nIKKE ERG — hele pointen er at DU styrer watt. Ti års race-evalueringer siger du kører 20 W under target når det gælder; her øver du det modsatte problem: at blive på et lavt tal når benene vil mere.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 900,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "power": {
+                    "start": 67,
+                    "end": 67,
+                    "units": "%ftp"
+                  },
+                  "duration": 3000,
+                  "text": "BLOK 1 67% FTP",
+                  "cadence": {
+                    "start": 74,
+                    "end": 74,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "text": "Depot 55% FTP"
+                },
+                {
+                  "power": {
+                    "start": 67,
+                    "end": 67,
+                    "units": "%ftp"
+                  },
+                  "duration": 3000,
+                  "text": "BLOK 2 67% FTP",
+                  "cadence": {
+                    "start": 74,
+                    "end": 74,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "text": "Depot 55% FTP"
+                },
+                {
+                  "power": {
+                    "start": 68,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 2400,
+                  "text": "BLOK 3 68% FTP",
+                  "cadence": {
+                    "start": 74,
+                    "end": 74,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 58,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Søndagens 3 t let — TdS-racepace, ingen kvalitet."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-29",
+      "entries": [
+        {
+          "workout": {
+            "name": "Styrke A · Functional 4 · 2 runder",
+            "type": "WeightTraining",
+            "moving_time": 1500,
+            "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-a-2r",
+          "note": "Styrke A."
+        },
+        {
+          "libraryId": "z2_aabnere_60",
+          "workout": {
+            "name": "FaF 1 Z2 - Aktivering 60",
+            "type": "Ride",
+            "moving_time": 3600,
+            "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 20m 62% FTP\n\n4x \n- Aktivering 95+ rpm 2m 85% FTP @ 95 rpm\n- Let 3m 48% FTP\n\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.\n\nBenene skal føles lette bagefter — ellers var det for hårdt. Ikke et træningspas.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "power": {
+                    "start": 62,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 1200,
+                  "text": "Zone 2 62% FTP"
+                },
+                {
+                  "reps": 4,
+                  "text": "4x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 85,
+                        "end": 85,
+                        "units": "%ftp"
+                      },
+                      "duration": 120,
+                      "text": "Aktivering 95+ rpm 85% FTP",
+                      "cadence": {
+                        "start": 95,
+                        "end": 95,
+                        "units": "rpm"
+                      }
+                    },
+                    {
+                      "power": {
+                        "start": 48,
+                        "end": 48,
+                        "units": "%ftp"
+                      },
+                      "duration": 180,
+                      "text": "Let 48% FTP"
+                    }
+                  ]
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 62,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Aktivering efter aflastningsugen."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-30",
+      "entries": [
+        {
+          "libraryId": "tae_2x20",
+          "workout": {
+            "name": "FaF 4 Tær - 2 x 20",
+            "type": "Ride",
+            "moving_time": 4740,
+            "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 100% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- BLOK 1 20m 95% FTP\n- Pause 10m 55% FTP\n- BLOK 2 20m 95% FTP\n- Cool-down 8m ramp 60-40% FTP\n\nFORMÅL: Klassikeren. Kan du køre den uden at falde fra hinanden, er dit FTP sat for lavt.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "reps": 3,
+                  "text": "3x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 100,
+                        "end": 100,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Aktivering 100% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 55,
+                        "end": 55,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 55% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 62,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Let 62% FTP"
+                },
+                {
+                  "power": {
+                    "start": 95,
+                    "end": 95,
+                    "units": "%ftp"
+                  },
+                  "duration": 1200,
+                  "text": "BLOK 1 95% FTP"
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "text": "Pause 55% FTP"
+                },
+                {
+                  "power": {
+                    "start": 95,
+                    "end": 95,
+                    "units": "%ftp"
+                  },
+                  "duration": 1200,
+                  "text": "BLOK 2 95% FTP"
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 60,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 480,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Ugens første hårde: tærskel 2×20 på nye zoner fra testen 26/3."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-03-31",
+      "entries": [
+        {
+          "workout": {
+            "name": "Løb Z2 45 min",
+            "type": "Run",
+            "moving_time": 2700,
+            "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "Varm-op 1 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 2 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 180
+                },
+                {
+                  "text": "Varm-op 3 5:33-5:50/km",
+                  "pace": {
+                    "start": 73,
+                    "end": 77,
+                    "units": "%pace"
+                  },
+                  "duration": 240
+                },
+                {
+                  "text": "Base 4:51-5:28/km",
+                  "pace": {
+                    "start": 78,
+                    "end": 88,
+                    "units": "%pace"
+                  },
+                  "duration": 1800
+                },
+                {
+                  "text": "Cool 1 5:51-6:11/km",
+                  "pace": {
+                    "start": 69,
+                    "end": 73,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 2 6:28-6:52/km",
+                  "pace": {
+                    "start": 62,
+                    "end": 66,
+                    "units": "%pace"
+                  },
+                  "duration": 120
+                },
+                {
+                  "text": "Cool 3 7:07-7:37/km",
+                  "pace": {
+                    "start": 56,
+                    "end": 60,
+                    "units": "%pace"
+                  },
+                  "duration": 60
+                }
+              ]
+            }
+          },
+          "note": "Ugens løb. Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
+        },
+        {
+          "workout": {
+            "name": "Svøm 1500m let teknisk",
+            "type": "Swim",
+            "moving_time": 2700,
+            "description": "- 400m varm-op Z1 8m freeride\n\n5x\n- 100m teknik Z1-Z2 2m freeride\n\n- 300m cool 6m freeride",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "400m varm-op Z1",
+                  "duration": 480
+                },
+                {
+                  "reps": 5,
+                  "text": "5x",
+                  "steps": [
+                    {
+                      "text": "100m teknik Z1-Z2",
+                      "duration": 120
+                    }
+                  ]
+                },
+                {
+                  "text": "300m cool",
+                  "duration": 360
+                }
+              ]
+            }
+          },
+          "note": "Svøm teknik — én cue."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-04-01",
+      "entries": [
+        {
+          "workout": null,
+          "note": "Fri. Ben til VO2 i morgen."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-04-02",
+      "entries": [
+        {
+          "libraryId": "vo2_10x1",
+          "workout": {
+            "name": "FaF 5 VO2 - 10 x 1",
+            "type": "Ride",
+            "moving_time": 3180,
+            "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 90% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 60% FTP\n\n10x 10 x 1 min @ 125% — de første tre føles for lette\n- 1 min 1m 125% FTP\n- Pause 1m 50% FTP\n\n- Ud 5m 55% FTP\n- Cool-down 7m ramp 60-40% FTP\n\nFORMÅL: Kort og brutalt. 55 minutter i alt — passer efter en lang arbejdsdag.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "reps": 3,
+                  "text": "3x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 90,
+                        "end": 90,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Aktivering 90% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 55,
+                        "end": 55,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 55% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 60,
+                    "end": 60,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Let 60% FTP"
+                },
+                {
+                  "reps": 10,
+                  "text": "10 x 1 min @ 125% — de første tre føles for lette",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 125,
+                        "end": 125,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "1 min 125% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 50,
+                        "end": 50,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 50% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Ud 55% FTP"
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 60,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 420,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "VO2 som vedligehold, ikke udvikling. 72 t efter tærskelpasset."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-04-03",
+      "entries": [
+        {
+          "workout": {
+            "name": "Styrke B · Functional 4 · 2 runder",
+            "type": "WeightTraining",
+            "moving_time": 1500,
+            "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-b-2r",
+          "note": "Styrke B."
+        }
+      ]
+    },
+    {
+      "action": "set_day",
+      "date": "2027-04-04",
+      "entries": [
+        {
+          "libraryId": "bjerg_tds_2x45",
+          "workout": {
+            "name": "FaF 6 Bjerg - TdS 2 x 45 træning",
+            "type": "Ride",
+            "moving_time": 8040,
+            "description": "- Varm-op 15m ramp 45-68% FTP\n\n2x \n- Aktivering 1m 95% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- STIGNING 1 45m 80% FTP @ 74 rpm\n- Nedkørsel 10m 55% FTP @ 95 rpm\n- STIGNING 2 45m 80% FTP @ 74 rpm\n- Cool-down 10m ramp 60-40% FTP\n\nFORMÅL: To stigninger af 45 minutter på 80%. Dette er et TRÆNINGSPAS, ikke en racesimulering — 80% kan ikke holdes i 13 timer af nogen.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 900,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "reps": 2,
+                  "text": "2x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 95,
+                        "end": 95,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Aktivering 95% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 55,
+                        "end": 55,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 55% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 62,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Let 62% FTP"
+                },
+                {
+                  "power": {
+                    "start": 80,
+                    "end": 80,
+                    "units": "%ftp"
+                  },
+                  "duration": 2700,
+                  "text": "STIGNING 1 80% FTP",
+                  "cadence": {
+                    "start": 74,
+                    "end": 74,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "text": "Nedkørsel 55% FTP",
+                  "cadence": {
+                    "start": 95,
+                    "end": 95,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 80,
+                    "end": 80,
+                    "units": "%ftp"
+                  },
+                  "duration": 2700,
+                  "text": "STIGNING 2 80% FTP",
+                  "cadence": {
+                    "start": 74,
+                    "end": 74,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 60,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          },
+          "note": "Ugens nøglepas: 2×45 bjergtempo. Biblioteket har ikke et 4,5 t pas med 2×45 — dette er det nærmeste."
+        }
+      ]
     }
-   ]
+  ],
+  "decidedAt": "2026-12-16T08:20:40+00:00",
+  "result": {
+    "dates_changed": [
+      "2026-12-26",
+      "2027-01-01",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24",
+      "2027-03-02",
+      "2027-03-05",
+      "2027-03-08",
+      "2027-03-09",
+      "2027-03-10",
+      "2027-03-11",
+      "2027-03-12",
+      "2027-03-13",
+      "2027-03-14",
+      "2027-03-15",
+      "2027-03-16",
+      "2027-03-17",
+      "2027-03-18",
+      "2027-03-19",
+      "2027-03-20",
+      "2027-03-21",
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-27",
+      "2027-03-28",
+      "2027-03-29",
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02",
+      "2027-04-03",
+      "2027-04-04"
+    ],
+    "commit": "971fe7e3bddbc6fba2b115c94eb39e574740dfb8"
   }
- ]
 }
