@@ -1,17 +1,4 @@
 {
- "rtest-dublet-20261128T131718Z": {
-  "status": "reject",
-  "action": "apply_proposal",
-  "gate": {
-   "status": "reject",
-   "flags": [],
-   "msg": "Forslag '2026-11-28-hegnet-c-loeb' er allerede afgjort (accepted)"
-  },
-  "dates_changed": [],
-  "athlete": "kennet",
-  "request_ts": "2026-11-28T13:17:27+00:00",
-  "request_id": "rtest-dublet-20261128T131718Z"
- },
  "claude-2026-12-08-ons-fri-2": {
   "status": "ok",
   "gate": {
@@ -261,5 +248,58 @@
   "proposal_id": "2026-12-14-kalenderkonflikter",
   "proposal_commit": "fd7d684ad68ce61397a7b0492f9a520e2a578d76",
   "request_id": "chat-2026-12-14-konflikter"
+ },
+ "chat-2026-12-16-trinvis-marts": {
+  "status": "reject",
+  "gate": {
+   "status": "reject",
+   "flags": [
+    {
+     "week": 30,
+     "rule": "tsb_floor",
+     "level": "HARD",
+     "msg": "TSB -37.0 i uge 13 under gulv -30",
+     "historic": false
+    }
+   ],
+   "msg": "Afvist: TSB -37.0 i uge 13 under gulv -30"
+  },
+  "dates_changed": [
+   "2026-12-26",
+   "2027-01-01",
+   "2027-01-13",
+   "2027-01-20",
+   "2027-02-10",
+   "2027-02-17",
+   "2027-02-24",
+   "2027-03-02",
+   "2027-03-05",
+   "2027-03-08",
+   "2027-03-09",
+   "2027-03-10",
+   "2027-03-11",
+   "2027-03-12",
+   "2027-03-13",
+   "2027-03-14",
+   "2027-03-15",
+   "2027-03-16",
+   "2027-03-17",
+   "2027-03-18",
+   "2027-03-19",
+   "2027-03-20",
+   "2027-03-21",
+   "2027-03-22",
+   "2027-03-23",
+   "2027-03-24",
+   "2027-03-25",
+   "2027-03-27",
+   "2027-03-28",
+   "2027-03-29",
+   "2027-03-30",
+   "2027-03-31"
+  ],
+  "athlete": "kennet",
+  "request_ts": "2026-12-16T08:16:41+00:00",
+  "request_id": "chat-2026-12-16-trinvis-marts"
  }
 }
