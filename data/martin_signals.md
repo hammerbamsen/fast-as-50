@@ -399,3 +399,22 @@
 ### Planændring 14/12 11:42
 - **torsdag 2027-01-21** (uge 20, apply_proposal): FaF 6 Bjerg - TdS 2 x 45 træning (134 min) [langt] → Svøm 1500m let teknisk (45 min)
 - **fredag 2027-01-22** (uge 20, apply_proposal): Svøm 1500m let teknisk (45 min) → FaF 6 Bjerg - TdS 2 x 45 træning (134 min) [langt]
+
+### Planændring 16/12 10:20
+- **tirsdag 2027-03-09** (uge 27, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **torsdag 2027-03-11** (uge 27, apply_proposal): hviledag → FaF 3 SS - 3 x 15 (84 min)
+- **fredag 2027-03-12** (uge 27, apply_proposal): hviledag → Svøm 1500m let teknisk (45 min)
+- **lørdag 2027-03-13** (uge 27, apply_proposal): hviledag → Styrke B · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Grundtur 80 (80 min)
+- **mandag 2027-03-15** (uge 28, apply_proposal): hviledag → Cykel Z2 180 min Mallorca (180 min) [langt]
+- **tirsdag 2027-03-16** (uge 28, apply_proposal): hviledag → Cykel Sa Calobra tempo-benchmark (150 min) [hårdt, langt]
+- **onsdag 2027-03-17** (uge 28, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); Cykel Z2 150 min Mallorca (150 min) [langt]
+- **torsdag 2027-03-18** (uge 28, apply_proposal): hviledag → Cykel Z2 240 min Mallorca (240 min) [langt]
+- **fredag 2027-03-19** (uge 28, apply_proposal): hviledag → Styrke B · Functional 4 · 2 runder (25 min); Cykel Z2 120 min Mallorca (120 min) [langt]
+- **lørdag 2027-03-20** (uge 28, apply_proposal): hviledag → Cykel Z2 270 min Mallorca (270 min) [langt]
+- **onsdag 2027-03-24** (uge 29, apply_proposal): hviledag → FaF 1 Z2 - Rolig 60 (60 min); Svøm 1500m let teknisk (45 min)
+- **søndag 2027-03-28** (uge 29, apply_proposal): hviledag → FaF 6 Bjerg - TdS racepace 3 x 50 (185 min) [langt]
+- **mandag 2027-03-29** (uge 30, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Aktivering 60 (60 min)
+- **tirsdag 2027-03-30** (uge 30, apply_proposal): hviledag → FaF 4 Tær - 2 x 20 (79 min)
+- **onsdag 2027-03-31** (uge 30, apply_proposal): hviledag → Løb Z2 45 min (45 min); Svøm 1500m let teknisk (45 min)
+- **fredag 2027-04-02** (uge 30, apply_proposal): hviledag → FaF 5 VO2 - 10 x 1 (53 min) [hårdt]
+- **søndag 2027-04-04** (uge 30, apply_proposal): hviledag → FaF 6 Bjerg - TdS 2 x 45 træning (134 min) [langt]
