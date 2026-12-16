@@ -2,14 +2,14 @@
  "id": "2027-03-trinvis-loeb-og-marts",
  "createdAt": "2026-12-16T08:15:00Z",
  "createdBy": "claude-chat",
- "title": "Trinvis op-/nedtrapning på alle løbepas + plan 8.-31. marts 2027",
- "note": "To ting. (1) Løbepassene havde ét fast tempo i varm-op og cool-down (\">5:29/km\"). De får nu tre trin op og tre trin ned, svarende til 9,0 → 10,0 → 10,5 → 11,0 km/t på Technogym-båndet og retur. Trin, ikke ægte ramp: på båndet skiftes hastigheden i hånden, så et glidende mål kan ikke følges, og trin giver samme fysiologiske effekt med tre knaptryk. Alle bånd er udregnet af thresholdSec (256 s), ikke hårdkodet. (2) Marts 8.-31. bygges efter ugemetadataens eget formål: uge 27 nedtrapning før lejr, uge 28 Mallorca-volumenlejr 18,5 t med Sa Calobra-benchmark tir 16/3 som eneste hårde pas, uge 29 efterlejr-aflastning med FTP-test fre 26/3 (urørt) og 3 t let søndag, uge 30 åbner Build 1 med tærskel 2×20 tirsdag. Indendørs cykelpas kommer fra bike_library via libraryId; Mallorca-turene er udendørs Z2 uden libraryId.",
+ "title": "Trinvis op-/nedtrapning på alle løbepas + plan 8/3-4/4 2027",
+ "note": "To ting. (1) Løbepassene havde ét fast tempo i varm-op og cool-down (\">5:29/km\"). De får nu tre trin op og tre trin ned, svarende til 9,0 → 10,0 → 10,5 → 11,0 km/t på Technogym-båndet og retur. Trin, ikke ægte ramp: på båndet skiftes hastigheden i hånden, så et glidende mål kan ikke følges, og trin giver samme fysiologiske effekt med tre knaptryk. Alle bånd er udregnet af thresholdSec (256 s), ikke hårdkodet. (2) Marts 8.-31. bygges efter ugemetadataens eget formål: uge 27 nedtrapning før lejr, uge 28 Mallorca-volumenlejr 18,5 t med Sa Calobra-benchmark tir 16/3 som eneste hårde pas, uge 29 efterlejr-aflastning med FTP-test fre 26/3 (urørt) og 3 t let søndag, uge 30 (29/3-4/4) åbner Build 1 med tærskel 2×20 tirsdag og 2×45 bjergtempo søndag. Ugen bygges helt til 4/4, fordi project_fitness fordeler ugens tssTarget jævnt på de dage der HAR et pas: en halv uge gav 520/3 = 173 TSS pr. dag og ramte TSB-gulvet (HARD, -37 mod -30). Indendørs cykelpas kommer fra bike_library via libraryId; Mallorca-turene er udendørs Z2 uden libraryId.",
  "summary": [
   "9 løbepas 26/12-5/3: tre trin op (9,0 → 10,0 → 10,5 km/t) og tre trin ned, varighed uændret",
   "uge 27 (8.-14/3): fri man, rolig 60 tir, løb 40 ons, SS 3×15 tor, svøm fre, grundtur 80 lør, rejsedag søn",
   "uge 28 (15.-21/3): Mallorca 180/Sa Calobra/150/240/120/270 min = 18,5 t, ét hårdt pas",
   "uge 29 (22.-28/3): R&R man-ons, let løb tor, FTP-test fre 26/3 urørt, 3 t let søn",
-  "uge 30 (29.-31/3): aktivering man, tærskel 2×20 tir, løb + svøm ons",
+  "uge 30 (29/3-4/4): aktivering man, tærskel 2×20 tir, løb + svøm ons, VO2 10×1 fre, 2×45 bjergtempo søn",
   "Styrke 2×/uge hele vejen; svøm 1×/uge undtagen på lejren"
  ],
  "status": "pending",
@@ -2134,6 +2134,257 @@
       }
      },
      "note": "Svøm teknik — én cue."
+    }
+   ]
+  },
+  {
+   "action": "set_day",
+   "date": "2027-04-01",
+   "entries": [
+    {
+     "workout": null,
+     "note": "Fri. Ben til VO2 i morgen."
+    }
+   ]
+  },
+  {
+   "action": "set_day",
+   "date": "2027-04-02",
+   "entries": [
+    {
+     "libraryId": "vo2_10x1",
+     "workout": {
+      "name": "FaF 5 VO2 - 10 x 1",
+      "type": "Ride",
+      "moving_time": 3180,
+      "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 90% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 60% FTP\n\n10x 10 x 1 min @ 125% — de første tre føles for lette\n- 1 min 1m 125% FTP\n- Pause 1m 50% FTP\n\n- Ud 5m 55% FTP\n- Cool-down 7m ramp 60-40% FTP\n\nFORMÅL: Kort og brutalt. 55 minutter i alt — passer efter en lang arbejdsdag.",
+      "workout_doc": {
+       "steps": [
+        {
+         "ramp": true,
+         "power": {
+          "start": 45,
+          "end": 70,
+          "units": "%ftp"
+         },
+         "duration": 600,
+         "warmup": true,
+         "text": "Varm-op"
+        },
+        {
+         "reps": 3,
+         "text": "3x",
+         "steps": [
+          {
+           "power": {
+            "start": 90,
+            "end": 90,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "Aktivering 90% FTP"
+          },
+          {
+           "power": {
+            "start": 55,
+            "end": 55,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "Pause 55% FTP"
+          }
+         ]
+        },
+        {
+         "power": {
+          "start": 60,
+          "end": 60,
+          "units": "%ftp"
+         },
+         "duration": 300,
+         "text": "Let 60% FTP"
+        },
+        {
+         "reps": 10,
+         "text": "10 x 1 min @ 125% — de første tre føles for lette",
+         "steps": [
+          {
+           "power": {
+            "start": 125,
+            "end": 125,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "1 min 125% FTP"
+          },
+          {
+           "power": {
+            "start": 50,
+            "end": 50,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "Pause 50% FTP"
+          }
+         ]
+        },
+        {
+         "power": {
+          "start": 55,
+          "end": 55,
+          "units": "%ftp"
+         },
+         "duration": 300,
+         "text": "Ud 55% FTP"
+        },
+        {
+         "ramp": true,
+         "power": {
+          "start": 60,
+          "end": 40,
+          "units": "%ftp"
+         },
+         "duration": 420,
+         "cooldown": true,
+         "text": "Cool-down"
+        }
+       ]
+      }
+     },
+     "note": "VO2 som vedligehold, ikke udvikling. 72 t efter tærskelpasset."
+    }
+   ]
+  },
+  {
+   "action": "set_day",
+   "date": "2027-04-03",
+   "entries": [
+    {
+     "workout": {
+      "name": "Styrke B · Functional 4 · 2 runder",
+      "type": "WeightTraining",
+      "moving_time": 1500,
+      "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
+     },
+     "templateId": "styrke-fs4-b-2r",
+     "note": "Styrke B."
+    }
+   ]
+  },
+  {
+   "action": "set_day",
+   "date": "2027-04-04",
+   "entries": [
+    {
+     "libraryId": "bjerg_tds_2x45",
+     "workout": {
+      "name": "FaF 6 Bjerg - TdS 2 x 45 træning",
+      "type": "Ride",
+      "moving_time": 8040,
+      "description": "- Varm-op 15m ramp 45-68% FTP\n\n2x \n- Aktivering 1m 95% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- STIGNING 1 45m 80% FTP @ 74 rpm\n- Nedkørsel 10m 55% FTP @ 95 rpm\n- STIGNING 2 45m 80% FTP @ 74 rpm\n- Cool-down 10m ramp 60-40% FTP\n\nFORMÅL: To stigninger af 45 minutter på 80%. Dette er et TRÆNINGSPAS, ikke en racesimulering — 80% kan ikke holdes i 13 timer af nogen.",
+      "workout_doc": {
+       "steps": [
+        {
+         "ramp": true,
+         "power": {
+          "start": 45,
+          "end": 68,
+          "units": "%ftp"
+         },
+         "duration": 900,
+         "warmup": true,
+         "text": "Varm-op"
+        },
+        {
+         "reps": 2,
+         "text": "2x",
+         "steps": [
+          {
+           "power": {
+            "start": 95,
+            "end": 95,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "Aktivering 95% FTP"
+          },
+          {
+           "power": {
+            "start": 55,
+            "end": 55,
+            "units": "%ftp"
+           },
+           "duration": 60,
+           "text": "Pause 55% FTP"
+          }
+         ]
+        },
+        {
+         "power": {
+          "start": 62,
+          "end": 62,
+          "units": "%ftp"
+         },
+         "duration": 300,
+         "text": "Let 62% FTP"
+        },
+        {
+         "power": {
+          "start": 80,
+          "end": 80,
+          "units": "%ftp"
+         },
+         "duration": 2700,
+         "text": "STIGNING 1 80% FTP",
+         "cadence": {
+          "start": 74,
+          "end": 74,
+          "units": "rpm"
+         }
+        },
+        {
+         "power": {
+          "start": 55,
+          "end": 55,
+          "units": "%ftp"
+         },
+         "duration": 600,
+         "text": "Nedkørsel 55% FTP",
+         "cadence": {
+          "start": 95,
+          "end": 95,
+          "units": "rpm"
+         }
+        },
+        {
+         "power": {
+          "start": 80,
+          "end": 80,
+          "units": "%ftp"
+         },
+         "duration": 2700,
+         "text": "STIGNING 2 80% FTP",
+         "cadence": {
+          "start": 74,
+          "end": 74,
+          "units": "rpm"
+         }
+        },
+        {
+         "ramp": true,
+         "power": {
+          "start": 60,
+          "end": 40,
+          "units": "%ftp"
+         },
+         "duration": 600,
+         "cooldown": true,
+         "text": "Cool-down"
+        }
+       ]
+      }
+     },
+     "note": "Ugens nøglepas: 2×45 bjergtempo. Biblioteket har ikke et 4,5 t pas med 2×45 — dette er det nærmeste."
     }
    ]
   }
