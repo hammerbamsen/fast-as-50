@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-17-tekstfejl-og-ku13",
+  "createdAt": "2026-12-17T10:55:00Z",
+  "createdBy": "claude",
+  "title": "Tre tekstfelter der modsagde planen, plus KU13 tættere på de aftalte 520",
+  "note": "Fundet ved uafhængig QA af dagens ændringer. Uge 21's purpose listede syv varigheder for otte dage og påstod at der aldrig er to fulde dage i træk — 25/1 og 26/1 er begge 5 t. Uge 24's purpose startede med uge 23's tekst 'Early Base 6/6', selvom ugen er Late Base og BUILD, og noten sagde FTP-test tor 18/2, hvor torsdag faktisk er hviledagen. Notens gamle vægtforventning (292 W ved 68 kg, vægtmål nået 31/1) er fjernet — 68 kg blev afløst 22/11.",
+  "summary": [
+    "Uge 21: purpose rettet — otte varigheder, og den usande påstand fjernet",
+    "Uge 24: purpose rettet fra 'Early Base 6/6' til Late Base/BUILD",
+    "Uge 24: note rettet — testen er tir 16/2, tor 18/2 er fri. Gammelt 68 kg-mål fjernet",
+    "29/3: Aktivering 60 → Grundtur 80. Uge 30 går fra 491 til 506 TSS, mål 505",
+    "Stadig 15 TSS under de 520 du valgte — se mit svar"
+  ],
+  "status": "pending",
+  "changes": [
+    {
+      "date": "2027-03-29",
+      "action": "set_day",
+      "entries": [
+        {
+          "workout": {
+            "name": "Styrke A · Functional 4 · 2 runder",
+            "type": "WeightTraining",
+            "moving_time": 1500,
+            "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-a-2r",
+          "note": "Styrke A."
+        },
+        {
+          "libraryId": "z2_grundtur_80",
+          "workout": {
+            "name": "FaF 1 Z2 - Grundtur 80",
+            "type": "Ride",
+            "moving_time": 4800,
+            "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "power": {
+                    "start": 66,
+                    "end": 66,
+                    "units": "%ftp"
+                  },
+                  "duration": 1500,
+                  "text": "Zone 2 66% FTP"
+                },
+                {
+                  "power": {
+                    "start": 70,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Kadence 100 70% FTP",
+                  "cadence": {
+                    "start": 100,
+                    "end": 100,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 66,
+                    "end": 66,
+                    "units": "%ftp"
+                  },
+                  "duration": 1500,
+                  "text": "Zone 2 66% FTP"
+                },
+                {
+                  "power": {
+                    "start": 70,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Kadence 100 70% FTP",
+                  "cadence": {
+                    "start": 100,
+                    "end": 100,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 62,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 30,
+      "tssTarget": 505
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 21,
+      "purpose": "Japan 1/2: otte off-piste-dage 25/1-1/2 på 5/5/3/5/3/5/3/5 timer. Omklassificeret fra RECOVERY til CAMP — 5 t off-piste er aerobt arbejde på højde med en lang bjergvandring, ikke hvile. Tre dage står på 3 t for at holde CTL-rampen under det hårde loft på 8; otte fulde dage gav +8,1 og blev afvist af gaten. 25/1 og 26/1 er begge fulde dage. Styrke 2× på hotellet. Registrér hver dag i Intervals — CTL bygger på det du logger, ikke på det her."
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 24,
+      "purpose": "Late Base, første BUILD-uge. FTP-test tir 16/2 erstatter VO2 5×3 — zonerne er fra 8/10 og fem måneder gamle, og både martslejren og foråret bygger på dem. Tærskel 2×20 fre (72 t efter testen), hviledag tor 18/2, Langtur 4 t søn. Ugen har ingen VO2 — det er et bevidst valg, testen er ugens maksimale pas. Sæt nye zoner med set_zones efter testen.",
+      "note": "FTP-test tir 16/2, ikke tor 18/2 — torsdag er hviledag. Testen vil læse lavt efter tre uger uden cykel, og det er meningen: zonerne skal følge det du måler. Sæt ikke et forventet tal på forhånd."
+    }
+  ]
+}
