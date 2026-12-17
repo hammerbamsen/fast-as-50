@@ -661,17 +661,9 @@ def delete_existing(session, dt):
 # svoem 3 pas -> ca. 20 TSS/time (var 50), styrke 25 pas -> ca. 28 (var 40),
 # Z2-loeb 5 pas -> 61-67, median 62 (var 55). Ride 0,45 er bekraeftet: Grundtur
 # 80 planlagt 60, koert 58. Hike/Walk urOErt. Svoemtallet hviler paa tre pas.
-_LOAD_IF2 = {"Ride":0.45,"VirtualRide":0.45,"Run":0.62,"Swim":0.20,
-             "OpenWaterSwim":0.20,"WeightTraining":0.28,"Hike":0.18,"Walk":0.12,
-             # Alpint skiloeb 17/12-2026: sat til samme faktor som gang (0,12),
-             # fordi en liftdag er lange pauser og korte nedfarter. INGEN maalinger
-             # paa Kennet endnu -- efterses efter de foerste skidage i Japan.
-             "AlpineSki":0.12, "BackcountrySki":0.18, "NordicSki":0.30}
-
-def estimate_load(wo):
-    hours = wo.get("moving_time", 3600) / 3600.0
-    if2   = _LOAD_IF2.get(wo.get("type"), 0.45)
-    return max(round(hours * if2 * 100), 1)
+# Load-faktorer og estimat ligger i modules/intervals_event.py, som er eneste
+# kilde. Tabellen laa to steder indtil 17/12-2026, og de gled fra hinanden.
+from modules.intervals_event import _LOAD_IF2, estimate_load  # noqa: F401
 
 def upload(session, wo, dt):
     if wo is None:

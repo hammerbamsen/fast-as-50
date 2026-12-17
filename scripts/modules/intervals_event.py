@@ -4,11 +4,21 @@ Baggrund (8/11-2026): Intervals udleder varighed af description-teksten, når de
 kan. For svøm læses "400m" som 400 minutter (1200 min for et 45-min pas), og for
 styrke summeres kun de linjer der har en tid (31 min i stedet for 45). Derfor
 sendes planens moving_time og load efter oprettelsen med en PUT, når Intervals'
-tal afviger. Samme load-estimat som build_workouts.estimate_load.
+tal afviger.
+
+ENESTE KILDE til load-faktorerne (17/12-2026). Tabellen laa foer ogsaa i
+build_workouts.py, og de to naaede at glide fra hinanden: _LOAD_IF2 blev
+kalibreret dér, mens plan-edit blev ved med at skrive de gamle tal tilbage —
+skidage fik 135 TSS i stedet for 36 og styrke 17 i stedet for 12.
+build_workouts.py importerer nu herfra. Kalibrering mod Kennets faktiske
+Intervals-load, 90 dage: svoem 3 pas -> ca. 20 (var 50), styrke 25 pas ->
+ca. 28 (var 40), Z2-loeb 5 pas -> median 62 (var 55). Ride 0,45 bekraeftet.
+AlpineSki 0,12 er et skoen UDEN maalinger.
 """
 
-_LOAD_IF2 = {"Ride": 0.45, "VirtualRide": 0.45, "Run": 0.55, "Swim": 0.50,
-             "OpenWaterSwim": 0.50, "WeightTraining": 0.40, "Hike": 0.18, "Walk": 0.12}
+_LOAD_IF2 = {"Ride": 0.45, "VirtualRide": 0.45, "Run": 0.62, "Swim": 0.20,
+             "OpenWaterSwim": 0.20, "WeightTraining": 0.28, "Hike": 0.18, "Walk": 0.12,
+             "AlpineSki": 0.12, "BackcountrySki": 0.18, "NordicSki": 0.30}
 
 
 def estimate_load(wo: dict) -> int:

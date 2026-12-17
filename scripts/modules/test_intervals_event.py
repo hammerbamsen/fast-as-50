@@ -8,12 +8,16 @@ RIDE = {"name": "Tær 2x20", "type": "Ride", "moving_time": 4740, "description":
 
 def test_svoem_1200_min_rettes_til_45():
     fix = ie.corrections({"moving_time": 72000, "icu_training_load": None}, SWIM)
-    assert fix == {"moving_time": 2700, "icu_training_load": 38}
+    # Selve load-tallet foelger _LOAD_IF2 og flytter sig ved kalibrering (17/12-2026).
+    # Assertér reglen: varigheden rettes, og load saettes til modulets eget estimat.
+    assert fix["moving_time"] == 2700
+    assert fix["icu_training_load"] == ie.estimate_load(SWIM) > 0
 
 
 def test_styrke_31_min_rettes_og_faar_load():
     fix = ie.corrections({"moving_time": 1860}, STYRKE)
-    assert fix == {"moving_time": 2700, "icu_training_load": 30}
+    assert fix["moving_time"] == 2700
+    assert fix["icu_training_load"] == ie.estimate_load(STYRKE) > 0
 
 
 def test_cykel_med_korrekt_tid_og_tss_roeres_ikke():
