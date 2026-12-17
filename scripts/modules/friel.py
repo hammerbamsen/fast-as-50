@@ -235,13 +235,22 @@ def _iso(plan_start, w):
 
 
 def _camp_weeks(plan, program=None):
-    """Uger med rejse-ophold markeret som camp (Mallorca) — TSB-gulv -35."""
+    """Uger der er lejruger — TSB-gulv -35.
+
+    17/12-2026: hed foer kun uger med et rejse-ophold hvis navn indeholdt
+    "mallorca". Alpelejren hedder "Alpelejr #4" og fik derfor gulvet -30,
+    selv om blockType var CAMP. Kilden er nu blockType; rejse-ophold taelles
+    stadig med, saa en lejr der kun staar i travel ikke falder ud.
+    """
     camps = set()
     program = program or _program(plan)
     plan_start = date.fromisoformat(program["start"])
+    for w, meta_ in (_programs.weeks_meta(program) or {}).items():
+        if (meta_.get("blockType") or "").upper() == "CAMP":
+            camps.add(w)
     for t in plan.get("travel", []):
         name = (t.get("name") or t.get("label") or "").lower()
-        if "mallorca" not in name:
+        if not any(k in name for k in ("mallorca", "lejr", "camp", "alpe")):
             continue
         try:
             s = date.fromisoformat(t["start"])
