@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-17 11:30",
+    "updated": "2026-12-17 12:11",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -3818,7 +3818,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-17T10:30:39.117495",
+  "credentialsCheckedTs": "2026-12-17T11:11:39.550007",
   "coachAssessmentTsFull": "2026-12-17T07:18:02",
   "coachAssessmentWeightAtGen": 74.3,
   "coachAssessmentAfAtGen": 3,
@@ -5662,7 +5662,14 @@
           "Off-piste ski Z2 5 t",
           "Off-piste ski Z2 3 t"
         ],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "ctl_ramp",
+            "text": "CTL-ramp +5.9 i uge 4 (blødt loft 5)",
+            "historic": false
+          }
+        ],
         "races": [],
         "travel": "Japan (ski) med Eva",
         "isCurrent": false,
@@ -5756,14 +5763,7 @@
           "FaF 0 Test - FTP 20 min",
           "FaF 4 Tær - 2 x 20"
         ],
-        "flags": [
-          {
-            "level": "WARN",
-            "rule": "vo2_missing",
-            "text": "Ingen VO2-stimulus i build-uge 7",
-            "historic": false
-          }
-        ],
+        "flags": [],
         "races": [],
         "travel": null,
         "isCurrent": false,
@@ -5897,7 +5897,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +7.4 i uge 11 (blødt loft 5)",
+            "text": "CTL-ramp +7.3 i uge 11 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -6028,7 +6028,14 @@
           "Cykel Z2 180 min Mallorca",
           "Cykel Sa Calobra PR-forsøg"
         ],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "ctl_ramp",
+            "text": "CTL-ramp +7.0 i uge 15 (blødt loft 5)",
+            "historic": false
+          }
+        ],
         "races": [],
         "travel": "Mallorca lejr #2",
         "isCurrent": false,
@@ -6122,7 +6129,14 @@
         "keySessions": [
           "FaF 2 Dur - Kvalitet sent 3 x 8 (5 t)"
         ],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "vo2_missing",
+            "text": "Ingen VO2-stimulus i build-uge 18",
+            "historic": false
+          }
+        ],
         "races": [],
         "travel": "Mallorca lejr #3",
         "isCurrent": false,
@@ -6154,7 +6168,14 @@
           "Cykel Z2 180 min Mallorca",
           "Cykel Stelvio-watt stigninger Mallorca"
         ],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "ctl_ramp",
+            "text": "CTL-ramp +5.8 i uge 19 (blødt loft 5)",
+            "historic": false
+          }
+        ],
         "races": [],
         "travel": "Mallorca lejr #3",
         "isCurrent": false,
@@ -6603,14 +6624,7 @@
           "moderat": 0
         },
         "keySessions": [],
-        "flags": [
-          {
-            "level": "WARN",
-            "rule": "race_tsb",
-            "text": "TSB 1.6 på race-dag (Tour des Stations Ultrafondo) — mål +5 til +15",
-            "historic": false
-          }
-        ],
+        "flags": [],
         "races": [
           {
             "name": "Tour des Stations Ultrafondo",
@@ -15407,59 +15421,59 @@
         },
         {
           "d": "2027-01-25",
-          "ctl": 49.2
+          "ctl": 49.4
         },
         {
           "d": "2027-01-26",
-          "ctl": 49.9
+          "ctl": 50.3
         },
         {
           "d": "2027-01-27",
-          "ctl": 50.5
+          "ctl": 51.1
         },
         {
           "d": "2027-01-28",
-          "ctl": 51.2
+          "ctl": 52.0
         },
         {
           "d": "2027-01-29",
-          "ctl": 51.8
+          "ctl": 52.8
         },
         {
           "d": "2027-01-30",
-          "ctl": 52.4
+          "ctl": 53.6
         },
         {
           "d": "2027-01-31",
-          "ctl": 53.1
+          "ctl": 54.4
         },
         {
           "d": "2027-02-01",
-          "ctl": 52.7
+          "ctl": 54.1
         },
         {
           "d": "2027-02-02",
-          "ctl": 52.4
+          "ctl": 53.8
         },
         {
           "d": "2027-02-03",
-          "ctl": 51.2
+          "ctl": 52.5
         },
         {
           "d": "2027-02-04",
-          "ctl": 50.9
+          "ctl": 52.3
         },
         {
           "d": "2027-02-05",
-          "ctl": 49.7
+          "ctl": 51.0
         },
         {
           "d": "2027-02-06",
-          "ctl": 48.5
+          "ctl": 49.8
         },
         {
           "d": "2027-02-07",
-          "ctl": 48.3
+          "ctl": 49.6
         }
       ],
       "targets": [
@@ -16568,7 +16582,7 @@
       "Næste uge (52, RECOVERY): TSS-mål 230 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
       "Planændringer siden sidst: 13 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-17T10:30:39Z"
+    "generatedAt": "2026-12-17T11:11:39Z"
   },
   "proposals": [],
   "ftp": {
