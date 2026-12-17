@@ -1,0 +1,131 @@
+{
+  "id": "2026-12-17-ctl-efter-loadrettelse",
+  "createdAt": "2026-12-17T10:40:00Z",
+  "createdBy": "claude",
+  "title": "ctlTarget uge 15-31 sat til projektionen efter load-rettelsen",
+  "note": "Tredje gennemløb på de samme tal, og årsagen er en kæde jeg selv skabte: ctlTarget blev sat i morges ud fra de dengang gældende tssTarget. Derefter blev load-faktorerne rettet (svøm 0,20, styrke 0,28, løb 0,62), så de planlagte ugesummer faldt 20-80 TSS, og dermed faldt CTL-projektionen under de mål jeg lige havde sat. Kæden er nu stabil: indhold → tssTarget → projektion → ctlTarget, og indholdet ligger fast.",
+  "summary": [
+    "uge 15 → ctlTarget 37",
+    "uge 16 → ctlTarget 36",
+    "uge 17 → ctlTarget 38",
+    "uge 18 → ctlTarget 43",
+    "uge 19 → ctlTarget 46",
+    "uge 20 → ctlTarget 48",
+    "uge 21 → ctlTarget 53",
+    "uge 22 → ctlTarget 48",
+    "uge 23 → ctlTarget 48",
+    "uge 24 → ctlTarget 50",
+    "uge 25 → ctlTarget 49",
+    "uge 26 → ctlTarget 46",
+    "uge 27 → ctlTarget 45",
+    "uge 28 → ctlTarget 52",
+    "uge 29 → ctlTarget 51",
+    "uge 30 → ctlTarget 54",
+    "uge 31 → ctlTarget 46"
+  ],
+  "status": "pending",
+  "changes": [
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 15,
+      "ctlTarget": 37
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 16,
+      "ctlTarget": 36
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 17,
+      "ctlTarget": 38
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 18,
+      "ctlTarget": 43
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 19,
+      "ctlTarget": 46
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 20,
+      "ctlTarget": 48
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 21,
+      "ctlTarget": 53
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 22,
+      "ctlTarget": 48
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 23,
+      "ctlTarget": 48
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 24,
+      "ctlTarget": 50
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 25,
+      "ctlTarget": 49
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 26,
+      "ctlTarget": 46
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 27,
+      "ctlTarget": 45
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 28,
+      "ctlTarget": 52
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 29,
+      "ctlTarget": 51
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 30,
+      "ctlTarget": 54
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 31,
+      "ctlTarget": 46
+    }
+  ]
+}
