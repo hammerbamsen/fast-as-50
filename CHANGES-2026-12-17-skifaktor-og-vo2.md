@@ -5,7 +5,7 @@ Begge efter Kennets valg.
 ## Ændringer pr. fil
 
 ### `scripts/modules/intervals_event.py`
-- `_LOAD_IF2["BackcountsrySki"]` 0,18 → 0,20. Midten af Kennets egne
+- `_LOAD_IF2["BackcountrySki"]` 0,18 → 0,20. Midten af Kennets egne
   bjergvandringer, der ligger på 18-23 TSS/time; off-piste med stigninger er
   samme slags arbejde. En 5-timers dag går fra 90 til 100 TSS.
   `AlpineSki` 0,12 og `NordicSki` 0,30 urørt.
