@@ -984,3 +984,38 @@ def test_flet_summary_gentager_ikke_forfatterens_linje():
     """QA 16: de udledte linjer lagdes oven paa prop['summary']."""
     assert proposals._flet_summary(["Nyt løb: X"], ["Nyt løb: X", "Andet"]) == \
         ["Nyt løb: X", "Andet"]
+
+
+# ── set_race (17/12-2026) ───────────────────────────────────────────────────
+# TdS stod som registered=false med noten "Tjek 20/9", selv om Kennet tilmeldte
+# sig 27/10. Der fandtes ingen vej til at rette et loebsfelt via forslag.
+
+def _plan_med_loeb():
+    return {"programs": {"p1": {"id": "p1", "start": "2027-01-04", "end": "2027-12-31",
+                                "totalWeeks": 10, "weeks": [],
+                                "races": [{"name": "A-loeb", "date": "2027-08-28",
+                                           "priority": "A", "registered": False}]}},
+            "athletes": {"kennet": {"days": []}}}
+
+
+def test_set_race_retter_felt_paa_rigtig_dato():
+    sim = _plan_med_loeb()
+    r = proposals._apply_race(sim, {"action": "set_race", "programId": "p1",
+                                    "date": "2027-08-28",
+                                    "race": {"registered": True, "registeredDate": "2026-10-27"}})
+    assert r["registered"] is True and r["registeredDate"] == "2026-10-27"
+    assert r["name"] == "A-loeb" and r["date"] == "2027-08-28"   # noeglen roeres ikke
+
+
+def test_set_race_none_fjerner_feltet():
+    sim = _plan_med_loeb()
+    sim["programs"]["p1"]["races"][0]["registrationOpens"] = "2026-09"
+    r = proposals._apply_race(sim, {"action": "set_race", "programId": "p1",
+                                    "date": "2027-08-28", "race": {"registrationOpens": None}})
+    assert "registrationOpens" not in r
+
+
+def test_set_race_ukendt_dato_fejler():
+    with pytest.raises(ValueError, match="intet loeb"):
+        proposals._apply_race(_plan_med_loeb(), {"action": "set_race", "programId": "p1",
+                                                 "date": "2027-01-01", "race": {"priority": "B"}})

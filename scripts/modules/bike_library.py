@@ -70,18 +70,31 @@ def check_week(wids, lib=None):
     Kaldes af søndagscheck-in FØR pas skrives til plan.json.
     """
     lib = lib or load()
+    return check_week_pairs([(w, load_of(w, lib)) for w in wids], lib)
+
+
+def check_week_pairs(pairs, lib=None):
+    """Som check_week, men paa (etiket, load)-par, saa UDENDOERS pas uden
+    libraryId ogsaa kan taelle med (17/12-2026). Kvotereglen saa foer kun
+    kaelderpas: Sa Calobra PR-forsoeget, bjergtempoet paa Mallorca og
+    Stelvio-watt-dagene var usynlige for reglen, selv om ugeteksten kaldte dem
+    ugens haarde pas. Kaldere der kun har id'er bruger fortsat check_week.
+    """
+    lib = lib or load()
     r = meta(lib)["rules"]
     warn = []
-    hard = [w for w in wids if load_of(w, lib) == "haard"]
-    mod = [w for w in wids if load_of(w, lib) == "moderat"]
+    wids = [w for w, _ld in pairs]
+    hard = [w for w, ld in pairs if ld == "haard"]
+    mod = [w for w, ld in pairs if ld == "moderat"]
     if len(hard) > r["maxHaardPerWeek"]:
         warn.append("%d hårde pas — max er %d (Friel 5+2, 72t restitution ved 50+): %s"
                     % (len(hard), r["maxHaardPerWeek"], ", ".join(hard)))
     if len(mod) > r["maxModeratPerWeek"]:
         warn.append("%d moderate pas — max er %d: %s"
                     % (len(mod), r["maxModeratPerWeek"], ", ".join(mod)))
+    kendte = set(ids(lib))
     for w in wids:
-        if "fedtoxidation" in get(w, lib).get("tags", []) and hard:
+        if w in kendte and "fedtoxidation" in get(w, lib).get("tags", []) and hard:
             warn.append("%s (lav glykogen) må ikke ligge i en uge med hårde pas tæt på "
                         "— hold mindst en dag fri på hver side" % w)
     return warn

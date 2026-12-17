@@ -2,121 +2,398 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "fast-as-50/proposal.schema.json",
   "title": "data/proposals/<id>.json — forslag til plan.json (blok 9)",
-  "description": "Kontrakt jf. blok9-spec §1. set_day (blok 9), set_week_targets (ctl-recalib 14/9-2026, ugemetadata 27/11-2026), set_travel (rejse-ophold, 27/11-2026), set_goals og set_weight_plan (kropsmål og glidesti, 27/10-2026). Anvendes via edit_apply.apply_edit(action='apply_proposal'). additionalProperties: true.",
+  "description": "Kontrakt jf. blok9-spec §1. set_day (blok 9), set_week_targets (ctl-recalib 14/9-2026, ugemetadata 27/11-2026), set_travel (rejse-ophold, 27/11-2026), set_race (loebsfelter, 17/12-2026), set_goals og set_weight_plan (kropsmål og glidesti, 27/10-2026). Anvendes via edit_apply.apply_edit(action='apply_proposal'). additionalProperties: true.",
   "type": "object",
-  "required": ["id", "title", "status", "changes"],
+  "required": [
+    "id",
+    "title",
+    "status",
+    "changes"
+  ],
   "additionalProperties": true,
   "properties": {
-    "id": {"type": "string", "minLength": 1, "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"},
-    "createdAt": {"type": ["string", "null"]},
-    "createdBy": {"type": "string"},
-    "title": {"type": "string"},
-    "note": {"type": "string"},
-    "summary": {"type": "array", "items": {"type": "string"}},
-    "status": {"type": "string", "enum": ["pending", "accepted", "rejected", "applied-offline"]},
-    "decidedAt": {"type": ["string", "null"]},
-    "result": {"type": ["object", "null"], "additionalProperties": true},
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "createdAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "createdBy": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "accepted",
+        "rejected",
+        "applied-offline"
+      ]
+    },
+    "decidedAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "result": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": true
+    },
     "changes": {
       "type": "array",
       "items": {
         "oneOf": [
-          {"$ref": "#/$defs/setDay"},
-          {"$ref": "#/$defs/setWeekTargets"},
-          {"$ref": "#/$defs/setTravel"},
-          {"$ref": "#/$defs/setActuals"},
-          {"$ref": "#/$defs/setSeason"},
-          {"$ref": "#/$defs/setGoals"},
-          {"$ref": "#/$defs/setWeightPlan"}
+          {
+            "$ref": "#/$defs/setDay"
+          },
+          {
+            "$ref": "#/$defs/setWeekTargets"
+          },
+          {
+            "$ref": "#/$defs/setTravel"
+          },
+          {
+            "$ref": "#/$defs/setActuals"
+          },
+          {
+            "$ref": "#/$defs/setSeason"
+          },
+          {
+            "$ref": "#/$defs/setGoals"
+          },
+          {
+            "$ref": "#/$defs/setWeightPlan"
+          },
+          {
+            "$ref": "#/$defs/setRace"
+          }
         ]
       }
     }
   },
   "$defs": {
     "setDay": {
-          "type": "object",
-          "required": ["date", "action", "entries"],
-          "additionalProperties": true,
-          "properties": {
-            "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
-            "action": {"type": "string", "enum": ["set_day"]},
-            "time": {"description": "Starttid (27/9-2026) -> timeOverrides: [h, m], {disciplin: [h, m]} eller null",
-                     "type": ["array", "object", "null"]},
-            "entries": {
-              "type": "array",
-              "items": {
-                "type": "object",
-                "required": ["workout"],
+      "type": "object",
+      "required": [
+        "date",
+        "action",
+        "entries"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "set_day"
+          ]
+        },
+        "time": {
+          "description": "Starttid (27/9-2026) -> timeOverrides: [h, m], {disciplin: [h, m]} eller null",
+          "type": [
+            "array",
+            "object",
+            "null"
+          ]
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "workout"
+            ],
+            "additionalProperties": true,
+            "properties": {
+              "workout": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "required": [
+                  "name",
+                  "type"
+                ],
                 "additionalProperties": true,
                 "properties": {
-                  "workout": {"type": ["object", "null"], "required": ["name", "type"], "additionalProperties": true,
-                              "properties": {"name": {"type": "string"}, "type": {"type": "string"},
-                                             "moving_time": {"type": "integer"}, "description": {"type": "string"}}},
-                  "libraryId": {"type": "string"},
-                  "templateId": {"type": "string"},
-                  "note": {"type": ["string", "null"]},
-                  "optional": {"type": "boolean"}
+                  "name": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "moving_time": {
+                    "type": "integer"
+                  },
+                  "description": {
+                    "type": "string"
+                  }
                 }
+              },
+              "libraryId": {
+                "type": "string"
+              },
+              "templateId": {
+                "type": "string"
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "optional": {
+                "type": "boolean"
               }
             }
           }
-        },
+        }
+      }
+    },
     "setWeekTargets": {
       "type": "object",
       "description": "CTL-rekalibrering (14/9-2026) og ugemetadata (27/11-2026): ugemål, blockType, sted, formål og kvoter i et program. Ingen dato, ingen sync. Metadata spejles i season2027.weeks ved samme uge+start, medmindre mirrorSeason=false.",
-      "required": ["action", "programId", "week"],
+      "required": [
+        "action",
+        "programId",
+        "week"
+      ],
       "additionalProperties": true,
       "properties": {
-        "action": {"type": "string", "enum": ["set_week_targets"]},
-        "programId": {"type": "string"},
-        "week": {"type": "integer", "minimum": 1},
-        "ctlTarget": {"type": "integer", "minimum": 0},
-        "tssTarget": {"type": "integer", "minimum": 0},
-        "blockType": {"type": ["string", "null"], "enum": ["BASE", "BASE+", "BUILD", "BUILD+", "CAMP", "PEAK", "RACE", "RECOVERY", "REST", "SPECIFIK", "SPECIFIK+", "STELVIO", "TAPER", null]},
-        "location": {"type": ["string", "null"], "minLength": 1},
-        "phase": {"type": ["string", "null"], "enum": ["Preparation", "Early Base", "Late Base", "Build", "Build 1", "Build 2", "Peak", "Peak 1", "Peak 2", "Race", "Race 1", "Race 2", "Transition", "TRANSITION", "BASE", "BUILD", "STELVIO", "SPECIFIK", "TAPER", null]},
-        "note": {"type": ["string", "null"], "minLength": 1},
-        "purpose": {"type": ["string", "null"], "minLength": 1},
-        "keySession": {"type": ["string", "null"], "minLength": 1},
+        "action": {
+          "type": "string",
+          "enum": [
+            "set_week_targets"
+          ]
+        },
+        "programId": {
+          "type": "string"
+        },
+        "week": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "ctlTarget": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tssTarget": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "blockType": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "BASE",
+            "BASE+",
+            "BUILD",
+            "BUILD+",
+            "CAMP",
+            "PEAK",
+            "RACE",
+            "RECOVERY",
+            "REST",
+            "SPECIFIK",
+            "SPECIFIK+",
+            "STELVIO",
+            "TAPER",
+            null
+          ]
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "phase": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "Preparation",
+            "Early Base",
+            "Late Base",
+            "Build",
+            "Build 1",
+            "Build 2",
+            "Peak",
+            "Peak 1",
+            "Peak 2",
+            "Race",
+            "Race 1",
+            "Race 2",
+            "Transition",
+            "TRANSITION",
+            "BASE",
+            "BUILD",
+            "STELVIO",
+            "SPECIFIK",
+            "TAPER",
+            null
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "purpose": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "keySession": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
         "quota": {
-          "type": ["object", "null"],
+          "type": [
+            "object",
+            "null"
+          ],
           "additionalProperties": false,
           "properties": {
-            "haard": {"type": "integer", "minimum": 0, "maximum": 2},
-            "moderat": {"type": "integer", "minimum": 0, "maximum": 2}
+            "haard": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "moderat": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            }
           }
         },
-        "mirrorSeason": {"type": "boolean"},
-        "mirrorNumbers": {"type": "boolean"}
+        "mirrorSeason": {
+          "type": "boolean"
+        },
+        "mirrorNumbers": {
+          "type": "boolean"
+        }
       }
     },
     "setTravel": {
       "type": "object",
       "description": "Rejse-ophold i plan.travel (27/11-2026). Læses af friel.py (Mallorca-ophold = camp-uge med TSB-gulv -35), adaptation.py og plan_tab.py. Ingen dato at synke.",
-      "required": ["action", "travel"],
+      "required": [
+        "action",
+        "travel"
+      ],
       "additionalProperties": true,
-      "allOf": [{
-        "comment": "QA 27/11-2026 (fund 3): koden tillader en upsert-patch paa label alene, skemaet kraevede start paa hvert ophold. Et saadant forslag kunne derfor aldrig committes (CI-trin b). start er nu kun paakraevet i replace-mode, hvor listen erstatter alt.",
-        "if": {"properties": {"mode": {"const": "replace"}}, "required": ["mode"]},
-        "then": {"properties": {"travel": {"items": {"required": ["label", "start"]}}}}
-      }],
+      "allOf": [
+        {
+          "comment": "QA 27/11-2026 (fund 3): koden tillader en upsert-patch paa label alene, skemaet kraevede start paa hvert ophold. Et saadant forslag kunne derfor aldrig committes (CI-trin b). start er nu kun paakraevet i replace-mode, hvor listen erstatter alt.",
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "replace"
+              }
+            },
+            "required": [
+              "mode"
+            ]
+          },
+          "then": {
+            "properties": {
+              "travel": {
+                "items": {
+                  "required": [
+                    "label",
+                    "start"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ],
       "properties": {
-        "action": {"type": "string", "enum": ["set_travel"]},
-        "mode": {"type": "string", "enum": ["upsert", "replace"]},
+        "action": {
+          "type": "string",
+          "enum": [
+            "set_travel"
+          ]
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "upsert",
+            "replace"
+          ]
+        },
         "travel": {
           "type": "array",
           "minItems": 1,
           "items": {
             "type": "object",
-            "required": ["label"],
+            "required": [
+              "label"
+            ],
             "additionalProperties": false,
             "properties": {
-              "label": {"type": "string", "minLength": 1},
-              "name": {"type": "string"},
-              "start": {"type": "string", "format": "date"},
-              "end": {"type": "string", "format": "date"},
-              "travel_home_date": {"type": "string", "format": "date"},
-              "label_home": {"type": "string"},
-              "label_during": {"type": "string"}
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              },
+              "start": {
+                "type": "string",
+                "format": "date"
+              },
+              "end": {
+                "type": "string",
+                "format": "date"
+              },
+              "travel_home_date": {
+                "type": "string",
+                "format": "date"
+              },
+              "label_home": {
+                "type": "string"
+              },
+              "label_during": {
+                "type": "string"
+              }
             }
           }
         }
@@ -125,37 +402,99 @@
     "setActuals": {
       "type": "object",
       "description": "Hvor langt planen er gennemført (27/11-2026). Styrer hvilke Friel-flag der regnes som historiske. Ingen dato, ingen sync.",
-      "required": ["action", "programId", "throughWeek"],
+      "required": [
+        "action",
+        "programId",
+        "throughWeek"
+      ],
       "additionalProperties": true,
       "properties": {
-        "action": {"type": "string", "enum": ["set_actuals"]},
-        "programId": {"type": "string"},
-        "throughWeek": {"type": "integer", "minimum": 0},
-        "athlete": {"type": "string"}
+        "action": {
+          "type": "string",
+          "enum": [
+            "set_actuals"
+          ]
+        },
+        "programId": {
+          "type": "string"
+        },
+        "throughWeek": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "athlete": {
+          "type": "string"
+        }
       }
     },
     "setSeason": {
       "type": "object",
       "description": "Faseliste og sæsonmål (28/11-2026). phases erstatter hele listen og skal dække uge 1..totalWeeks uden huller — ftp_track.phase_for() slår op i netop den dækning. Skrives på både programmet og season2027, så de to kopier ikke driver fra hinanden. Ingen dato, ingen sync.",
-      "required": ["action", "programId"],
+      "required": [
+        "action",
+        "programId"
+      ],
       "additionalProperties": true,
       "properties": {
-        "action": {"type": "string", "enum": ["set_season"]},
-        "programId": {"type": "string"},
+        "action": {
+          "type": "string",
+          "enum": [
+            "set_season"
+          ]
+        },
+        "programId": {
+          "type": "string"
+        },
         "phases": {
           "type": "array",
           "minItems": 1,
           "items": {
             "type": "object",
-            "required": ["name", "weekFrom", "weekTo"],
+            "required": [
+              "name",
+              "weekFrom",
+              "weekTo"
+            ],
             "additionalProperties": false,
             "properties": {
-              "name": {"type": "string", "enum": ["Preparation", "Early Base", "Late Base", "Build", "Build 1", "Build 2", "Peak", "Peak 1", "Peak 2", "Race", "Race 1", "Race 2", "Transition"]},
-              "weekFrom": {"type": "integer", "minimum": 1},
-              "weekTo": {"type": "integer", "minimum": 1},
-              "ftpTarget": {"type": "integer", "minimum": 0},
-              "wkgTarget": {"type": "number", "exclusiveMinimum": 0, "maximum": 10},
-              "note": {"type": "string"}
+              "name": {
+                "type": "string",
+                "enum": [
+                  "Preparation",
+                  "Early Base",
+                  "Late Base",
+                  "Build",
+                  "Build 1",
+                  "Build 2",
+                  "Peak",
+                  "Peak 1",
+                  "Peak 2",
+                  "Race",
+                  "Race 1",
+                  "Race 2",
+                  "Transition"
+                ]
+              },
+              "weekFrom": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "weekTo": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "ftpTarget": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "wkgTarget": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 10
+              },
+              "note": {
+                "type": "string"
+              }
             }
           }
         },
@@ -164,28 +503,72 @@
           "minItems": 1,
           "items": {
             "type": "object",
-            "required": ["name", "date"],
+            "required": [
+              "name",
+              "date"
+            ],
             "additionalProperties": true,
             "properties": {
-              "name": {"type": "string", "minLength": 1},
-              "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
-              "priority": {"type": "string", "enum": ["A", "B", "C"]}
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "priority": {
+                "type": "string",
+                "enum": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              }
             }
           }
         },
-        "weightPlan": {"type": "object"},
+        "weightPlan": {
+          "type": "object"
+        },
         "season": {
           "type": "object",
           "additionalProperties": false,
           "properties": {
-            "ctlPeak": {"type": "number", "minimum": 0},
-            "ctlAtRace": {"type": "number", "minimum": 0},
-            "ftpStart": {"type": "integer", "minimum": 0},
-            "ftpTarget": {"type": "integer", "minimum": 0},
-            "wkgStart": {"type": "number", "exclusiveMinimum": 0, "maximum": 10},
-            "wkgTarget": {"type": "number", "exclusiveMinimum": 0, "maximum": 10},
-            "hoursPerWeekAvg": {"type": "number", "minimum": 0},
-            "hoursPerWeekPeak": {"type": "number", "minimum": 0}
+            "ctlPeak": {
+              "type": "number",
+              "minimum": 0
+            },
+            "ctlAtRace": {
+              "type": "number",
+              "minimum": 0
+            },
+            "ftpStart": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ftpTarget": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "wkgStart": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 10
+            },
+            "wkgTarget": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 10
+            },
+            "hoursPerWeekAvg": {
+              "type": "number",
+              "minimum": 0
+            },
+            "hoursPerWeekPeak": {
+              "type": "number",
+              "minimum": 0
+            }
           }
         }
       }
@@ -193,18 +576,37 @@
     "setGoals": {
       "type": "object",
       "description": "Kropsmål pr. program (27/10-2026). Ingen dato, ingen sync.",
-      "required": ["action", "programId", "goals"],
+      "required": [
+        "action",
+        "programId",
+        "goals"
+      ],
       "additionalProperties": true,
       "properties": {
-        "action": {"type": "string", "enum": ["set_goals"]},
-        "programId": {"type": "string"},
+        "action": {
+          "type": "string",
+          "enum": [
+            "set_goals"
+          ]
+        },
+        "programId": {
+          "type": "string"
+        },
         "goals": {
           "type": "object",
           "minProperties": 1,
           "additionalProperties": false,
           "properties": {
-            "weightKg": {"type": "number", "minimum": 40, "maximum": 150},
-            "bodyFatPct": {"type": "number", "minimum": 3, "maximum": 50}
+            "weightKg": {
+              "type": "number",
+              "minimum": 40,
+              "maximum": 150
+            },
+            "bodyFatPct": {
+              "type": "number",
+              "minimum": 3,
+              "maximum": 50
+            }
           }
         }
       }
@@ -212,25 +614,142 @@
     "setWeightPlan": {
       "type": "object",
       "description": "Glidesti pr. program (27/10-2026), flettes ind i programs.<id>.weightPlan. Ingen dato, ingen sync.",
-      "required": ["action", "programId", "weightPlan"],
+      "required": [
+        "action",
+        "programId",
+        "weightPlan"
+      ],
       "additionalProperties": true,
       "properties": {
-        "action": {"type": "string", "enum": ["set_weight_plan"]},
-        "programId": {"type": "string"},
+        "action": {
+          "type": "string",
+          "enum": [
+            "set_weight_plan"
+          ]
+        },
+        "programId": {
+          "type": "string"
+        },
         "weightPlan": {
           "type": "object",
           "minProperties": 1,
           "additionalProperties": false,
           "properties": {
-            "startKg": {"type": "number", "minimum": 40, "maximum": 150},
-            "targetKg": {"type": "number", "minimum": 40, "maximum": 150},
-            "bodyFatPctStart": {"type": "number", "minimum": 3, "maximum": 50},
-            "bodyFatPctTarget": {"type": "number", "minimum": 3, "maximum": 50},
-            "maxLossPerWeekKg": {"type": "number", "minimum": 0.05, "maximum": 1},
-            "cutStartsFrom": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
-            "targetDate": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
-            "holdFromMonth": {"type": "string", "pattern": "^\\d{4}-\\d{2}$"},
-            "note": {"type": "string"}
+            "startKg": {
+              "type": "number",
+              "minimum": 40,
+              "maximum": 150
+            },
+            "targetKg": {
+              "type": "number",
+              "minimum": 40,
+              "maximum": 150
+            },
+            "bodyFatPctStart": {
+              "type": "number",
+              "minimum": 3,
+              "maximum": 50
+            },
+            "bodyFatPctTarget": {
+              "type": "number",
+              "minimum": 3,
+              "maximum": 50
+            },
+            "maxLossPerWeekKg": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 1
+            },
+            "cutStartsFrom": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "targetDate": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "holdFromMonth": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}$"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "setRace": {
+      "type": "object",
+      "description": "Retter felter paa ET loeb, matchet paa dato (17/12-2026). Ingen dage beroert, ingen sync. Dato og navn er noeglen og kan ikke saettes.",
+      "required": [
+        "action",
+        "programId",
+        "date",
+        "race"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "set_race"
+          ]
+        },
+        "programId": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "race": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "priority": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "registered": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "registeredDate": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "registrationOpens": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "registrationUrl": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "dateApprox": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
           }
         }
       }

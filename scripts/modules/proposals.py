@@ -34,6 +34,11 @@ from . import programs as _programs
 ROOT = Path(__file__).resolve().parent.parent.parent
 PROPOSALS_DIR = ROOT / "data" / "proposals"
 STATUSES = ("pending", "accepted", "rejected", "applied-offline")
+# 17/12-2026: set_race — felter der maa rettes paa et loeb. Dato og navn er
+# noeglen og kan ikke saettes herfra; distance og type hoerer til loebet selv.
+RACE_FIELDS = {"priority", "note", "registered", "registeredDate",
+               "registrationOpens", "registrationUrl", "dateApprox"}
+
 # 27/10-2026: set_goals — kropsmål pr. program (læses af update_kpi via GOALS).
 # Kun disse nøgler, med et fornuftigt interval, så en tastefejl ikke slår igennem.
 GOAL_RANGES = {"weightKg": (40, 150), "bodyFatPct": (3, 50)}
@@ -179,6 +184,17 @@ def validate(prop: dict) -> None:
                 raise ValueError(f"set_weight_plan: program {pid_} optræder to gange")
             seen_wp.add(pid_)
             _validate_weight_plan(ch.get("weightPlan"))
+            continue
+        if ch.get("action") == "set_race":
+            if not isinstance(ch.get("programId"), str) or not ch["programId"]:
+                raise ValueError("set_race: programId mangler")
+            if not isinstance(ch.get("date"), str) or len(ch.get("date") or "") != 10:
+                raise ValueError("set_race: date skal vaere YYYY-MM-DD")
+            if not isinstance(ch.get("race"), dict) or not ch["race"]:
+                raise ValueError("set_race: race skal vaere et ikke-tomt objekt")
+            for k in ch["race"]:
+                if k not in RACE_FIELDS:
+                    raise ValueError(f"set_race: ukendt felt {k!r} (tilladt: {', '.join(sorted(RACE_FIELDS))})")
             continue
         if ch.get("action") == "set_goals":
             pid_, goals = ch.get("programId"), ch.get("goals")
@@ -329,6 +345,9 @@ def apply_changes(plan: dict, changes: list, athlete: str = "kennet") -> tuple[d
             continue                     # ingen dage berørt -> intet at synke
         if ch.get("action") == "set_season":
             _apply_season(sim, ch)
+            continue                     # ingen dage berørt -> intet at synke
+        if ch.get("action") == "set_race":
+            _apply_race(sim, ch)
             continue                     # ingen dage berørt -> intet at synke
         if ch.get("action") == "set_goals":
             _apply_goals(sim, ch)
@@ -773,6 +792,32 @@ def _apply_goals(sim: dict, ch: dict) -> dict:
     return goals
 
 
+def _apply_race(sim: dict, ch: dict) -> dict:
+    """Opdaterer ET loeb i sim['programs'][programId]['races'], matchet paa dato.
+    Tilfoejet 17/12-2026: TdS stod som registered=false med noten "Tjek 20/9",
+    selv om Kennet tilmeldte sig 27/10. Der fandtes ingen vej til at rette et
+    loebsfelt via forslag, og plan.json maa ikke rettes ved commit.
+    Kun felterne i RACE_FIELDS kan saettes; dato og navn er noeglen, ikke data.
+    """
+    progs = sim.get("programs")
+    prog = progs.get(ch["programId"]) if isinstance(progs, dict) else None
+    if not isinstance(prog, dict):
+        raise ValueError(f"set_race: program {ch['programId']!r} findes ikke i plan.programs")
+    races = prog.get("races") or []
+    hit = [r for r in races if r.get("date") == ch["date"]]
+    if not hit:
+        raise ValueError(f"set_race: intet loeb paa {ch['date']} i {ch['programId']}")
+    if len(hit) > 1:
+        raise ValueError(f"set_race: flere loeb paa {ch['date']} — kan ikke entydigt rettes")
+    race = hit[0]
+    for k, v in ch["race"].items():
+        if v is None:
+            race.pop(k, None)
+        else:
+            race[k] = v
+    return race
+
+
 def _apply_weight_plan(sim: dict, ch: dict) -> dict:
     """Fletter ch['weightPlan'] ind i sim['programs'][programId]['weightPlan'] og
     tjekker den samlede glidesti (targetDate efter cutStartsFrom)."""
@@ -835,6 +880,45 @@ def week_library_ids(plan: dict, athlete: str, week_start_iso: str) -> list:
     return out
 
 
+def week_cycling_loads(plan: dict, athlete: str, week_start_iso: str) -> list:
+    """(etiket, load) for ALLE cykelpas i ugen — ogsaa udendoers uden libraryId.
+    Kendt kaelderpas -> bike_library.load_of. Ellers friel.entry_load, der
+    klassificerer paa pasnavn. Tilfoejet 17/12-2026, fordi week_library_ids()
+    kun saa kaelderpas og dermed lod lejrugernes haarde pas passere kvoten.
+    """
+    from . import friel as _friel
+    start = date.fromisoformat(week_start_iso)
+    known = set(bike_library.ids())
+    prog = _programs.active_program(plan) or {}
+    race_dates = {r.get("date") for r in (prog.get("races") or []) if r.get("date")}
+    out = []
+    for d in plan["athletes"][athlete]["days"]:
+        dd = date.fromisoformat(d["date"])
+        if not (0 <= (dd - start).days < 7):
+            continue
+        for e in d.get("entries") or []:
+            wo = e.get("workout")
+            if not wo:
+                continue
+            lid = e.get("libraryId")
+            if lid in known:
+                out.append((lid, bike_library.load_of(lid)))
+                continue
+            if (wo.get("type") or "") not in ("Ride", "VirtualRide", "GravelRide",
+                                              "MountainBike", "Gravel"):
+                continue
+            # Selve loebet er ugens haarde pas, ikke et moderat traeningspas.
+            # Uden dette blev Stelvio klassificeret moderat og sprang uge 39's
+            # kvote (haard 1, moderat 0).
+            if d["date"] in race_dates:
+                out.append((wo.get("name") or "loeb", "haard"))
+                continue
+            ld = _friel.entry_load(e)
+            if ld:
+                out.append((wo.get("name") or "udendoers tur", ld))
+    return out
+
+
 def check_weeks(plan: dict, dates: list, athlete: str = "kennet") -> list:
     """bike_library.check_week() for hver programuge de ændrede datoer rammer.
     Returnerer [(ugelabel, [advarsler])] — kun uger med brud."""
@@ -845,7 +929,7 @@ def check_weeks(plan: dict, dates: list, athlete: str = "kennet") -> list:
             weeks[k] = True
     out = []
     for (_pid, w, ws) in sorted(weeks, key=lambda k: k[2]):
-        warn = bike_library.check_week(week_library_ids(plan, athlete, ws))
+        warn = bike_library.check_week_pairs(week_cycling_loads(plan, athlete, ws))
         if warn:
             out.append((f"uge {w} ({ws})", warn))
     return out

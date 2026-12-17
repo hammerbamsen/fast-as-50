@@ -157,3 +157,27 @@ def test_katalog_uden_advarsel_ved_lovlig_uge():
     from . import coach
     line = coach.build_bike_library_line(6, ["vo2_5x3", "z2_grundtur_80"])
     assert "ADVARSEL" not in line
+
+
+# ── Kvoten skal ogsaa se udendoers pas (17/12-2026) ─────────────────────────
+# week_library_ids() saa kun kaelderpas, saa Sa Calobra PR-forsoeget, bjergtempoet
+# paa Mallorca og Stelvio-watt-dagene passerede kvoten usynligt.
+
+def test_check_week_pairs_taeller_udendoers_med():
+    pairs = [("tae_2x20", "haard"),
+             ("Cykel Sa Calobra PR-forsøg", "haard"),
+             ("Cykel bjergtempo 2 x 45 Mallorca", "haard")]
+    warn = B.check_week_pairs(pairs)
+    assert warn and "3 hårde" in warn[0]
+    assert "Cykel Sa Calobra PR-forsøg" in warn[0]
+
+
+def test_check_week_pairs_lovlig_uge_giver_ingen_advarsel():
+    assert B.check_week_pairs([("tae_2x20", "haard"),
+                                ("Cykel bjergtempo 2 x 45 Mallorca", "moderat"),
+                                ("z2_grundtur_80", "let")]) == []
+
+
+def test_check_week_er_uaendret_for_rene_id_lister():
+    assert B.check_week(["tae_2x20", "ss_3x15", "z2_grundtur_80"]) == []
+    assert B.check_week(["tae_2x20", "tae_3x12", "vo2_4x4"])
