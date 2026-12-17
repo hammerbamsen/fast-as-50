@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-17-ftp-test-og-ugemaal",
+  "createdAt": "2026-12-17T08:50:00Z",
+  "createdBy": "claude",
+  "title": "FTP-test til KU7, hviledag 18/2 og ugemål rettet til nyt load-grundlag",
+  "note": "Efter rettelsen af _LOAD_IF2 (svøm 0,20, styrke 0,28, løb 0,62) og re-synken af fremtidige uger er alle planlagte ugesummer faldet 20-80 TSS. tssTarget rettes til det ugerne faktisk indeholder, så compliance måles på samme grundlag. Japan-ugerne 21-22 og uge 30 er bevidst IKKE rettet — se summary.",
+  "summary": [
+    "16/2: VO2 5×3 → FTP-test 20 min. Zonerne er fra 8/10 og holdt i fem måneder",
+    "18/2: hviledag — KU7 havde nul helt frie dage",
+    "tssTarget rettet i 11 uger til faktisk indhold på nyt load-grundlag",
+    "KU11 (lejr) hævet 680 → 855: det er det ugen beder om, og gaten skal flage på det tal",
+    "IKKE rettet: uge 21-22 (Japan) — afhænger af om skidage registreres",
+    "IKKE rettet: uge 30 (KU13) — BUILD-uge med kun 330 TSS indhold mod mål 520. Hul i indholdet, ikke i målet"
+  ],
+  "status": "pending",
+  "changes": [
+    {
+      "date": "2027-02-16",
+      "action": "set_day",
+      "entries": [
+        {
+          "libraryId": "test_ftp20",
+          "workout": {
+            "name": "FaF 0 Test - FTP 20 min",
+            "type": "Ride",
+            "moving_time": 3180,
+            "description": "- Varm-op 10m ramp 45-70% FTP\n\n3x \n- Aktivering 1m 100% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 55% FTP\n- Sidste rolige minutter 5m 65% FTP\n- 20 MIN TEST — jævn maksindsats. Første 5 min skal føles for let. 20m freeride\n- Cool-down 7m ramp 60-40% FTP\n\nFORMÅL: Nulpunkt. Alt i biblioteket skalerer efter den. Køres indendørs, altid — samme trainer, samme blæseropsætning, samme tid på dagen.\n\n⚠ IKKE ERG-MODE — du styrer selv effekten.\n\nIKKE ERG — du skal selv styre effekten. Nyt FTP = 95% af 20-min snit. Begge blæsere på. Du undervurderer dig selv: læg ud 5 W over det du tror.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "reps": 3,
+                  "text": "3x",
+                  "steps": [
+                    {
+                      "power": {
+                        "start": 100,
+                        "end": 100,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Aktivering 100% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 55,
+                        "end": 55,
+                        "units": "%ftp"
+                      },
+                      "duration": 60,
+                      "text": "Pause 55% FTP"
+                    }
+                  ]
+                },
+                {
+                  "power": {
+                    "start": 55,
+                    "end": 55,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Let 55% FTP"
+                },
+                {
+                  "power": {
+                    "start": 65,
+                    "end": 65,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Sidste rolige minutter 65% FTP"
+                },
+                {
+                  "text": "20 MIN TEST — jævn maksindsats. Første 5 min skal føles for let.",
+                  "duration": 1200
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 60,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 420,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-02-18",
+      "action": "set_day",
+      "entries": [
+        {
+          "workout": null,
+          "note": "Fri. Hviledag i BUILD-ugen — Friel 5+2: mindst én helt fri dag."
+        }
+      ]
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 15,
+      "tssTarget": 445
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 16,
+      "tssTarget": 230
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 17,
+      "tssTarget": 320
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 18,
+      "tssTarget": 495
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 19,
+      "tssTarget": 435
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 20,
+      "tssTarget": 430
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 24,
+      "tssTarget": 440,
+      "purpose": "Early Base 6/6. FTP-test tir 16/2 erstatter VO2 5×3 — zonerne er fra 8/10 og fem måneder gamle, og både martslejren og foråret bygger på dem. Tærskel 2×20 fre (72 t efter testen), hviledag tor 18/2, Langtur 4 t søn. Sæt nye zoner med set_zones efter testen; den vil læse lavt efter Japan, og det er meningen."
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 26,
+      "tssTarget": 230
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 27,
+      "tssTarget": 250
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 28,
+      "tssTarget": 855,
+      "purpose": "Lejr #1 Mallorca: volumen, ét kvalitetspas (Sa Calobra tempo-benchmark tir). tssTarget hævet fra 680 til 855, fordi det er det ugen faktisk beder om — seks ture på seks dage, 18,5 timer. CTL-ramp og TSB-gulv skal flage på det rigtige tal, ikke på et for lavt mål."
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 29,
+      "tssTarget": 305
+    }
+  ]
+}
