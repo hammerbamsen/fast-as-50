@@ -662,7 +662,11 @@ def delete_existing(session, dt):
 # Z2-loeb 5 pas -> 61-67, median 62 (var 55). Ride 0,45 er bekraeftet: Grundtur
 # 80 planlagt 60, koert 58. Hike/Walk urOErt. Svoemtallet hviler paa tre pas.
 _LOAD_IF2 = {"Ride":0.45,"VirtualRide":0.45,"Run":0.62,"Swim":0.20,
-             "OpenWaterSwim":0.20,"WeightTraining":0.28,"Hike":0.18,"Walk":0.12}
+             "OpenWaterSwim":0.20,"WeightTraining":0.28,"Hike":0.18,"Walk":0.12,
+             # Alpint skiloeb 17/12-2026: sat til samme faktor som gang (0,12),
+             # fordi en liftdag er lange pauser og korte nedfarter. INGEN maalinger
+             # paa Kennet endnu -- efterses efter de foerste skidage i Japan.
+             "AlpineSki":0.12, "BackcountrySki":0.18, "NordicSki":0.30}
 
 def estimate_load(wo):
     hours = wo.get("moving_time", 3600) / 3600.0
