@@ -514,7 +514,7 @@
           "location": "Japan (ski)",
           "note": "Kennet og Eva i Japan 24/1-6/2 (Outlook). FTP-test flyttet til uge 24.",
           "wkgTarget": 3.75,
-          "purpose": "Japan 1/2: otte off-piste-dage 25/1-1/2, varieret 5/5/3/5/3/5/3 timer så der aldrig er to fulde dage i træk uden en kortere imellem. Omklassificeret fra RECOVERY til CAMP — 5 t off-piste er aerobt arbejde på højde med en lang bjergvandring, ikke hvile. Styrke 2× på hotellet. Registrér hver dag i Intervals.",
+          "purpose": "Japan 1/2: otte off-piste-dage 25/1-1/2 på 5/5/3/5/3/5/3/5 timer. Omklassificeret fra RECOVERY til CAMP — 5 t off-piste er aerobt arbejde på højde med en lang bjergvandring, ikke hvile. Tre dage står på 3 t for at holde CTL-rampen under det hårde loft på 8; otte fulde dage gav +8,1 og blev afvist af gaten. 25/1 og 26/1 er begge fulde dage. Styrke 2× på hotellet. Registrér hver dag i Intervals — CTL bygger på det du logger, ikke på det her.",
           "quota": {
             "haard": 0,
             "moderat": 0
@@ -564,8 +564,8 @@
           "tssTarget": 440,
           "location": "Gentofte",
           "wkgTarget": 3.95,
-          "purpose": "Early Base 6/6. FTP-test tir 16/2 erstatter VO2 5×3 — zonerne er fra 8/10 og fem måneder gamle, og både martslejren og foråret bygger på dem. Tærskel 2×20 fre (72 t efter testen), hviledag tor 18/2, Langtur 4 t søn. Sæt nye zoner med set_zones efter testen; den vil læse lavt efter Japan, og det er meningen.",
-          "note": "FTP-test tor 18/2 (flyttet fra uge 21 pga. Japan). Forventet ~292 W ved 68 kg = 4,3 W/kg. Vægtmål skal være nået 31/1.",
+          "purpose": "Late Base, første BUILD-uge. FTP-test tir 16/2 erstatter VO2 5×3 — zonerne er fra 8/10 og fem måneder gamle, og både martslejren og foråret bygger på dem. Tærskel 2×20 fre (72 t efter testen), hviledag tor 18/2, Langtur 4 t søn. Ugen har ingen VO2 — det er et bevidst valg, testen er ugens maksimale pas. Sæt nye zoner med set_zones efter testen.",
+          "note": "FTP-test tir 16/2, ikke tor 18/2 — torsdag er hviledag. Testen vil læse lavt efter tre uger uden cykel, og det er meningen: zonerne skal følge det du måler. Sæt ikke et forventet tal på forhånd.",
           "quota": {
             "haard": 2,
             "moderat": 0
@@ -664,7 +664,7 @@
           "blockType": "BUILD",
           "ctlTarget": 54,
           "ftpTarget": 283,
-          "tssTarget": 490,
+          "tssTarget": 505,
           "location": "Gentofte",
           "note": "Lejren er flyttet til uge 28 (KU11). Volumen-beslutningen fra 27/10-2026 ligger her — nu med data fra lejr #1.",
           "wkgTarget": 4.1,
@@ -16495,13 +16495,13 @@
               "note": "Styrke A."
             },
             {
-              "id": "f289ec3c",
-              "libraryId": "z2_aabnere_60",
+              "id": "32b971c8",
+              "libraryId": "z2_grundtur_80",
               "workout": {
-                "name": "FaF 1 Z2 - Aktivering 60",
+                "name": "FaF 1 Z2 - Grundtur 80",
                 "type": "Ride",
-                "moving_time": 3600,
-                "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 20m 62% FTP\n\n4x \n- Aktivering 95+ rpm 2m 85% FTP @ 95 rpm\n- Let 3m 48% FTP\n\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.\n\nBenene skal føles lette bagefter — ellers var det for hårdt. Ikke et træningspas.",
+                "moving_time": 4800,
+                "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
                 "workout_doc": {
                   "steps": [
                     {
@@ -16517,41 +16517,49 @@
                     },
                     {
                       "power": {
-                        "start": 62,
-                        "end": 62,
+                        "start": 66,
+                        "end": 66,
                         "units": "%ftp"
                       },
-                      "duration": 1200,
-                      "text": "Zone 2 62% FTP"
+                      "duration": 1500,
+                      "text": "Zone 2 66% FTP"
                     },
                     {
-                      "reps": 4,
-                      "text": "4x",
-                      "steps": [
-                        {
-                          "power": {
-                            "start": 85,
-                            "end": 85,
-                            "units": "%ftp"
-                          },
-                          "duration": 120,
-                          "text": "Aktivering 95+ rpm 85% FTP",
-                          "cadence": {
-                            "start": 95,
-                            "end": 95,
-                            "units": "rpm"
-                          }
-                        },
-                        {
-                          "power": {
-                            "start": 48,
-                            "end": 48,
-                            "units": "%ftp"
-                          },
-                          "duration": 180,
-                          "text": "Let 48% FTP"
-                        }
-                      ]
+                      "power": {
+                        "start": 70,
+                        "end": 70,
+                        "units": "%ftp"
+                      },
+                      "duration": 300,
+                      "text": "Kadence 100 70% FTP",
+                      "cadence": {
+                        "start": 100,
+                        "end": 100,
+                        "units": "rpm"
+                      }
+                    },
+                    {
+                      "power": {
+                        "start": 66,
+                        "end": 66,
+                        "units": "%ftp"
+                      },
+                      "duration": 1500,
+                      "text": "Zone 2 66% FTP"
+                    },
+                    {
+                      "power": {
+                        "start": 70,
+                        "end": 70,
+                        "units": "%ftp"
+                      },
+                      "duration": 300,
+                      "text": "Kadence 100 70% FTP",
+                      "cadence": {
+                        "start": 100,
+                        "end": 100,
+                        "units": "rpm"
+                      }
                     },
                     {
                       "ramp": true,
@@ -16566,8 +16574,7 @@
                     }
                   ]
                 }
-              },
-              "note": "Aktivering efter aflastningsugen."
+              }
             }
           ]
         },
@@ -18341,7 +18348,7 @@
         "location": "Japan (ski)",
         "note": "Kennet og Eva i Japan 24/1-6/2 (Outlook). FTP-test flyttet til uge 24.",
         "wkgTarget": 3.75,
-        "purpose": "Japan 1/2: otte off-piste-dage 25/1-1/2, varieret 5/5/3/5/3/5/3 timer så der aldrig er to fulde dage i træk uden en kortere imellem. Omklassificeret fra RECOVERY til CAMP — 5 t off-piste er aerobt arbejde på højde med en lang bjergvandring, ikke hvile. Styrke 2× på hotellet. Registrér hver dag i Intervals.",
+        "purpose": "Japan 1/2: otte off-piste-dage 25/1-1/2 på 5/5/3/5/3/5/3/5 timer. Omklassificeret fra RECOVERY til CAMP — 5 t off-piste er aerobt arbejde på højde med en lang bjergvandring, ikke hvile. Tre dage står på 3 t for at holde CTL-rampen under det hårde loft på 8; otte fulde dage gav +8,1 og blev afvist af gaten. 25/1 og 26/1 er begge fulde dage. Styrke 2× på hotellet. Registrér hver dag i Intervals — CTL bygger på det du logger, ikke på det her.",
         "quota": {
           "haard": 0,
           "moderat": 0
@@ -18391,8 +18398,8 @@
         "tssTarget": 520,
         "location": "Gentofte",
         "wkgTarget": 3.95,
-        "purpose": "Early Base 6/6. FTP-test tir 16/2 erstatter VO2 5×3 — zonerne er fra 8/10 og fem måneder gamle, og både martslejren og foråret bygger på dem. Tærskel 2×20 fre (72 t efter testen), hviledag tor 18/2, Langtur 4 t søn. Sæt nye zoner med set_zones efter testen; den vil læse lavt efter Japan, og det er meningen.",
-        "note": "FTP-test tor 18/2 (flyttet fra uge 21 pga. Japan). Forventet ~292 W ved 68 kg = 4,3 W/kg. Vægtmål skal være nået 31/1.",
+        "purpose": "Late Base, første BUILD-uge. FTP-test tir 16/2 erstatter VO2 5×3 — zonerne er fra 8/10 og fem måneder gamle, og både martslejren og foråret bygger på dem. Tærskel 2×20 fre (72 t efter testen), hviledag tor 18/2, Langtur 4 t søn. Ugen har ingen VO2 — det er et bevidst valg, testen er ugens maksimale pas. Sæt nye zoner med set_zones efter testen.",
+        "note": "FTP-test tir 16/2, ikke tor 18/2 — torsdag er hviledag. Testen vil læse lavt efter tre uger uden cykel, og det er meningen: zonerne skal følge det du måler. Sæt ikke et forventet tal på forhånd.",
         "quota": {
           "haard": 2,
           "moderat": 0
