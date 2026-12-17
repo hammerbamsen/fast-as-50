@@ -425,3 +425,7 @@
 - **fredag 2027-01-15** (uge 19, apply_proposal): Svøm 1500m let teknisk (45 min) → Svøm 1500m let teknisk (45 min); Styrke A · Functional 4 · 3 runder (45 min)
 - **lørdag 2027-01-16** (uge 19, apply_proposal): Styrke A · Functional 4 · 3 runder (45 min) → hviledag
 - **søndag 2027-01-17** (uge 19, apply_proposal): FaF 1 Z2 - Langtur 4 t (240 min) [langt] → FaF 1 Z2 - Langtur 3 t (180 min) [langt]
+
+### Planændring 17/12 10:45
+- **tirsdag 2027-02-16** (uge 24, apply_proposal): FaF 5 VO2 - 5 x 3 (71 min) [hårdt] → FaF 0 Test - FTP 20 min (53 min)
+- **torsdag 2027-02-18** (uge 24, apply_proposal): FaF 1 Z2 - Rolig 60 (60 min) → hviledag
