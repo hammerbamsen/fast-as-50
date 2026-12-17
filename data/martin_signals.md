@@ -485,3 +485,32 @@
 - **torsdag 2027-04-29** (uge 34, apply_proposal): hviledag → FaF 3 SS - 3 x 15 (84 min)
 - **lørdag 2027-05-01** (uge 34, apply_proposal): hviledag → Styrke B · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Grundtur 80 (80 min)
 - **søndag 2027-05-02** (uge 34, apply_proposal): hviledag → FaF 1 Z2 - Langtur 3 t (180 min) [langt]
+
+### Planændring 17/12 12:21
+- **mandag 2027-05-03** (uge 35, apply_proposal): hviledag → Styrke A · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-05-04** (uge 35, apply_proposal): hviledag → FaF 3 SS - 3 x 15 (84 min)
+- **onsdag 2027-05-05** (uge 35, apply_proposal): hviledag → Løb Z2 40 min (40 min); Svøm 1500m let teknisk (45 min)
+- **fredag 2027-05-07** (uge 35, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
+- **lørdag 2027-05-08** (uge 35, apply_proposal): hviledag → FaF 2 Dur - Kvalitet sent 3 x 8 (5 t) (300 min) [langt]
+- **mandag 2027-05-10** (uge 36, apply_proposal): hviledag → Cykel Z2 180 min Mallorca (180 min) [langt]
+- **tirsdag 2027-05-11** (uge 36, apply_proposal): hviledag → Cykel Stelvio-watt stigninger Mallorca (240 min) [langt]
+- **onsdag 2027-05-12** (uge 36, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); Cykel Z2 120 min Mallorca (120 min) [langt]
+- **torsdag 2027-05-13** (uge 36, apply_proposal): hviledag → Cykel Z2 330 min Mallorca (330 min) [langt]
+- **søndag 2027-05-16** (uge 36, apply_proposal): hviledag → FaF 1 Z2 - Rolig 60 (60 min)
+- **mandag 2027-05-17** (uge 37, apply_proposal): hviledag → Styrke A · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-05-18** (uge 37, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
+- **onsdag 2027-05-19** (uge 37, apply_proposal): hviledag → Løb Z2 40 min (40 min); Svøm 1500m let teknisk (45 min)
+- **fredag 2027-05-21** (uge 37, apply_proposal): hviledag → FaF 4 Tær - 2 x 20 (79 min)
+- **lørdag 2027-05-22** (uge 37, apply_proposal): hviledag → Styrke B · Functional 4 · 3 runder (45 min)
+- **søndag 2027-05-23** (uge 37, apply_proposal): hviledag → FaF 1 Z2 - Langtur 3 t (180 min) [langt]
+- **mandag 2027-05-24** (uge 38, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-05-25** (uge 38, apply_proposal): hviledag → FaF 4 Tær - 3 x 12 (77 min)
+- **torsdag 2027-05-27** (uge 38, apply_proposal): hviledag → FaF 1 Z2 - Aktivering 60 (60 min)
+- **lørdag 2027-05-29** (uge 38, apply_proposal): hviledag → Styrke B · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Grundtur 80 (80 min)
+- **søndag 2027-05-30** (uge 38, apply_proposal): hviledag → FaF 1 Z2 - Lang Z2 2 t (130 min) [langt]
+- **tirsdag 2027-06-01** (uge 39, apply_proposal): hviledag → FaF 1 Z2 - Rolig 60 (60 min)
+- **onsdag 2027-06-02** (uge 39, apply_proposal): hviledag → FaF 1 Z2 - Aktivering 60 (60 min)
+- **fredag 2027-06-04** (uge 39, apply_proposal): hviledag → FaF 1 Z2 - Rolig 60 (60 min)
+- **søndag 2027-06-06** (uge 39, apply_proposal): hviledag → Stelvio Gran Fondo — 130 km / 4.500 hm (330 min) [langt]
+- **torsdag 2027-06-10** (uge 40, apply_proposal): hviledag → FaF 1 Z2 - Rolig 60 (60 min)
+- **lørdag 2027-06-12** (uge 40, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
