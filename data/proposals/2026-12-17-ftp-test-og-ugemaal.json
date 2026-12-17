@@ -3,14 +3,14 @@
   "createdAt": "2026-12-17T08:50:00Z",
   "createdBy": "claude",
   "title": "FTP-test til KU7, hviledag 18/2 og ugemål rettet til nyt load-grundlag",
-  "note": "Efter rettelsen af _LOAD_IF2 (svøm 0,20, styrke 0,28, løb 0,62) og re-synken af fremtidige uger er alle planlagte ugesummer faldet 20-80 TSS. tssTarget rettes til det ugerne faktisk indeholder, så compliance måles på samme grundlag. Japan-ugerne 21-22 og uge 30 er bevidst IKKE rettet — se summary.",
+  "note": "Efter rettelsen af _LOAD_IF2 (svøm 0,20, styrke 0,28, løb 0,62) og re-synken af fremtidige uger er alle planlagte ugesummer faldet 20-80 TSS. tssTarget rettes til det ugerne faktisk indeholder, så compliance måles på samme grundlag. Japan-ugerne 21-22 og uge 30 er bevidst IKKE rettet — se summary. Uge 27 og 28 er taget ud efter at gaten afviste forslaget: hæves lejrens mål til de 855 den faktisk indeholder, giver det CTL-ramp +12,1 (hårdt loft 8) og TSB -44,1 (campgulv -35). Lejren skal skæres til ca. 660, og det afhænger af Japan-spørgsmålet.",
   "summary": [
     "16/2: VO2 5×3 → FTP-test 20 min. Zonerne er fra 8/10 og holdt i fem måneder",
     "18/2: hviledag — KU7 havde nul helt frie dage",
     "tssTarget rettet i 11 uger til faktisk indhold på nyt load-grundlag",
-    "KU11 (lejr) hævet 680 → 855: det er det ugen beder om, og gaten skal flage på det tal",
     "IKKE rettet: uge 21-22 (Japan) — afhænger af om skidage registreres",
-    "IKKE rettet: uge 30 (KU13) — BUILD-uge med kun 330 TSS indhold mod mål 520. Hul i indholdet, ikke i målet"
+    "IKKE rettet: uge 30 (KU13) — BUILD-uge med kun 330 TSS indhold mod mål 520. Hul i indholdet, ikke i målet",
+    "IKKE rettet: uge 27-28 — gaten afviste. Lejren skal skæres til ca. 660 TSS først"
   ],
   "status": "pending",
   "changes": [
@@ -159,19 +159,6 @@
       "programId": "tds-2027",
       "week": 26,
       "tssTarget": 230
-    },
-    {
-      "action": "set_week_targets",
-      "programId": "tds-2027",
-      "week": 27,
-      "tssTarget": 250
-    },
-    {
-      "action": "set_week_targets",
-      "programId": "tds-2027",
-      "week": 28,
-      "tssTarget": 855,
-      "purpose": "Lejr #1 Mallorca: volumen, ét kvalitetspas (Sa Calobra tempo-benchmark tir). tssTarget hævet fra 680 til 855, fordi det er det ugen faktisk beder om — seks ture på seks dage, 18,5 timer. CTL-ramp og TSB-gulv skal flage på det rigtige tal, ikke på et for lavt mål."
     },
     {
       "action": "set_week_targets",
