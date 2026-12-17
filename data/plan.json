@@ -510,11 +510,11 @@
           "blockType": "RECOVERY",
           "ctlTarget": 55,
           "ftpTarget": 263,
-          "tssTarget": 200,
+          "tssTarget": 250,
           "location": "Japan (ski)",
           "note": "Kennet og Eva i Japan 24/1-6/2 (Outlook). FTP-test flyttet til uge 24.",
           "wkgTarget": 3.75,
-          "purpose": "Early Base 4/6. Japan 1/2: ski hele dagen tæller som aerob Z2 — registrér hver skidag i Intervals med varighed og RPE, ellers falder CTL. Styrke 2× på hotellet, ingen cykel.",
+          "purpose": "Early Base 4/6. Japan 1/2: 7 skidage lagt ind som planlagte pas á 3 t (AlpineSki, faktor 0,12 = samme som gang). Styrke 2× på hotellet, ingen cykel. Registrér hver skidag i Intervals — passene er planlagte, men CTL bygger på det du faktisk logger.",
           "quota": {
             "haard": 0,
             "moderat": 0
@@ -527,10 +527,10 @@
           "blockType": "RECOVERY",
           "ctlTarget": 51,
           "ftpTarget": 263,
-          "tssTarget": 200,
+          "tssTarget": 225,
           "location": "Japan (ski)",
           "wkgTarget": 3.75,
-          "purpose": "Early Base 5/6. Japan 2/2, hjem lør 6/2. Registrér skidagene som i uge 4. Styrke 2× på hotellet. Søndag 7/2 åbner 60 min.",
+          "purpose": "Early Base 5/6. Japan 2/2: 5 skidage á 3 t, styrke 2×, hjemrejse lør 6/2, Aktivering 60 søn 7/2.",
           "note": "Cut slutter 31/1: fra februar vedligehold i 7 mdr.",
           "quota": {
             "haard": 0,
@@ -612,10 +612,10 @@
           "blockType": "RECOVERY",
           "ctlTarget": 59,
           "ftpTarget": 274,
-          "tssTarget": 380,
+          "tssTarget": 250,
           "location": "Gentofte",
           "wkgTarget": 3.95,
-          "purpose": "Late Base 4/6. Nedtrapning før lejr #1. Lørdag Z2 90 min. Søndag 14/3 rejsedag. FTP-testen er flyttet til fre 26/3, efter lejren.",
+          "purpose": "Late Base 5/6, aflastning efter Hegnet Half. tssTarget rettet 380 → 250 til ugens faktiske indhold.",
           "note": "Forlejr-aflastning foer lejr #1 (var BUILD). Friel 2. udgave: R&R efter to belastningsuger, og moed ikke en belastningsblok traet — Sa Calobra-benchmarken ligger paa dag 2 af lejren.",
           "quota": {
             "haard": 1,
@@ -629,10 +629,10 @@
           "blockType": "CAMP",
           "ctlTarget": 66,
           "ftpTarget": 274,
-          "tssTarget": 680,
+          "tssTarget": 655,
           "location": "Mallorca",
           "wkgTarget": 3.95,
-          "purpose": "Lejr #1 Mallorca: 18-22 t aerob tærskel. Ét hårdt pas = VO2 på stigning tir, friske ben.",
+          "purpose": "Lejr #1 Mallorca: volumen, ét kvalitetspas (Sa Calobra tempo-benchmark tir). Skåret fra 855 til 655 TSS efter at gaten afviste 855 med CTL-ramp +12,1 og TSB −44,1. Ons 17/3 er uden tur (kun styrke) og søn 21/3 er hjemrejse — to aflastningsdage i lejren. Tor og lør er 3,5 t i stedet for 4 og 4,5.",
           "note": "LEJR #1 Mallorca 14-21/3 (booket 27/11-2026). Volumen- og baselejr: 18-22 t, lange Z2-ture 4-5 t i bjergene. ETT haardt pas: Sa Calobra som tempo-benchmark tir 16/3 paa friske ben — ikke PR-forsoeg. Friel 2. udgave (maj 2026): en lejr oeger VARIGHED, ikke varighed og intensitet samtidig. Lette dage = kun Z1-2.",
           "keySession": "Sa Calobra tempo-benchmark tir 16/3",
           "quota": {
@@ -13472,8 +13472,13 @@
           "date": "2027-01-25",
           "entries": [
             {
-              "id": "3324e8fc",
-              "workout": null,
+              "id": "323f8dd9",
+              "workout": {
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
+              },
               "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
@@ -13482,20 +13487,14 @@
           "date": "2027-01-26",
           "entries": [
             {
-              "id": "2db19b4b",
-              "workout": null,
-              "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
-            },
-            {
-              "id": "5a1495fc",
-              "templateId": "styrke-fs4-a-2r",
+              "id": "da680337",
               "workout": {
-                "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride",
-                "moving_time": 1500,
-                "name": "Styrke A · Functional 4 · 2 runder",
-                "type": "WeightTraining"
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
               },
-              "note": "Hotelstyrke, 2 runder."
+              "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
         },
@@ -13503,8 +13502,13 @@
           "date": "2027-01-27",
           "entries": [
             {
-              "id": "5896da8d",
-              "workout": null,
+              "id": "3206c24a",
+              "workout": {
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
+              },
               "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
@@ -13513,8 +13517,13 @@
           "date": "2027-01-28",
           "entries": [
             {
-              "id": "5a4c2b18",
-              "workout": null,
+              "id": "29bb3e19",
+              "workout": {
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
+              },
               "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
@@ -13523,20 +13532,14 @@
           "date": "2027-01-29",
           "entries": [
             {
-              "id": "7684e933",
-              "workout": null,
-              "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
-            },
-            {
-              "id": "9c84a9c4",
-              "templateId": "styrke-fs4-b-2r",
+              "id": "0c8e6c1c",
               "workout": {
-                "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride",
-                "moving_time": 1500,
-                "name": "Styrke B · Functional 4 · 2 runder",
-                "type": "WeightTraining"
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
               },
-              "note": "Hotelstyrke, 2 runder."
+              "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
         },
@@ -13544,8 +13547,13 @@
           "date": "2027-01-30",
           "entries": [
             {
-              "id": "4df7e4b1",
-              "workout": null,
+              "id": "16fea7ab",
+              "workout": {
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
+              },
               "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
@@ -13554,8 +13562,13 @@
           "date": "2027-01-31",
           "entries": [
             {
-              "id": "07dbc272",
-              "workout": null,
+              "id": "44bb9da0",
+              "workout": {
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
+              },
               "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
@@ -13564,8 +13577,13 @@
           "date": "2027-02-01",
           "entries": [
             {
-              "id": "837bd9a3",
-              "workout": null,
+              "id": "92e72a6c",
+              "workout": {
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
+              },
               "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
@@ -13574,20 +13592,14 @@
           "date": "2027-02-02",
           "entries": [
             {
-              "id": "cfbbcde9",
-              "workout": null,
-              "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
-            },
-            {
-              "id": "6b902c17",
-              "templateId": "styrke-fs4-a-2r",
+              "id": "bbab5cae",
               "workout": {
-                "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride",
-                "moving_time": 1500,
-                "name": "Styrke A · Functional 4 · 2 runder",
-                "type": "WeightTraining"
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
               },
-              "note": "Hotelstyrke, 2 runder."
+              "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
         },
@@ -13595,8 +13607,13 @@
           "date": "2027-02-03",
           "entries": [
             {
-              "id": "7c818d38",
-              "workout": null,
+              "id": "18922057",
+              "workout": {
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
+              },
               "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
@@ -13605,20 +13622,14 @@
           "date": "2027-02-04",
           "entries": [
             {
-              "id": "90cf120d",
-              "workout": null,
-              "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
-            },
-            {
-              "id": "c3603ee8",
-              "templateId": "styrke-fs4-b-2r",
+              "id": "ca385713",
               "workout": {
-                "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride",
-                "moving_time": 1500,
-                "name": "Styrke B · Functional 4 · 2 runder",
-                "type": "WeightTraining"
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
               },
-              "note": "Hotelstyrke, 2 runder."
+              "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
         },
@@ -13626,8 +13637,13 @@
           "date": "2027-02-05",
           "entries": [
             {
-              "id": "aa5a193c",
-              "workout": null,
+              "id": "5d4345a8",
+              "workout": {
+                "name": "Ski Z2 3 t",
+                "type": "AlpineSki",
+                "moving_time": 10800,
+                "description": "- Skidag i Z1-Z2. Varighed er maalet, ikke intensitet."
+              },
               "note": "Ski hele dagen — tæller som aerob Z2. Registrér dagen i Intervals: varighed og følt belastning (RPE). Uden registrering falder CTL to uger i træk uden grund."
             }
           ]
@@ -15882,50 +15898,6 @@
               },
               "templateId": "styrke-fs4-a-2r",
               "note": "Styrke A på lejren. Hotellets udstyr eller kropsvægt."
-            },
-            {
-              "id": "e957f6d8",
-              "workout": {
-                "name": "Cykel Z2 150 min Mallorca",
-                "type": "Ride",
-                "moving_time": 9000,
-                "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 135m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
-                "workout_doc": {
-                  "steps": [
-                    {
-                      "ramp": true,
-                      "power": {
-                        "start": 45,
-                        "end": 68,
-                        "units": "%ftp"
-                      },
-                      "duration": 600,
-                      "warmup": true,
-                      "text": "Varm-op"
-                    },
-                    {
-                      "text": "Aerob base 56-76% FTP",
-                      "power": {
-                        "start": 56,
-                        "end": 76,
-                        "units": "%ftp"
-                      },
-                      "duration": 8100
-                    },
-                    {
-                      "ramp": true,
-                      "power": {
-                        "start": 68,
-                        "end": 45,
-                        "units": "%ftp"
-                      },
-                      "duration": 300,
-                      "cooldown": true
-                    }
-                  ]
-                }
-              },
-              "note": "Let dag efter benchmarken. Kun Z1-2."
             }
           ]
         },
@@ -15933,12 +15905,12 @@
           "date": "2027-03-18",
           "entries": [
             {
-              "id": "d497a3d7",
+              "id": "e96c2dfb",
               "workout": {
-                "name": "Cykel Z2 240 min Mallorca",
+                "name": "Cykel Z2 210 min Mallorca",
                 "type": "Ride",
-                "moving_time": 14400,
-                "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 225m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+                "moving_time": 12600,
+                "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 195m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
                 "workout_doc": {
                   "steps": [
                     {
@@ -15959,7 +15931,7 @@
                         "end": 76,
                         "units": "%ftp"
                       },
-                      "duration": 13500
+                      "duration": 11700
                     },
                     {
                       "ramp": true,
@@ -15974,7 +15946,7 @@
                   ]
                 }
               },
-              "note": "Lang Z2 i bjergene. Varighed er målet, ikke watt."
+              "note": "Lang Z2 i bjergene. Varighed er maalet, ikke watt."
             }
           ]
         },
@@ -15993,12 +15965,12 @@
               "note": "Styrke B — lagt fredag, så lørdagens 4,5 t er på friske ben."
             },
             {
-              "id": "3d2530d9",
+              "id": "8890ae27",
               "workout": {
-                "name": "Cykel Z2 120 min Mallorca",
+                "name": "Cykel Z2 90 min Mallorca",
                 "type": "Ride",
-                "moving_time": 7200,
-                "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 105m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+                "moving_time": 5400,
+                "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 75m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
                 "workout_doc": {
                   "steps": [
                     {
@@ -16019,7 +15991,7 @@
                         "end": 76,
                         "units": "%ftp"
                       },
-                      "duration": 6300
+                      "duration": 4500
                     },
                     {
                       "ramp": true,
@@ -16034,7 +16006,7 @@
                   ]
                 }
               },
-              "note": "Kort og let. Ben til i morgen."
+              "note": "Kort Z2 dagen foer den lange."
             }
           ]
         },
@@ -16042,12 +16014,12 @@
           "date": "2027-03-20",
           "entries": [
             {
-              "id": "615d2a86",
+              "id": "0fbc22e3",
               "workout": {
-                "name": "Cykel Z2 270 min Mallorca",
+                "name": "Cykel Z2 210 min Mallorca",
                 "type": "Ride",
-                "moving_time": 16200,
-                "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 255m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+                "moving_time": 12600,
+                "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 195m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
                 "workout_doc": {
                   "steps": [
                     {
@@ -16068,7 +16040,7 @@
                         "end": 76,
                         "units": "%ftp"
                       },
-                      "duration": 15300
+                      "duration": 11700
                     },
                     {
                       "ramp": true,
@@ -16083,7 +16055,7 @@
                   ]
                 }
               },
-              "note": "Lejrens længste. 4,5 t Z2 — spis fra time ét."
+              "note": "Lejrens laengste. Varighed er maalet, ikke watt."
             }
           ]
         },
@@ -18289,7 +18261,7 @@
         "location": "Japan (ski)",
         "note": "Kennet og Eva i Japan 24/1-6/2 (Outlook). FTP-test flyttet til uge 24.",
         "wkgTarget": 3.75,
-        "purpose": "Early Base 4/6. Japan 1/2: ski hele dagen tæller som aerob Z2 — registrér hver skidag i Intervals med varighed og RPE, ellers falder CTL. Styrke 2× på hotellet, ingen cykel.",
+        "purpose": "Early Base 4/6. Japan 1/2: 7 skidage lagt ind som planlagte pas á 3 t (AlpineSki, faktor 0,12 = samme som gang). Styrke 2× på hotellet, ingen cykel. Registrér hver skidag i Intervals — passene er planlagte, men CTL bygger på det du faktisk logger.",
         "quota": {
           "haard": 0,
           "moderat": 0
@@ -18305,7 +18277,7 @@
         "tssTarget": 200,
         "location": "Japan (ski)",
         "wkgTarget": 3.75,
-        "purpose": "Early Base 5/6. Japan 2/2, hjem lør 6/2. Registrér skidagene som i uge 4. Styrke 2× på hotellet. Søndag 7/2 åbner 60 min.",
+        "purpose": "Early Base 5/6. Japan 2/2: 5 skidage á 3 t, styrke 2×, hjemrejse lør 6/2, Aktivering 60 søn 7/2.",
         "note": "Cut slutter 31/1: fra februar vedligehold i 7 mdr.",
         "quota": {
           "haard": 0,
@@ -18390,7 +18362,7 @@
         "tssTarget": 530,
         "location": "Gentofte",
         "wkgTarget": 3.95,
-        "purpose": "Late Base 4/6. Nedtrapning før lejr #1. Lørdag Z2 90 min. Søndag 14/3 rejsedag. FTP-testen er flyttet til fre 26/3, efter lejren.",
+        "purpose": "Late Base 5/6, aflastning efter Hegnet Half. tssTarget rettet 380 → 250 til ugens faktiske indhold.",
         "note": "Forlejr-aflastning foer lejr #1 (var BUILD). Friel 2. udgave: R&R efter to belastningsuger, og moed ikke en belastningsblok traet — Sa Calobra-benchmarken ligger paa dag 2 af lejren.",
         "quota": {
           "haard": 1,
@@ -18407,7 +18379,7 @@
         "tssTarget": 560,
         "location": "Mallorca",
         "wkgTarget": 3.95,
-        "purpose": "Lejr #1 Mallorca: 18-22 t aerob tærskel. Ét hårdt pas = VO2 på stigning tir, friske ben.",
+        "purpose": "Lejr #1 Mallorca: volumen, ét kvalitetspas (Sa Calobra tempo-benchmark tir). Skåret fra 855 til 655 TSS efter at gaten afviste 855 med CTL-ramp +12,1 og TSB −44,1. Ons 17/3 er uden tur (kun styrke) og søn 21/3 er hjemrejse — to aflastningsdage i lejren. Tor og lør er 3,5 t i stedet for 4 og 4,5.",
         "note": "LEJR #1 Mallorca 14-21/3 (booket 27/11-2026). Volumen- og baselejr: 18-22 t, lange Z2-ture 4-5 t i bjergene. ETT haardt pas: Sa Calobra som tempo-benchmark tir 16/3 paa friske ben — ikke PR-forsoeg. Friel 2. udgave (maj 2026): en lejr oeger VARIGHED, ikke varighed og intensitet samtidig. Lette dage = kun Z1-2.",
         "keySession": "Sa Calobra tempo-benchmark tir 16/3",
         "quota": {
