@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-17-tsstarget-ku51-ku53",
+  "createdAt": "2026-12-17T08:30:00Z",
+  "createdBy": "claude",
+  "title": "tssTarget KU51 og KU53 rettet til det der faktisk ligger i ugerne",
+  "note": "Efter forslag 2026-12-17-qa-ku51-ku3 planlægger KU51 479 TSS mod mål 500, og KU53 368 mod mål 440, fordi bjergtempoet og nytårsløbet blev taget ud. Målene rettes, så compliance ikke viser en underopfyldelse der er bevidst. Tallene er Intervals' egne event-load pr. 17/12.",
+  "summary": [
+    "KU51 (uge 15): tssTarget 500 → 480",
+    "KU53 (uge 17): tssTarget 440 → 370"
+  ],
+  "status": "pending",
+  "changes": [
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 15,
+      "tssTarget": 480
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 17,
+      "tssTarget": 370
+    }
+  ]
+}
