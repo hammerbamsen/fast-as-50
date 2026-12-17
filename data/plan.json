@@ -937,11 +937,11 @@
           "blockType": "CAMP",
           "ctlTarget": 72,
           "ftpTarget": 293,
-          "tssTarget": 750,
-          "location": "Alperne",
-          "note": "LEJR #4 Alperne (tidligere fejlnummereret #2 — Mallorca var #1 marts, #2 april, #3 maj). Back-to-back bjergdage. CTL-peak. Gearing testes. FTP-test i lejren.",
+          "tssTarget": 745,
+          "location": "Gentofte",
+          "note": "Alpelejren IKKE booket pr. 17/12-2026 — ugen er skrevet som hjemmeuge. Bookes lejren inden 1/6, rettes den tilbage til Alperne med back-to-back bjergdage. blockType bliver CAMP, fordi det stadig er ugens belastningsblok.",
           "wkgTarget": 4.25,
-          "purpose": "Alpelejren: lørdag 24/7 er ti timer med over 4.000 hm — din eneste eksponering over otte timer før TdS, og generalprøven på fueling. De øvrige dage er korte med vilje: lejren tåler 750 TSS ved den CTL du reelt når, og de ti timer er 450 af dem. Back-to-back bjergdage tir+ons er derfor 2 t hver, ikke fem. Er lejren ikke booket 1/6, så kør de ti timer hjemme i stedet.",
+          "purpose": "Hjemmeuge i stedet for Alpelejren. Lørdag 24/7 er ti timer sammenhængende — din eneste eksponering over otte timer før TdS og generalprøven på fueling. Hjemme får du varigheden, ikke de 4.000 højdemeter. Bakkerepetitioner tir+ons som back-to-back, korte med vilje: ugen tåler 745 TSS, og de ti timer er 450 af dem. Bookes Alperne alligevel, retter vi tilbage.",
           "quota": {
             "haard": 2,
             "moderat": 2
@@ -1473,14 +1473,6 @@
       "travel_home_date": "2027-05-14",
       "label_home": "dagen efter hjemrejse fra Mallorca lejr #3",
       "label_during": "på Mallorca lejr #3 — løbsspecifik blok før Stelvio"
-    },
-    {
-      "label": "Alpelejr #4",
-      "start": "2027-07-19",
-      "end": "2027-07-25",
-      "travel_home_date": "2027-07-25",
-      "label_home": "dagen efter hjemrejse fra Alpelejren",
-      "label_during": "på Alpelejren — CTL-peak, back-to-back bjergdage"
     }
   ],
   "nextSeason": {
@@ -23489,19 +23481,31 @@
           "date": "2027-07-19",
           "entries": [
             {
-              "id": "ee1bceec",
+              "id": "06251b4d",
               "workout": {
-                "name": "Cykel Z2 90 min Alperne",
+                "name": "Styrke A · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "moving_time": 1500,
+                "description": "2x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
+              },
+              "templateId": "styrke-fs4-a-2r",
+              "note": "Styrke A."
+            },
+            {
+              "id": "b3401d2e",
+              "libraryId": "z2_rolig_60",
+              "workout": {
+                "name": "FaF 1 Z2 - Rolig 60",
                 "type": "Ride",
-                "moving_time": 5400,
-                "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 75m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+                "moving_time": 3600,
+                "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 40m 64% FTP\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Restitutionsuger. Ren zone 2 i 60 min uden aktiveringer. Bygget 13/11-2026 til uge 47, hvor kroppen mangler restitution.\n\nSkal føles let. Stop eller kør kortere, hvis pulsen er 10 slag højere end normalt ved samme watt.",
                 "workout_doc": {
                   "steps": [
                     {
                       "ramp": true,
                       "power": {
                         "start": 45,
-                        "end": 68,
+                        "end": 62,
                         "units": "%ftp"
                       },
                       "duration": 600,
@@ -23509,28 +23513,28 @@
                       "text": "Varm-op"
                     },
                     {
-                      "text": "Aerob base 56-76% FTP",
                       "power": {
-                        "start": 56,
-                        "end": 76,
+                        "start": 64,
+                        "end": 64,
                         "units": "%ftp"
                       },
-                      "duration": 4500
+                      "duration": 2400,
+                      "text": "Zone 2 64% FTP"
                     },
                     {
                       "ramp": true,
                       "power": {
-                        "start": 68,
-                        "end": 45,
+                        "start": 62,
+                        "end": 40,
                         "units": "%ftp"
                       },
-                      "duration": 300,
-                      "cooldown": true
+                      "duration": 600,
+                      "cooldown": true,
+                      "text": "Cool-down"
                     }
                   ]
                 }
-              },
-              "note": "Ankomstdag. Ben i gang efter rejsen."
+              }
             }
           ]
         },
@@ -23538,9 +23542,9 @@
           "date": "2027-07-20",
           "entries": [
             {
-              "id": "f5f06acf",
+              "id": "78a960bc",
               "workout": {
-                "name": "Cykel bjergdag 2 t Alperne",
+                "name": "Cykel bakketur 2 t",
                 "type": "Ride",
                 "moving_time": 7200,
                 "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 105m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
@@ -23579,7 +23583,7 @@
                   ]
                 }
               },
-              "note": "Foerste bjergdag, back-to-back med onsdag."
+              "note": "Bakkerepetitioner. Hjemmeversionen af lejrens bjergdag."
             }
           ]
         },
@@ -23587,9 +23591,9 @@
           "date": "2027-07-21",
           "entries": [
             {
-              "id": "acb0d2d3",
+              "id": "cb62a8a8",
               "workout": {
-                "name": "Cykel bjergdag 2 t Alperne",
+                "name": "Cykel bakketur 2 t",
                 "type": "Ride",
                 "moving_time": 7200,
                 "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 105m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
@@ -23628,7 +23632,7 @@
                   ]
                 }
               },
-              "note": "Anden bjergdag. Korte dage med vilje — loerdagens ti timer er ugens formaal."
+              "note": "Anden bakkedag, back-to-back med tirsdag."
             }
           ]
         },
@@ -23636,9 +23640,9 @@
           "date": "2027-07-22",
           "entries": [
             {
-              "id": "d6772472",
+              "id": "f7363551",
               "workout": null,
-              "note": "Fri. To dage ben op foer den lange."
+              "note": "Fri. To dage ben op før lørdagens ti timer."
             }
           ]
         },
@@ -23646,19 +23650,31 @@
           "date": "2027-07-23",
           "entries": [
             {
-              "id": "9f189660",
+              "id": "ad1db840",
               "workout": {
-                "name": "Cykel Z2 70 min Alperne",
+                "name": "Styrke B · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "moving_time": 1500,
+                "description": "2x\n- RDL 12kg ×12 1m freeride\n- Split squat 12,5kg KB goblet ×8/ben 1m freeride\n- Pullover 7kg DB ×12 1m freeride\n- Bænkpres 2×7kg DB ×12 1m freeride\n- Farmers walk 2×10kg 40 m 1m freeride\n- Pause 90 sek 2m freeride"
+              },
+              "templateId": "styrke-fs4-b-2r",
+              "note": "Styrke B."
+            },
+            {
+              "id": "63b0c902",
+              "libraryId": "z2_aabnere_60",
+              "workout": {
+                "name": "FaF 1 Z2 - Aktivering 60",
                 "type": "Ride",
-                "moving_time": 4200,
-                "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 55m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
+                "moving_time": 3600,
+                "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 20m 62% FTP\n\n4x \n- Aktivering 95+ rpm 2m 85% FTP @ 95 rpm\n- Let 3m 48% FTP\n\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.\n\nBenene skal føles lette bagefter — ellers var det for hårdt. Ikke et træningspas.",
                 "workout_doc": {
                   "steps": [
                     {
                       "ramp": true,
                       "power": {
                         "start": 45,
-                        "end": 68,
+                        "end": 62,
                         "units": "%ftp"
                       },
                       "duration": 600,
@@ -23666,28 +23682,58 @@
                       "text": "Varm-op"
                     },
                     {
-                      "text": "Aerob base 56-76% FTP",
                       "power": {
-                        "start": 56,
-                        "end": 76,
+                        "start": 62,
+                        "end": 62,
                         "units": "%ftp"
                       },
-                      "duration": 3300
+                      "duration": 1200,
+                      "text": "Zone 2 62% FTP"
+                    },
+                    {
+                      "reps": 4,
+                      "text": "4x",
+                      "steps": [
+                        {
+                          "power": {
+                            "start": 85,
+                            "end": 85,
+                            "units": "%ftp"
+                          },
+                          "duration": 120,
+                          "text": "Aktivering 95+ rpm 85% FTP",
+                          "cadence": {
+                            "start": 95,
+                            "end": 95,
+                            "units": "rpm"
+                          }
+                        },
+                        {
+                          "power": {
+                            "start": 48,
+                            "end": 48,
+                            "units": "%ftp"
+                          },
+                          "duration": 180,
+                          "text": "Let 48% FTP"
+                        }
+                      ]
                     },
                     {
                       "ramp": true,
                       "power": {
-                        "start": 68,
-                        "end": 45,
+                        "start": 62,
+                        "end": 40,
                         "units": "%ftp"
                       },
-                      "duration": 300,
-                      "cooldown": true
+                      "duration": 600,
+                      "cooldown": true,
+                      "text": "Cool-down"
                     }
                   ]
                 }
               },
-              "note": "Aabner. Intet andet dagen foer."
+              "note": "Åbner. Intet andet dagen før."
             }
           ]
         },
@@ -23695,9 +23741,9 @@
           "date": "2027-07-24",
           "entries": [
             {
-              "id": "6d0cfc56",
+              "id": "e19882a9",
               "workout": {
-                "name": "Cykel Z2 10 t Alperne",
+                "name": "Cykel Z2 10 t udendørs",
                 "type": "Ride",
                 "moving_time": 36000,
                 "description": "- Varm-op 10m ramp 45-68% FTP\n- Aerob base 585m 56-76% FTP\n- Cool-down 5m ramp 68-45% FTP",
@@ -23736,7 +23782,7 @@
                   ]
                 }
               },
-              "note": "Lejrens formaal: ti timer med over 4.000 hm. Din eneste eksponering over otte timer foer TdS. Spis fra time 1 hele vejen — det er ogsaa generalproeven paa fueling."
+              "note": "Ugens formål: ti timer sammenhængende. Hjemme får du varigheden, ikke de 4.000 højdemeter — det er prisen for ikke at tage til Alperne. Generalprøve på fueling: spis fra time 1 hele vejen."
             }
           ]
         },
@@ -23744,9 +23790,9 @@
           "date": "2027-07-25",
           "entries": [
             {
-              "id": "79400968",
+              "id": "539415ec",
               "workout": null,
-              "note": "Hjemrejse fra Alpelejren — fri."
+              "note": "Fri."
             }
           ]
         },
@@ -27540,10 +27586,10 @@
         "ctlTarget": 88,
         "ftpTarget": 293,
         "tssTarget": 780,
-        "location": "Alperne",
-        "note": "LEJR #4 Alperne (tidligere fejlnummereret #2 — Mallorca var #1 marts, #2 april, #3 maj). Back-to-back bjergdage. CTL-peak. Gearing testes. FTP-test i lejren.",
+        "location": "Gentofte",
+        "note": "Alpelejren IKKE booket pr. 17/12-2026 — ugen er skrevet som hjemmeuge. Bookes lejren inden 1/6, rettes den tilbage til Alperne med back-to-back bjergdage. blockType bliver CAMP, fordi det stadig er ugens belastningsblok.",
         "wkgTarget": 4.25,
-        "purpose": "Alpelejren: lørdag 24/7 er ti timer med over 4.000 hm — din eneste eksponering over otte timer før TdS, og generalprøven på fueling. De øvrige dage er korte med vilje: lejren tåler 750 TSS ved den CTL du reelt når, og de ti timer er 450 af dem. Back-to-back bjergdage tir+ons er derfor 2 t hver, ikke fem. Er lejren ikke booket 1/6, så kør de ti timer hjemme i stedet.",
+        "purpose": "Hjemmeuge i stedet for Alpelejren. Lørdag 24/7 er ti timer sammenhængende — din eneste eksponering over otte timer før TdS og generalprøven på fueling. Hjemme får du varigheden, ikke de 4.000 højdemeter. Bakkerepetitioner tir+ons som back-to-back, korte med vilje: ugen tåler 745 TSS, og de ti timer er 450 af dem. Bookes Alperne alligevel, retter vi tilbage.",
         "quota": {
           "haard": 2,
           "moderat": 2
