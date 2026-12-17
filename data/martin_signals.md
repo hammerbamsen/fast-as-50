@@ -549,3 +549,27 @@
 - **onsdag 2027-07-21** (uge 46, apply_proposal): hviledag → Cykel bjergdag 2 t Alperne (120 min) [langt]
 - **fredag 2027-07-23** (uge 46, apply_proposal): hviledag → Cykel Z2 70 min Alperne (70 min)
 - **lørdag 2027-07-24** (uge 46, apply_proposal): hviledag → Cykel Z2 10 t Alperne (600 min) [langt]
+
+### Planændring 17/12 13:35
+- **onsdag 2027-07-28** (uge 47, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **torsdag 2027-07-29** (uge 47, apply_proposal): hviledag → Løb Z2 40 min (40 min); Svøm 1500m let teknisk (45 min)
+- **fredag 2027-07-30** (uge 47, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
+- **søndag 2027-08-01** (uge 47, apply_proposal): hviledag → FaF 1 Z2 - Langtur 4 t (240 min) [langt]
+- **mandag 2027-08-02** (uge 48, apply_proposal): hviledag → Styrke A · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-08-03** (uge 48, apply_proposal): hviledag → FaF 4 Tær - 2 x 20 (79 min)
+- **onsdag 2027-08-04** (uge 48, apply_proposal): hviledag → Løb Z2 40 min (40 min); Svøm 1500m let teknisk (45 min)
+- **torsdag 2027-08-05** (uge 48, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
+- **lørdag 2027-08-07** (uge 48, apply_proposal): hviledag → Styrke B · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Lang Z2 2 t (130 min) [langt]
+- **søndag 2027-08-08** (uge 48, apply_proposal): hviledag → Cykel Z2 6 t udendørs (360 min) [langt]
+- **mandag 2027-08-09** (uge 49, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-08-10** (uge 49, apply_proposal): hviledag → FaF 4 Tær - 2 x 20 (79 min)
+- **torsdag 2027-08-12** (uge 49, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
+- **søndag 2027-08-15** (uge 49, apply_proposal): hviledag → Cykel Z2 6 t udendørs (360 min) [langt]
+- **mandag 2027-08-16** (uge 50, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-08-17** (uge 50, apply_proposal): hviledag → FaF 1 Z2 - Aktivering 60 (60 min)
+- **torsdag 2027-08-19** (uge 50, apply_proposal): hviledag → FaF 3 SS - 3 x 15 (84 min)
+- **lørdag 2027-08-21** (uge 50, apply_proposal): hviledag → Styrke B · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Grundtur 80 (80 min)
+- **søndag 2027-08-22** (uge 50, apply_proposal): hviledag → FaF 1 Z2 - Langtur 4 t (240 min) [langt]
+- **mandag 2027-08-23** (uge 51, apply_proposal): hviledag → FaF 1 Z2 - Rolig 60 (60 min)
+- **torsdag 2027-08-26** (uge 51, apply_proposal): hviledag → FaF 1 Z2 - Aktivering 60 (60 min)
+- **lørdag 2027-08-28** (uge 51, apply_proposal): hviledag → Tour des Stations Ultrafondo — 242 km / 8.848 hm (1080 min) [langt]
