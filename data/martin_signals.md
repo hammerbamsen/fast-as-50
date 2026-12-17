@@ -429,3 +429,21 @@
 ### Planændring 17/12 10:45
 - **tirsdag 2027-02-16** (uge 24, apply_proposal): FaF 5 VO2 - 5 x 3 (71 min) [hårdt] → FaF 0 Test - FTP 20 min (53 min)
 - **torsdag 2027-02-18** (uge 24, apply_proposal): FaF 1 Z2 - Rolig 60 (60 min) → hviledag
+
+### Planændring 17/12 11:01
+- **mandag 2027-01-25** (uge 21, apply_proposal): hviledag → Ski Z2 3 t (180 min) [langt]
+- **tirsdag 2027-01-26** (uge 21, apply_proposal): Styrke A · Functional 4 · 2 runder (25 min) → Ski Z2 3 t (180 min) [langt]
+- **onsdag 2027-01-27** (uge 21, apply_proposal): hviledag → Ski Z2 3 t (180 min) [langt]
+- **torsdag 2027-01-28** (uge 21, apply_proposal): hviledag → Ski Z2 3 t (180 min) [langt]
+- **fredag 2027-01-29** (uge 21, apply_proposal): Styrke B · Functional 4 · 2 runder (25 min) → Ski Z2 3 t (180 min) [langt]
+- **lørdag 2027-01-30** (uge 21, apply_proposal): hviledag → Ski Z2 3 t (180 min) [langt]
+- **søndag 2027-01-31** (uge 21, apply_proposal): hviledag → Ski Z2 3 t (180 min) [langt]
+- **mandag 2027-02-01** (uge 22, apply_proposal): hviledag → Ski Z2 3 t (180 min) [langt]
+- **tirsdag 2027-02-02** (uge 22, apply_proposal): Styrke A · Functional 4 · 2 runder (25 min) → Ski Z2 3 t (180 min) [langt]
+- **onsdag 2027-02-03** (uge 22, apply_proposal): hviledag → Ski Z2 3 t (180 min) [langt]
+- **torsdag 2027-02-04** (uge 22, apply_proposal): Styrke B · Functional 4 · 2 runder (25 min) → Ski Z2 3 t (180 min) [langt]
+- **fredag 2027-02-05** (uge 22, apply_proposal): hviledag → Ski Z2 3 t (180 min) [langt]
+- **onsdag 2027-03-17** (uge 28, apply_proposal): Styrke A · Functional 4 · 2 runder (25 min); Cykel Z2 150 min Mallorca (150 min) [langt] → Styrke A · Functional 4 · 2 runder (25 min)
+- **torsdag 2027-03-18** (uge 28, apply_proposal): Cykel Z2 240 min Mallorca (240 min) [langt] → Cykel Z2 210 min Mallorca (210 min) [langt]
+- **fredag 2027-03-19** (uge 28, apply_proposal): Styrke B · Functional 4 · 2 runder (25 min); Cykel Z2 120 min Mallorca (120 min) [langt] → Styrke B · Functional 4 · 2 runder (25 min); Cykel Z2 90 min Mallorca (90 min) [langt]
+- **lørdag 2027-03-20** (uge 28, apply_proposal): Cykel Z2 270 min Mallorca (270 min) [langt] → Cykel Z2 210 min Mallorca (210 min) [langt]
