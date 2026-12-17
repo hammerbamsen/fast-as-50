@@ -657,8 +657,12 @@ def delete_existing(session, dt):
 # Faktisk målt på Mallorca uge 11: 20,7 TSS/t (3 t bjerghike 12/8) og 9,3 TSS/t
 # (rolig hike 13/8). Sat til 0,18/0,12 den 13/8-2026. Rammer kun events der
 # bygges herefter — allerede uploadede events beholder deres gamle load.
-_LOAD_IF2 = {"Ride":0.45,"VirtualRide":0.45,"Run":0.55,"Swim":0.50,
-             "OpenWaterSwim":0.50,"WeightTraining":0.40,"Hike":0.18,"Walk":0.12}
+# Kalibreret 17/12-2026 mod Kennets faktiske Intervals-load de seneste 90 dage:
+# svoem 3 pas -> ca. 20 TSS/time (var 50), styrke 25 pas -> ca. 28 (var 40),
+# Z2-loeb 5 pas -> 61-67, median 62 (var 55). Ride 0,45 er bekraeftet: Grundtur
+# 80 planlagt 60, koert 58. Hike/Walk urOErt. Svoemtallet hviler paa tre pas.
+_LOAD_IF2 = {"Ride":0.45,"VirtualRide":0.45,"Run":0.62,"Swim":0.20,
+             "OpenWaterSwim":0.20,"WeightTraining":0.28,"Hike":0.18,"Walk":0.12}
 
 def estimate_load(wo):
     hours = wo.get("moving_time", 3600) / 3600.0
