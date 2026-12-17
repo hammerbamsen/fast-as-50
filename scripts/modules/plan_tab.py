@@ -29,6 +29,9 @@ TYPE_MAP = {
     'Swim': 'swim', 'OpenWaterSwim': 'openwater',
     'WeightTraining': 'strength', 'Workout': 'strength', 'Strength': 'strength',
     'Walk': 'walk', 'Hike': 'hike',
+    # Ski (17/12-2026): uden disse faldt off-piste-dagene til disc 'free' og
+    # blev vist som FRI i Plan-fanen.
+    'AlpineSki': 'ski', 'BackcountrySki': 'ski', 'NordicSki': 'ski',
 }
 
 LONG_MIN = 120          # "langt pas" = nøglepas

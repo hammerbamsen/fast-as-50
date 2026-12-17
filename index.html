@@ -733,7 +733,7 @@ details.fold[open] > summary::after { content:"▴"; }
 <script>
 // ── Static config ─────────────────────────────────────────────
 const C = {
-  run:"#C0392B", bike:"#3A8FD1", swim:"#1A7A5E", strength:"#7D3C98", free:"#6B7A88", walk:"#2E8B57", hike:"#8B6914", commute:"#1A6B8A", openwater:"#0B5394"
+  run:"#C0392B", bike:"#3A8FD1", swim:"#1A7A5E", strength:"#7D3C98", free:"#6B7A88", walk:"#2E8B57", hike:"#8B6914", commute:"#1A6B8A", openwater:"#0B5394", ski:"#4A6FA5"
 };
 
 // ── Zoneberegner (9/7-2026): dynamiske zoner fra tærskel + FTP ────────────
@@ -828,7 +828,7 @@ async function saveZonesToPlan(sec, w){
   if (btn) { btn.disabled = false; btn.textContent = 'Beregn'; }
 }
 
-const DISC_LABEL = { run:"LØB", bike:"CYKEL", swim:"SVØM", strength:"STYRKE", free:"FRI", walk:"GÅ", hike:"HIKE", commute:"PENDL", openwater:"OW" };
+const DISC_LABEL = { run:"LØB", bike:"CYKEL", swim:"SVØM", strength:"STYRKE", free:"FRI", walk:"GÅ", hike:"HIKE", commute:"PENDL", openwater:"OW", ski:"SKI" };
 
 const STATIC = {
   // Periodisering og CTL-mål kommer fra data.json (ctlPlan/blockTypes — kilde:
@@ -927,6 +927,7 @@ const ICONS = {
   hike:`<i class="ti ti-trekking" style="font-size:SIZEpx;color:COLOR;line-height:1"></i>`,
   commute:`<i class="ti ti-bike" style="font-size:SIZEpx;color:COLOR;line-height:1"></i>`,
   openwater:`<i class="ti ti-swimming" style="font-size:SIZEpx;color:COLOR;line-height:1"></i>`,
+  ski:`<i class="ti ti-ski-jumping" style="font-size:SIZEpx;color:COLOR;line-height:1"></i>`,
   free:`<i class="ti ti-activity" style="font-size:SIZEpx;color:COLOR;line-height:1"></i>`,
   check:`<i class="ti ti-check" style="font-size:SIZEpx;color:COLOR;line-height:1"></i>`,
   today:`<svg width="SIZE" height="SIZE" viewBox="0 0 24 24" fill="none" stroke="COLOR" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="4" y1="11" x2="20" y2="11"/><line x1="10" y1="16" x2="14" y2="16"/><line x1="12" y1="14" x2="12" y2="18"/></svg>`,

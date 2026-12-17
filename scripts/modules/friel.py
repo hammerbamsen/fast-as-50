@@ -64,7 +64,10 @@ HARD_NAME_MARKERS = ("vo2", "taerskel", "tærskel", "over-under", "over/under",
 EASY_NAME_MARKERS = ("z1", "z2", "rolig", "let", "restitution", "teknisk",
                      "vandring", "gang", "shakeout", "aabner", "åbner")
 # Styrke taeller i samlet belastning, men ikke i max-2-haarde (CLAUDE.md regel 4).
-NEVER_HARD_TYPES = ("Swim", "Hike", "Walk", "WeightTraining", "Yoga", "Other")
+# Ski tilfoejet 17/12-2026: klassifikationen hang paa at pasnavnet tilfaeldigvis
+# indeholdt "Z2". Uden "Z2" i navnet blev en skidag moderat og kunne vaelte kvoten.
+NEVER_HARD_TYPES = ("Swim", "Hike", "Walk", "WeightTraining", "Yoga", "Other",
+                    "AlpineSki", "BackcountrySki", "NordicSki")
 LOAD_BLOCKS = ("BUILD", "CAMP", "SPECIFIK", "STELVIO", "PEAK")
 
 # T1 — Wellness-integration: morgen-readiness justerer den AKTUELLE uges

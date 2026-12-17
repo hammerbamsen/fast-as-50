@@ -24,7 +24,8 @@ except ImportError:                       # tests importerer som top-level
 
 DISC_NAVN = {"Ride": "cykel", "VirtualRide": "cykel", "Run": "løb", "Swim": "svøm",
              "WeightTraining": "styrke", "Hike": "vandring", "Walk": "gang",
-             "Gravel": "cykel", "GravelRide": "cykel", "MountainBike": "cykel"}
+             "Gravel": "cykel", "GravelRide": "cykel", "MountainBike": "cykel",
+             "AlpineSki": "ski", "BackcountrySki": "off-piste", "NordicSki": "langrend"}
 # Flag-navne som de staar i friel.py -> kort dansk, saa beskeden kan laeses paa
 # en laasskaerm uden at aabne noget.
 FLAG_DA = {

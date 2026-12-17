@@ -1099,6 +1099,12 @@ def planned_tss_this_week():
             tss = hrs * 28            # styrke ~28 TSS/time (kalibreret 17/12-2026 mod 25 faktiske pas)
         elif 'svøm' in nl or e.get('type') == 'Swim':
             tss = hrs * 20            # svøm ~20 TSS/time (kalibreret 17/12-2026 mod 3 faktiske pas)
+        elif e.get('type') in ('AlpineSki', 'BackcountrySki', 'NordicSki'):
+            # 17/12-2026: uden denne gren ramte navnet "Off-piste ski Z2 5 t" zone-
+            # tabellen nedenfor og gav 49 TSS/time i stedet for 18 — 245 mod 90 TSS
+            # for én skidag. Faktorerne skal følge _LOAD_IF2 i intervals_event.
+            from .intervals_event import _LOAD_IF2 as _LIF2
+            tss = hrs * _LIF2.get(e['type'], 0.18) * 100
         else:
             tss = hrs * (IF[zone]**2 * 100)
         total_tss += tss

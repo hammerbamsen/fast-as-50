@@ -20,6 +20,9 @@ TYPE_EMOJI = {
     # Manglede -> faldt tilbage til vaegtstang paa alle OW-svom (28/7-2026)
     'OpenWaterSwim': '🏊', 'VirtualRide': '🚴', 'VirtualRun': '🏃',
     'TrailRun': '🏃', 'Hike': '🥾', 'Gravel Ride': '🚴',
+    # Manglede -> faldt tilbage til vaegtstang paa alle skidage (17/12-2026),
+    # praecis samme fejl som OpenWaterSwim ovenfor.
+    'AlpineSki': '⛷', 'BackcountrySki': '⛷', 'NordicSki': '⛷',
 }
 STRENGTH_TYPES = ('WEIGHTTRAINING', 'WEIGHT_TRAINING', 'WEIGHTS', 'WORKOUT', 'STRENGTH')
 START_HOUR = {

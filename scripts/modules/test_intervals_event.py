@@ -34,3 +34,33 @@ def test_payload_har_external_id_og_workout_doc():
     assert p["external_id"] == "fas50-2026-11-19-swim"
     assert p["workout_doc"] == {"steps": []} and p["moving_time"] == 2700
     assert "workout_doc" not in ie.build_payload("2026-11-19", STYRKE)
+
+
+# ── Load-tabellen: enkeltkilde og laaste vaerdier (17/12-2026) ───────────────
+# Tabellen laa baade her og i build_workouts.py og gled fra hinanden: plan-edit
+# skrev gamle tal tilbage oven i en re-synk. Disse to tests er vaernet.
+
+def test_load_if2_vaerdier_er_laaste():
+    """Kalibreret 17/12-2026 mod faktisk Intervals-load. Aendres et tal her,
+    skal det vaere et bevidst valg med en ny kalibrering bag — ikke et uheld."""
+    assert ie._LOAD_IF2 == {
+        "Ride": 0.45, "VirtualRide": 0.45, "Run": 0.62, "Swim": 0.20,
+        "OpenWaterSwim": 0.20, "WeightTraining": 0.28, "Hike": 0.18, "Walk": 0.12,
+        "AlpineSki": 0.12, "BackcountrySki": 0.18, "NordicSki": 0.30,
+    }
+
+
+def test_build_workouts_har_ikke_sin_egen_load_tabel():
+    """build_workouts.py skal IMPORTERE tabellen, ikke definere den igen."""
+    from pathlib import Path
+    src = (Path(__file__).resolve().parent.parent / "build_workouts.py").read_text(encoding="utf-8")
+    assert "_LOAD_IF2 = {" not in src, "build_workouts.py har faaet sin egen _LOAD_IF2 igen"
+    assert "from modules.intervals_event import" in src
+    assert "def estimate_load" not in src, "build_workouts.py har faaet sin egen estimate_load igen"
+
+
+def test_ski_falder_ikke_tilbage_paa_cykelfaktoren():
+    """En skidag uden kendt type ville ramme default 0,45 og give 3x for meget."""
+    wo = {"name": "Off-piste ski Z2 5 t", "type": "BackcountrySki", "moving_time": 5 * 3600}
+    assert ie.estimate_load(wo) == 90          # 5 t * 0,18 * 100
+    assert ie.estimate_load(wo) < 5 * 0.45 * 100
