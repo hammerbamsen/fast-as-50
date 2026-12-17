@@ -447,3 +447,19 @@
 - **torsdag 2027-03-18** (uge 28, apply_proposal): Cykel Z2 240 min Mallorca (240 min) [langt] → Cykel Z2 210 min Mallorca (210 min) [langt]
 - **fredag 2027-03-19** (uge 28, apply_proposal): Styrke B · Functional 4 · 2 runder (25 min); Cykel Z2 120 min Mallorca (120 min) [langt] → Styrke B · Functional 4 · 2 runder (25 min); Cykel Z2 90 min Mallorca (90 min) [langt]
 - **lørdag 2027-03-20** (uge 28, apply_proposal): Cykel Z2 270 min Mallorca (270 min) [langt] → Cykel Z2 210 min Mallorca (210 min) [langt]
+
+### Planændring 17/12 11:24
+- **mandag 2027-01-25** (uge 21, apply_proposal): Ski Z2 3 t (180 min) [langt] → Off-piste ski Z2 5 t (300 min) [langt]
+- **tirsdag 2027-01-26** (uge 21, apply_proposal): Ski Z2 3 t (180 min) [langt] → Off-piste ski Z2 5 t (300 min) [langt]
+- **onsdag 2027-01-27** (uge 21, apply_proposal): Ski Z2 3 t (180 min) [langt] → Off-piste ski Z2 3 t (180 min) [langt]
+- **torsdag 2027-01-28** (uge 21, apply_proposal): Ski Z2 3 t (180 min) [langt] → Off-piste ski Z2 5 t (300 min) [langt]
+- **fredag 2027-01-29** (uge 21, apply_proposal): Ski Z2 3 t (180 min) [langt] → Off-piste ski Z2 3 t (180 min) [langt]
+- **lørdag 2027-01-30** (uge 21, apply_proposal): Ski Z2 3 t (180 min) [langt] → Off-piste ski Z2 5 t (300 min) [langt]
+- **søndag 2027-01-31** (uge 21, apply_proposal): Ski Z2 3 t (180 min) [langt] → Off-piste ski Z2 3 t (180 min) [langt]
+- **mandag 2027-02-01** (uge 22, apply_proposal): Ski Z2 3 t (180 min) [langt] → Off-piste ski Z2 5 t (300 min) [langt]
+- **tirsdag 2027-02-02** (uge 22, apply_proposal): Ski Z2 3 t (180 min) [langt] → hviledag
+- **onsdag 2027-02-03** (uge 22, apply_proposal): Ski Z2 3 t (180 min) [langt] → hviledag
+- **torsdag 2027-02-04** (uge 22, apply_proposal): Ski Z2 3 t (180 min) [langt] → hviledag
+- **fredag 2027-02-05** (uge 22, apply_proposal): Ski Z2 3 t (180 min) [langt] → hviledag
+- **lørdag 2027-04-03** (uge 30, apply_proposal): Styrke B · Functional 4 · 2 runder (25 min) → Styrke B · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Grundtur 80 (80 min)
+- **søndag 2027-04-04** (uge 30, apply_proposal): FaF 6 Bjerg - TdS 2 x 45 træning (134 min) [langt] → FaF 6 Bjerg - TdS 2 x 45 lang 4,5 t (270 min) [langt]
