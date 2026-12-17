@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "updated": "2026-10-01",
+    "updated": "2026-12-17",
     "target": "Tour des Stations Ultrafondo, august 2027",
     "ftpBasis": "indoor",
     "categories": {
@@ -2370,6 +2370,114 @@
           "min": 40,
           "pct": 70,
           "text": "Z2 time 4 — hold formen",
+          "cad": 74,
+          "msgs": [
+            [
+              0,
+              "Sidste blok. Watt op, ikke ned."
+            ],
+            [
+              1200,
+              "SPIS — sidste depot"
+            ],
+            [
+              1800,
+              "DRIK"
+            ]
+          ]
+        },
+        {
+          "type": "ramp",
+          "min": 15,
+          "from": 62,
+          "to": 40,
+          "kind": "cooldown",
+          "text": "Cool-down"
+        }
+      ]
+    },
+    {
+      "id": "z2_langtur_3t",
+      "name": "FaF 1 Z2 - Langtur 3 t",
+      "category": "z2",
+      "load": "let",
+      "est_min": 180,
+      "purpose": "Tre timer ren Z2 — trinnet før Langtur 4 t. Aerob udholdenhed bygges her, ikke i intervallerne. Den første time skal føles meget let; de sidste 40 minutter er dem der tæller.",
+      "erg": true,
+      "notes": "Energiplan som ved Lang Z2 2 t: 80-100 g kulhydrat/time fra time 1, drik hvert 15. min. Kadenceblokkene bryder monotonien og holder pedaltrækket rundt. Må køres ude som ren Z2 i samme varighed. Brug denne frem for 4 t når den længste tur de seneste seks uger er under 2,5 t.",
+      "tags": [
+        "z2",
+        "langtur",
+        "nutrition"
+      ],
+      "steps": [
+        {
+          "type": "ramp",
+          "min": 15,
+          "from": 45,
+          "to": 62,
+          "kind": "warmup",
+          "text": "Varm-op"
+        },
+        {
+          "type": "steady",
+          "min": 45,
+          "pct": 64,
+          "text": "Z2 time 1",
+          "msgs": [
+            [
+              0,
+              "Sæt uret: spis hvert 20. min, drik hvert 15."
+            ],
+            [
+              1500,
+              "SPIS"
+            ],
+            [
+              2400,
+              "DRIK"
+            ]
+          ]
+        },
+        {
+          "type": "steady",
+          "min": 5,
+          "pct": 68,
+          "text": "Kadence 100",
+          "cad": 100
+        },
+        {
+          "type": "steady",
+          "min": 55,
+          "pct": 66,
+          "text": "Z2 time 2",
+          "msgs": [
+            [
+              1200,
+              "SPIS"
+            ],
+            [
+              2400,
+              "DRIK"
+            ],
+            [
+              3000,
+              "Halvvejs. Stadig let?"
+            ]
+          ]
+        },
+        {
+          "type": "steady",
+          "min": 5,
+          "pct": 68,
+          "text": "Kadence 100",
+          "cad": 100
+        },
+        {
+          "type": "steady",
+          "min": 40,
+          "pct": 68,
+          "text": "Z2 time 3 — hold formen",
           "cad": 74,
           "msgs": [
             [

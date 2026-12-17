@@ -134,8 +134,11 @@ def test_build_plan_tab_window_spans_program_switch():
     # sessions kun for uger med dage i plan.json (dage t.o.m. 1/11) — opslag på start
     assert len(t["sessions"]) < len(t["weeks"])
     assert all(any(w["start"] == s["start"] for w in t["weeks"]) for s in t["sessions"])
-    empty = next(w for w in t["weeks"] if w["programId"] == "tds-2027" and w["week"] == 30)
-    assert empty["hasDays"] is False and empty["blockType"]
+    # Vaelg en tom uge dynamisk: hvilke uger der har dage flytter sig med hvert
+    # forslag (uge 30 fik dage 27/11-2026). Asserteringen er reglen, ikke ugetallet.
+    empty = next(w for w in t["weeks"]
+                 if w["programId"] == "tds-2027" and w["hasDays"] is False)
+    assert empty["blockType"]
     assert not any(s["start"] == empty["start"] for s in t["sessions"])
     assert all(len(s["days"]) == 7 for s in t["sessions"])
     assert t["ctl"]["window"]["to"] == "2026-10-25"

@@ -1096,9 +1096,9 @@ def planned_tss_this_week():
             zone = 'Z4'
         # Disciplinspecifik justering
         if 'styrke' in nl or e.get('type') in ('WeightTraining','Workout'):
-            tss = hrs * 40            # styrke ~40 TSS/time
+            tss = hrs * 28            # styrke ~28 TSS/time (kalibreret 17/12-2026 mod 25 faktiske pas)
         elif 'svøm' in nl or e.get('type') == 'Swim':
-            tss = hrs * 55            # svøm lidt højere intensitet
+            tss = hrs * 20            # svøm ~20 TSS/time (kalibreret 17/12-2026 mod 3 faktiske pas)
         else:
             tss = hrs * (IF[zone]**2 * 100)
         total_tss += tss
