@@ -514,3 +514,6 @@
 - **søndag 2027-06-06** (uge 39, apply_proposal): hviledag → Stelvio Gran Fondo — 130 km / 4.500 hm (330 min) [langt]
 - **torsdag 2027-06-10** (uge 40, apply_proposal): hviledag → FaF 1 Z2 - Rolig 60 (60 min)
 - **lørdag 2027-06-12** (uge 40, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
+
+### Planændring 17/12 13:27
+- **tirsdag 2027-05-04** (uge 35, apply_proposal): FaF 3 SS - 3 x 15 (84 min) → FaF 5 VO2 - 5 x 3 (71 min) [hårdt]
