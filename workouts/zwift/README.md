@@ -14,7 +14,7 @@ efter kategori fordi navnene starter med `FaF 0`-`FaF 6`.
 ## Kategorier
 - **0 Test**: 1 pas
 - **1 Zone 2**: 7 pas
-- **2 Durability**: 4 pas
+- **2 Durability**: 5 pas
 - **3 Sweet spot**: 1 pas
 - **4 Tærskel**: 5 pas
 - **5 VO2max**: 5 pas
@@ -31,6 +31,7 @@ efter kategori fordi navnene starter med `FaF 0`-`FaF 6`.
 - `FaF_1_Z2_-_Grundtur_80.zwo` — FaF 1 Z2 - Grundtur 80 · 80 min · let
 - `FaF_1_Z2_-_Lang_Z2_2_t.zwo` — FaF 1 Z2 - Lang Z2 2 t · 130 min · let
 - `FaF_2_Dur_-_Kvalitet_sent_3_x_8.zwo` — FaF 2 Dur - Kvalitet sent 3 x 8 · 189 min · haard
+- `FaF_2_Dur_-_Kvalitet_sent_3_x_8_(5_t).zwo` — FaF 2 Dur - Kvalitet sent 3 x 8 (5 t) · 300 min · haard
 - `FaF_2_Dur_-_Bjergtur_3_t.zwo` — FaF 2 Dur - Bjergtur 3 t · 185 min · moderat
 - `FaF_2_Dur_-_Negativ_split_2_t.zwo` — FaF 2 Dur - Negativ split 2 t · 130 min · moderat
 - `FaF_2_Dur_-_Lav_glykogen_90.zwo` — FaF 2 Dur - Lav glykogen 90 · 90 min · let
