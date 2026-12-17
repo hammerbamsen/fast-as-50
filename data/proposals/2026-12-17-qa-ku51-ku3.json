@@ -1,0 +1,314 @@
+{
+  "id": "2026-12-17-qa-ku51-ku3",
+  "createdAt": "2026-12-17T08:00:00Z",
+  "createdBy": "claude",
+  "title": "QA KU51–KU3: hviledage, Langtur 3 t og CTL-mål efter faktisk CTL 34,6",
+  "note": "QA af de fem kommende uger efter at tærskelpasset 17/12 måtte køres med nedsat effekt. Tre uger havde nul hviledage, to uger oversteg deres egne tssTarget, og ctlTarget lå 20 point over faktisk CTL. Ugemålene er sat til fremskrivningen fra CTL 34,6, ikke til et ønske.",
+  "summary": [
+    "20/12: bjergtempo 2×45 → Grundtur 80 (TSB −18, ingen hviledag i syv dage)",
+    "1/1: nytårsdag bliver hviledag (løb Z2 45 min taget ud)",
+    "15/1: Styrke A flyttet hertil fra 16/1 — lør 16/1 bliver fri før søndagens langtur",
+    "17/1: Langtur 4 t → Langtur 3 t (længste indendørs tur seks uger tilbage er 105 min)",
+    "ctlTarget uge 15–20: 55/52/54/56/58/60 → 40/40/42/47/51/54",
+    "tssTarget uge 18: 460 → 515, så Mallorca-turene ikke tæller som overtrædelse",
+    "Ugetekster rettet: Mallorca til og med tor 7/1, fri fre 8/1"
+  ],
+  "status": "pending",
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "action": "set_day",
+      "entries": [
+        {
+          "libraryId": "z2_grundtur_80",
+          "workout": {
+            "name": "FaF 1 Z2 - Grundtur 80",
+            "type": "Ride",
+            "moving_time": 4800,
+            "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "power": {
+                    "start": 66,
+                    "end": 66,
+                    "units": "%ftp"
+                  },
+                  "duration": 1500,
+                  "text": "Zone 2 66% FTP"
+                },
+                {
+                  "power": {
+                    "start": 70,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Kadence 100 70% FTP",
+                  "cadence": {
+                    "start": 100,
+                    "end": 100,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 66,
+                    "end": 66,
+                    "units": "%ftp"
+                  },
+                  "duration": 1500,
+                  "text": "Zone 2 66% FTP"
+                },
+                {
+                  "power": {
+                    "start": 70,
+                    "end": 70,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Kadence 100 70% FTP",
+                  "cadence": {
+                    "start": 100,
+                    "end": 100,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 62,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 600,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "action": "set_day",
+      "entries": [
+        {
+          "workout": null,
+          "note": "Nytårsdag — fri. Hviledag indsat 17/12 efter QA af KU51–KU3."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "action": "set_day",
+      "entries": [
+        {
+          "workout": {
+            "name": "Svøm 1500m let teknisk",
+            "type": "Swim",
+            "moving_time": 2700,
+            "description": "- 400m varm-op Z1 8m freeride\n\n5x\n- 100m teknik Z1-Z2 2m freeride\n\n- 300m cool 6m freeride",
+            "workout_doc": {
+              "steps": [
+                {
+                  "text": "400m varm-op Z1",
+                  "duration": 480
+                },
+                {
+                  "reps": 5,
+                  "text": "5x",
+                  "steps": [
+                    {
+                      "text": "100m teknik Z1-Z2",
+                      "duration": 120
+                    }
+                  ]
+                },
+                {
+                  "text": "300m cool",
+                  "duration": 360
+                }
+              ]
+            }
+          },
+          "note": "Svøm teknik — én cue pr. uge (catch → hoved → hofte)"
+        },
+        {
+          "workout": {
+            "name": "Styrke A · Functional 4 · 3 runder",
+            "type": "WeightTraining",
+            "moving_time": 2700,
+            "description": "- Opvarmning 10m freeride\n\n3x\n- Thruster 2×5kg DB ×10 1m freeride\n- Renegade row 10kg DB ×8/side 1m freeride\n- KB swing 12,5kg KB ×15 1m freeride\n- KB row 10kg DB ×10/side 1m freeride\n- Press 2×5kg DB ×10 1m freeride\n- Pause 90 sek 2m freeride"
+          },
+          "templateId": "styrke-fs4-a-3r"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "action": "set_day",
+      "entries": [
+        {
+          "workout": null,
+          "note": "Fri før søndagens Langtur 3 t. Styrke A flyttet til fre 15/1."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "action": "set_day",
+      "entries": [
+        {
+          "libraryId": "z2_langtur_3t",
+          "workout": {
+            "name": "FaF 1 Z2 - Langtur 3 t",
+            "type": "Ride",
+            "moving_time": 10800,
+            "description": "- Varm-op 15m ramp 45-62% FTP\n- Z2 time 1 45m 64% FTP\n- Kadence 100 5m 68% FTP @ 100 rpm\n- Z2 time 2 55m 66% FTP\n- Kadence 100 5m 68% FTP @ 100 rpm\n- Z2 time 3 — hold formen 40m 68% FTP @ 74 rpm\n- Cool-down 15m ramp 62-40% FTP\n\nFORMÅL: Tre timer ren Z2 — trinnet før Langtur 4 t. Aerob udholdenhed bygges her, ikke i intervallerne. Den første time skal føles meget let; de sidste 40 minutter er dem der tæller.\n\nEnergiplan som ved Lang Z2 2 t: 80-100 g kulhydrat/time fra time 1, drik hvert 15. min. Kadenceblokkene bryder monotonien og holder pedaltrækket rundt. Må køres ude som ren Z2 i samme varighed. Brug denne frem for 4 t når den længste tur de seneste seks uger er under 2,5 t.",
+            "workout_doc": {
+              "steps": [
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 45,
+                    "end": 62,
+                    "units": "%ftp"
+                  },
+                  "duration": 900,
+                  "warmup": true,
+                  "text": "Varm-op"
+                },
+                {
+                  "power": {
+                    "start": 64,
+                    "end": 64,
+                    "units": "%ftp"
+                  },
+                  "duration": 2700,
+                  "text": "Z2 time 1 64% FTP"
+                },
+                {
+                  "power": {
+                    "start": 68,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Kadence 100 68% FTP",
+                  "cadence": {
+                    "start": 100,
+                    "end": 100,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 66,
+                    "end": 66,
+                    "units": "%ftp"
+                  },
+                  "duration": 3300,
+                  "text": "Z2 time 2 66% FTP"
+                },
+                {
+                  "power": {
+                    "start": 68,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 300,
+                  "text": "Kadence 100 68% FTP",
+                  "cadence": {
+                    "start": 100,
+                    "end": 100,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "power": {
+                    "start": 68,
+                    "end": 68,
+                    "units": "%ftp"
+                  },
+                  "duration": 2400,
+                  "text": "Z2 time 3 — hold formen 68% FTP",
+                  "cadence": {
+                    "start": 74,
+                    "end": 74,
+                    "units": "rpm"
+                  }
+                },
+                {
+                  "ramp": true,
+                  "power": {
+                    "start": 62,
+                    "end": 40,
+                    "units": "%ftp"
+                  },
+                  "duration": 900,
+                  "cooldown": true,
+                  "text": "Cool-down"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 15,
+      "ctlTarget": 40,
+      "purpose": "Grundtur 80 søn — bjergtempo 2×45 taget ud 17/12 (TSB −18, HRV 49→44, syv træningsdage i træk). Lang Z2 2 t lør, Tær 2×20 tor kørt med nedsat effekt. Aktivering 60 tir."
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 16,
+      "ctlTarget": 40
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 17,
+      "ctlTarget": 42,
+      "purpose": "Nytår hjemme: Tærskel 3×12 tir, Grundtur 80 tor, styrke 3×. Nytårsdag fre 1/1 er hviledag. Afrejse til Mallorca lør 2/1, første tur søn 3/1."
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 18,
+      "ctlTarget": 47,
+      "tssTarget": 515,
+      "purpose": "Early Base 1/6 på Mallorca til og med tor 7/1: fire ture i Z1-2 (180/120/150/90 min), volumen frem for intensitet, rejse-styrke 2 runder. Fri fre 8/1 (hjemrejse), hjemme lør 9/1, R&R i weekenden."
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 19,
+      "ctlTarget": 51,
+      "purpose": "Early Base 2/6 hjemme. Styrke 3× med 3 runder, A flyttet til fre 15/1 så lør 16/1 er fri. VO2 5×3 tir som ugens eneste hårde pas, sweet spot 3×15 tor, søndag Langtur 3 t."
+    },
+    {
+      "action": "set_week_targets",
+      "programId": "tds-2027",
+      "week": 20,
+      "ctlTarget": 54
+    }
+  ]
+}
