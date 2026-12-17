@@ -573,3 +573,9 @@
 - **mandag 2027-08-23** (uge 51, apply_proposal): hviledag → FaF 1 Z2 - Rolig 60 (60 min)
 - **torsdag 2027-08-26** (uge 51, apply_proposal): hviledag → FaF 1 Z2 - Aktivering 60 (60 min)
 - **lørdag 2027-08-28** (uge 51, apply_proposal): hviledag → Tour des Stations Ultrafondo — 242 km / 8.848 hm (1080 min) [langt]
+
+### Planændring 17/12 14:12
+- **mandag 2027-07-19** (uge 46, apply_proposal): Cykel Z2 90 min Alperne (90 min) [langt] → Styrke A · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-07-20** (uge 46, apply_proposal): Cykel bjergdag 2 t Alperne (120 min) [langt] → Cykel bakketur 2 t (120 min) [langt]
+- **onsdag 2027-07-21** (uge 46, apply_proposal): Cykel bjergdag 2 t Alperne (120 min) [langt] → Cykel bakketur 2 t (120 min) [langt]
+- **lørdag 2027-07-24** (uge 46, apply_proposal): Cykel Z2 10 t Alperne (600 min) [langt] → Cykel Z2 10 t udendørs (600 min) [langt]
