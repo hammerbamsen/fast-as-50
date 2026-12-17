@@ -13,12 +13,14 @@ skidage fik 135 TSS i stedet for 36 og styrke 17 i stedet for 12.
 build_workouts.py importerer nu herfra. Kalibrering mod Kennets faktiske
 Intervals-load, 90 dage: svoem 3 pas -> ca. 20 (var 50), styrke 25 pas ->
 ca. 28 (var 40), Z2-loeb 5 pas -> median 62 (var 55). Ride 0,45 bekraeftet.
-AlpineSki 0,12 er et skoen UDEN maalinger.
+AlpineSki 0,12 er et skoen UDEN maalinger. BackcountrySki hoejet 0,18 -> 0,20
+17/12-2026 (Kennets valg): midten af hans egne bjergvandringer, der ligger
+paa 18-23 TSS/time. Off-piste med stigninger er samme slags arbejde.
 """
 
 _LOAD_IF2 = {"Ride": 0.45, "VirtualRide": 0.45, "Run": 0.62, "Swim": 0.20,
              "OpenWaterSwim": 0.20, "WeightTraining": 0.28, "Hike": 0.18, "Walk": 0.12,
-             "AlpineSki": 0.12, "BackcountrySki": 0.18, "NordicSki": 0.30}
+             "AlpineSki": 0.12, "BackcountrySki": 0.20, "NordicSki": 0.30}
 
 
 def estimate_load(wo: dict) -> int:

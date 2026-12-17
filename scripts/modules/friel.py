@@ -141,7 +141,11 @@ def _program(plan, athlete="kennet", today=None):
     return p
 
 VO2_MARKERS = ("vo2", "5×3", "4×5", "6×3", "5x3", "4x5", "6x3",
-               "bjerg z4", "bjerg-intervaller", "sa calobra")
+               "bjerg z4", "bjerg-intervaller", "sa calobra",
+               # 17/12-2026 (Kennets valg): en 20-min FTP-test er et maksimalt
+               # pas og opfylder build-ugens VO2-krav. Uden den stod uge 24
+               # permanent med vo2_missing, efter at testen erstattede VO2 5x3.
+               "ftp-test", "test - ftp", "test – ftp")
 
 
 def _is_run(wo):

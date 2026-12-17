@@ -46,7 +46,7 @@ def test_load_if2_vaerdier_er_laaste():
     assert ie._LOAD_IF2 == {
         "Ride": 0.45, "VirtualRide": 0.45, "Run": 0.62, "Swim": 0.20,
         "OpenWaterSwim": 0.20, "WeightTraining": 0.28, "Hike": 0.18, "Walk": 0.12,
-        "AlpineSki": 0.12, "BackcountrySki": 0.18, "NordicSki": 0.30,
+        "AlpineSki": 0.12, "BackcountrySki": 0.20, "NordicSki": 0.30,
     }
 
 
@@ -62,5 +62,5 @@ def test_build_workouts_har_ikke_sin_egen_load_tabel():
 def test_ski_falder_ikke_tilbage_paa_cykelfaktoren():
     """En skidag uden kendt type ville ramme default 0,45 og give 3x for meget."""
     wo = {"name": "Off-piste ski Z2 5 t", "type": "BackcountrySki", "moving_time": 5 * 3600}
-    assert ie.estimate_load(wo) == 90          # 5 t * 0,18 * 100
+    assert ie.estimate_load(wo) == 100         # 5 t * 0,20 * 100
     assert ie.estimate_load(wo) < 5 * 0.45 * 100
