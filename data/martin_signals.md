@@ -517,3 +517,35 @@
 
 ### Planændring 17/12 13:27
 - **tirsdag 2027-05-04** (uge 35, apply_proposal): FaF 3 SS - 3 x 15 (84 min) → FaF 5 VO2 - 5 x 3 (71 min) [hårdt]
+
+### Planændring 17/12 13:34
+- **mandag 2027-06-14** (uge 41, apply_proposal): hviledag → Styrke A · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-06-15** (uge 41, apply_proposal): hviledag → FaF 4 Tær - 2 x 20 (79 min)
+- **onsdag 2027-06-16** (uge 41, apply_proposal): hviledag → Løb Z2 40 min (40 min); Svøm 1500m let teknisk (45 min)
+- **torsdag 2027-06-17** (uge 41, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
+- **lørdag 2027-06-19** (uge 41, apply_proposal): hviledag → Styrke B · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Lang Z2 2 t (130 min) [langt]
+- **søndag 2027-06-20** (uge 41, apply_proposal): hviledag → Cykel Z2 6 t udendørs (360 min) [langt]
+- **mandag 2027-06-21** (uge 42, apply_proposal): hviledag → Styrke A · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-06-22** (uge 42, apply_proposal): hviledag → FaF 4 Tær - Norsk kontrolleret (103 min) [langt]
+- **onsdag 2027-06-23** (uge 42, apply_proposal): hviledag → Løb Z2 40 min (40 min); Svøm 1500m let teknisk (45 min)
+- **torsdag 2027-06-24** (uge 42, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
+- **lørdag 2027-06-26** (uge 42, apply_proposal): hviledag → Styrke B · Functional 4 · 3 runder (45 min)
+- **søndag 2027-06-27** (uge 42, apply_proposal): hviledag → Cykel Z2 7 t med tempo sidst udendørs (420 min) [hårdt, langt]
+- **mandag 2027-06-28** (uge 43, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **onsdag 2027-06-30** (uge 43, apply_proposal): hviledag → Løb Z2 40 min (40 min); Svøm 1500m let teknisk (45 min)
+- **fredag 2027-07-02** (uge 43, apply_proposal): hviledag → FaF 3 SS - 3 x 15 (84 min)
+- **søndag 2027-07-04** (uge 43, apply_proposal): hviledag → FaF 1 Z2 - Langtur 4 t (240 min) [langt]
+- **mandag 2027-07-05** (uge 44, apply_proposal): hviledag → Styrke A · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-07-06** (uge 44, apply_proposal): hviledag → FaF 2 Dur - Kvalitet sent 3 x 8 (189 min) [langt]
+- **lørdag 2027-07-10** (uge 44, apply_proposal): hviledag → Styrke B · Functional 4 · 3 runder (45 min); FaF 5 VO2 - 10 x 1 (53 min) [hårdt]
+- **søndag 2027-07-11** (uge 44, apply_proposal): hviledag → Cykel Z2 8 t udendørs (480 min) [langt]
+- **mandag 2027-07-12** (uge 45, apply_proposal): hviledag → Styrke A · Functional 4 · 2 runder (25 min); FaF 1 Z2 - Rolig 60 (60 min)
+- **tirsdag 2027-07-13** (uge 45, apply_proposal): hviledag → FaF 4 Tær - Over-unders 3 x 10 (71 min)
+- **onsdag 2027-07-14** (uge 45, apply_proposal): hviledag → Løb Z2 40 min (40 min); Svøm 1500m let teknisk (45 min)
+- **fredag 2027-07-16** (uge 45, apply_proposal): hviledag → FaF 1 Z2 - Grundtur 80 (80 min)
+- **søndag 2027-07-18** (uge 45, apply_proposal): hviledag → FaF 1 Z2 - Langtur 4 t (240 min) [langt]
+- **mandag 2027-07-19** (uge 46, apply_proposal): hviledag → Cykel Z2 90 min Alperne (90 min) [langt]
+- **tirsdag 2027-07-20** (uge 46, apply_proposal): hviledag → Cykel bjergdag 2 t Alperne (120 min) [langt]
+- **onsdag 2027-07-21** (uge 46, apply_proposal): hviledag → Cykel bjergdag 2 t Alperne (120 min) [langt]
+- **fredag 2027-07-23** (uge 46, apply_proposal): hviledag → Cykel Z2 70 min Alperne (70 min)
+- **lørdag 2027-07-24** (uge 46, apply_proposal): hviledag → Cykel Z2 10 t Alperne (600 min) [langt]
