@@ -1,21 +1,4 @@
 {
- "rmxmuftgxz0w9": {
-  "status": "ok",
-  "gate": {
-   "status": "ok",
-   "flags": [],
-   "msg": "Godkendt"
-  },
-  "dates_changed": [
-   "2026-12-15",
-   "2026-12-22"
-  ],
-  "plan_commit": "9fd1e3bc8ab1fd65f005a715d0af43912e973a00",
-  "sync_errors": [],
-  "athlete": "kennet",
-  "request_ts": "2026-12-14T05:40:21+00:00",
-  "request_id": "rmxmuftgxz0w9"
- },
  "chat-2026-12-14-aktivering": {
   "status": "ok",
   "gate": {
@@ -337,5 +320,35 @@
   "proposal_id": "2026-12-17-tsstarget-ku51-ku53",
   "proposal_commit": "76965e068ee3696d84370ffa9ad0ef1da03a8f00",
   "request_id": "r20261217T0835Z-tsstarget"
+ },
+ "r20261217T0855Z-ftptest": {
+  "status": "reject",
+  "gate": {
+   "status": "reject",
+   "flags": [
+    {
+     "week": 28,
+     "rule": "ctl_ramp",
+     "level": "HARD",
+     "msg": "CTL-ramp +12.1 i uge 11 (hårdt loft 8)",
+     "historic": false
+    },
+    {
+     "week": 28,
+     "rule": "tsb_floor",
+     "level": "HARD",
+     "msg": "TSB -44.1 i uge 11 under gulv -35 (camp)",
+     "historic": false
+    }
+   ],
+   "msg": "Afvist: CTL-ramp +12.1 i uge 11 (hårdt loft 8); TSB -44.1 i uge 11 under gulv -35 (camp)"
+  },
+  "dates_changed": [
+   "2027-02-16",
+   "2027-02-18"
+  ],
+  "athlete": "kennet",
+  "request_ts": "2026-12-17T08:43:49+00:00",
+  "request_id": "r20261217T0855Z-ftptest"
  }
 }
