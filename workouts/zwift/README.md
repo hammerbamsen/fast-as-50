@@ -18,7 +18,7 @@ efter kategori fordi navnene starter med `FaF 0`-`FaF 6`.
 - **3 Sweet spot**: 1 pas
 - **4 Tærskel**: 5 pas
 - **5 VO2max**: 5 pas
-- **6 Bjerg / TdS**: 5 pas
+- **6 Bjerg / TdS**: 6 pas
 
 ## Regler
 - Max 2 hårde cykelpas om ugen, mindst 72 timer imellem
@@ -49,6 +49,7 @@ efter kategori fordi navnene starter med `FaF 0`-`FaF 6`.
 - `FaF_1_Z2_-_Opvarmning_15.zwo` — FaF 1 Z2 - Opvarmning 15 · 15 min · let
 - `FaF_6_Bjerg_-_Sa_Calobra_Zwift_Video.zwo` — FaF 6 Bjerg - Sa Calobra Zwift Video · 55 min · moderat
 - `FaF_6_Bjerg_-_TdS_2_x_45_traening.zwo` — FaF 6 Bjerg - TdS 2 x 45 træning · 134 min · moderat
+- `FaF_6_Bjerg_-_TdS_2_x_45_lang_45_t.zwo` — FaF 6 Bjerg - TdS 2 x 45 lang 4,5 t · 270 min · moderat
 - `FaF_6_Bjerg_-_TdS_racepace_3_x_50.zwo` — FaF 6 Bjerg - TdS racepace 3 x 50 · 185 min · let
 - `FaF_1_Z2_-_Aktivering_60.zwo` — FaF 1 Z2 - Aktivering 60 · 60 min · let
 - `FaF_1_Z2_-_Langtur_4_t.zwo` — FaF 1 Z2 - Langtur 4 t · 240 min · let
