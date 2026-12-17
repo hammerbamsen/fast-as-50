@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-17 12:46",
+    "updated": "2026-12-17 13:18",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -3818,7 +3818,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-17T11:46:13.384575",
+  "credentialsCheckedTs": "2026-12-17T12:18:42.296205",
   "coachAssessmentTsFull": "2026-12-17T07:18:02",
   "coachAssessmentWeightAtGen": 74.3,
   "coachAssessmentAfAtGen": 3,
@@ -6495,10 +6495,10 @@
         "blockType": "CAMP",
         "mesoWeek": "1/1",
         "ctlTarget": 72,
-        "tssTarget": 750,
+        "tssTarget": 745,
         "tssActual": null,
-        "purpose": "Alpelejren: lørdag 24/7 er ti timer med over 4.000 hm — din eneste eksponering over otte timer før TdS, og generalprøven på fueling. De øvrige dage er korte med vilje: lejren tåler 750 TSS ved den CTL du reelt når, og de ti timer er 450 af dem. Back-to-back bjergdage tir+ons er derfor 2 t hver, ikke fem. Er lejren ikke booket 1/6, så kør de ti timer hjemme i stedet.",
-        "note": "LEJR #4 Alperne (tidligere fejlnummereret #2 — Mallorca var #1 marts, #2 april, #3 maj). Back-to-back bjergdage. CTL-peak. Gearing testes. FTP-test i lejren.",
+        "purpose": "Hjemmeuge i stedet for Alpelejren. Lørdag 24/7 er ti timer sammenhængende — din eneste eksponering over otte timer før TdS og generalprøven på fueling. Hjemme får du varigheden, ikke de 4.000 højdemeter. Bakkerepetitioner tir+ons som back-to-back, korte med vilje: ugen tåler 745 TSS, og de ti timer er 450 af dem. Bookes Alperne alligevel, retter vi tilbage.",
+        "note": "Alpelejren IKKE booket pr. 17/12-2026 — ugen er skrevet som hjemmeuge. Bookes lejren inden 1/6, rettes den tilbage til Alperne med back-to-back bjergdage. blockType bliver CAMP, fordi det stadig er ugens belastningsblok.",
         "quota": {
           "haard": 2,
           "moderat": 2
@@ -6508,8 +6508,8 @@
           "moderat": 0
         },
         "keySessions": [
-          "Cykel bjergdag 2 t Alperne",
-          "Cykel Z2 10 t Alperne"
+          "Cykel bakketur 2 t",
+          "Cykel Z2 10 t udendørs"
         ],
         "flags": [
           {
@@ -6520,7 +6520,7 @@
           }
         ],
         "races": [],
-        "travel": "Alpelejr #4",
+        "travel": null,
         "isCurrent": false,
         "isPast": false,
         "hasDays": true
@@ -16374,11 +16374,11 @@
             "weekday": "Man",
             "entries": [
               {
-                "id": "ee1bceec",
-                "name": "Cykel Z2 90 min Alperne",
-                "type": "Ride",
-                "disc": "bike",
-                "mins": 90,
+                "id": "06251b4d",
+                "name": "Styrke A · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
                 "libraryId": null,
                 "load": "let",
                 "erg": null,
@@ -16387,10 +16387,30 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Ankomstdag. Ben i gang efter rejsen.",
+                "note": "Styrke A.",
                 "isKey": false,
                 "optional": false,
-                "start": "07:00",
+                "start": "06:30",
+                "startFixed": false
+              },
+              {
+                "id": "b3401d2e",
+                "name": "FaF 1 Z2 - Rolig 60",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 60,
+                "libraryId": "z2_rolig_60",
+                "load": "let",
+                "erg": true,
+                "purpose": "Restitutionsuger. Ren zone 2 i 60 min uden aktiveringer. Bygget 13/11-2026 til uge 47, hvor kroppen mangler restitution.",
+                "zwiftName": "FaF 1 Z2 - Rolig 60",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": null,
+                "isKey": false,
+                "optional": false,
+                "start": "07:15",
                 "startFixed": false
               }
             ],
@@ -16403,8 +16423,8 @@
             "weekday": "Tir",
             "entries": [
               {
-                "id": "f5f06acf",
-                "name": "Cykel bjergdag 2 t Alperne",
+                "id": "78a960bc",
+                "name": "Cykel bakketur 2 t",
                 "type": "Ride",
                 "disc": "bike",
                 "mins": 120,
@@ -16416,7 +16436,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Foerste bjergdag, back-to-back med onsdag.",
+                "note": "Bakkerepetitioner. Hjemmeversionen af lejrens bjergdag.",
                 "isKey": true,
                 "optional": false,
                 "start": "07:00",
@@ -16432,8 +16452,8 @@
             "weekday": "Ons",
             "entries": [
               {
-                "id": "acb0d2d3",
-                "name": "Cykel bjergdag 2 t Alperne",
+                "id": "cb62a8a8",
+                "name": "Cykel bakketur 2 t",
                 "type": "Ride",
                 "disc": "bike",
                 "mins": 120,
@@ -16445,7 +16465,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Anden bjergdag. Korte dage med vilje — loerdagens ti timer er ugens formaal.",
+                "note": "Anden bakkedag, back-to-back med tirsdag.",
                 "isKey": true,
                 "optional": false,
                 "start": "07:00",
@@ -16460,8 +16480,8 @@
             "date": "2027-07-22",
             "weekday": "Tor",
             "entries": [],
-            "restNote": "Fri. To dage ben op foer den lange.",
-            "restId": "d6772472",
+            "restNote": "Fri. To dage ben op før lørdagens ti timer.",
+            "restId": "f7363551",
             "isToday": false
           },
           {
@@ -16469,11 +16489,11 @@
             "weekday": "Fre",
             "entries": [
               {
-                "id": "9f189660",
-                "name": "Cykel Z2 70 min Alperne",
-                "type": "Ride",
-                "disc": "bike",
-                "mins": 70,
+                "id": "ad1db840",
+                "name": "Styrke B · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
                 "libraryId": null,
                 "load": "let",
                 "erg": null,
@@ -16482,10 +16502,30 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Aabner. Intet andet dagen foer.",
+                "note": "Styrke B.",
                 "isKey": false,
                 "optional": false,
-                "start": "07:00",
+                "start": "06:30",
+                "startFixed": false
+              },
+              {
+                "id": "63b0c902",
+                "name": "FaF 1 Z2 - Aktivering 60",
+                "type": "Ride",
+                "disc": "bike",
+                "mins": 60,
+                "libraryId": "z2_aabnere_60",
+                "load": "let",
+                "erg": true,
+                "purpose": "Race-uge og stille uger. Zone 2 med fire korte aktiveringer i høj kadence, så benene vågner uden at der bygges træthed. Bygget 2/9-2026 to dage før Médoc.",
+                "zwiftName": "FaF 1 Z2 - Aktivering 60",
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Åbner. Intet andet dagen før.",
+                "isKey": false,
+                "optional": false,
+                "start": "07:15",
                 "startFixed": false
               }
             ],
@@ -16498,8 +16538,8 @@
             "weekday": "Lør",
             "entries": [
               {
-                "id": "6d0cfc56",
-                "name": "Cykel Z2 10 t Alperne",
+                "id": "e19882a9",
+                "name": "Cykel Z2 10 t udendørs",
                 "type": "Ride",
                 "disc": "bike",
                 "mins": 600,
@@ -16511,7 +16551,7 @@
                 "done": false,
                 "actualMins": null,
                 "actualTss": null,
-                "note": "Lejrens formaal: ti timer med over 4.000 hm. Din eneste eksponering over otte timer foer TdS. Spis fra time 1 hele vejen — det er ogsaa generalproeven paa fueling.",
+                "note": "Ugens formål: ti timer sammenhængende. Hjemme får du varigheden, ikke de 4.000 højdemeter — det er prisen for ikke at tage til Alperne. Generalprøve på fueling: spis fra time 1 hele vejen.",
                 "isKey": true,
                 "optional": false,
                 "start": "07:00",
@@ -16526,8 +16566,8 @@
             "date": "2027-07-25",
             "weekday": "Søn",
             "entries": [],
-            "restNote": "Hjemrejse fra Alpelejren — fri.",
-            "restId": "79400968",
+            "restNote": "Fri.",
+            "restId": "539415ec",
             "isToday": false
           }
         ]
@@ -19051,9 +19091,9 @@
       "Styrke 3/2 · check-in —",
       "Cut-tjek: warn — 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (52, RECOVERY): TSS-mål 230 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
-      "Planændringer siden sidst: 16 — se martin_signals.md"
+      "Planændringer siden sidst: 17 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-17T11:46:13Z"
+    "generatedAt": "2026-12-17T12:18:42Z"
   },
   "proposals": [],
   "ftp": {
