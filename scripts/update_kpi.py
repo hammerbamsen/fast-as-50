@@ -867,6 +867,34 @@ def main():
     except Exception as _e:
         print(f"  CTL-rekalibrering fejlede (ikke-blokerende): {_e}")
 
+    # --- FTP-test opdaget (17/12-2026): forslag med nye zoner, aldrig automatisk.
+    # set_zones fandtes kun som edit_apply-action, saa zonerne blev skrevet, hvis
+    # og kun hvis Kennet huskede at dispatche den efter en test. Med en test 16/2
+    # og lejre i marts, april og maj er en glemt test fem maaneder paa et forkert
+    # FTP-tal. Modulet skriver aldrig zoner selv — kun et pending forslag.
+    try:
+        from modules import ftp_detect as _fd
+        _fund = _fd.find_test(PLAN, _acts_this_week, today=today)
+        if _fund and _fund.get("watt20") is None:
+            _msg = (f"FTP-test {_fund['dato']} er koert, men 20-min-effekten kunne ikke "
+                    f"laeses fra Intervals. Saet zonerne manuelt med set_zones.")
+            print(f"  FTP-test: {_msg}")
+            warnings.append({'type': 'ftp_test', 'level': 'warn', 'message': _msg})
+            data['warnings'] = warnings
+        elif _fund:
+            _fp = _fd.byg_forslag(_fund)
+            if _fp is None:
+                print(f"  FTP-test {_fund['dato']}: {_fund['ny_ftp']} W — aendring under "
+                      f"{_fd.MIN_AENDRING_W} W, intet forslag skrevet")
+            else:
+                from modules import proposals as _props2
+                _pth2 = _props2.save(_fp)
+                _rel2 = str(_pth2.relative_to(_props2.ROOT))
+                gh_put(_rel2, None, _props2.dumps(_fp), f"forslag: {_fp['id']} ({_fp['title']})")
+                print(f"  FTP-test: forslag {_fp['id']} skrevet — {_fp['summary'][0]}")
+    except Exception as _e:
+        print(f"  FTP-detektion fejlede (ikke-blokerende): {_e}")
+
     # --- Forslag (blok 9): data/proposals/*.json med status pending -> data.proposals
     # (before = nuværende plan, after = forslaget, pr. ISO-uge). Tomt array når ingen.
     data['proposals'] = []

@@ -87,6 +87,9 @@
           },
           {
             "$ref": "#/$defs/setRace"
+          },
+          {
+            "$ref": "#/$defs/setZones"
           }
         ]
       }
@@ -751,6 +754,54 @@
               ]
             }
           }
+        }
+      }
+    },
+    "setZones": {
+      "type": "object",
+      "description": "Saetter atletens zoner efter en FTP-test (17/12-2026). Ingen dage beroert, ingen sync. Skrives automatisk af ftp_detect.py; mennesket godkender forslaget.",
+      "required": [
+        "action"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "set_zones"
+          ]
+        },
+        "athlete": {
+          "type": "string"
+        },
+        "ftpW": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 100,
+          "maximum": 500
+        },
+        "thresholdSec": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 150,
+          "maximum": 480
+        },
+        "effectiveFrom": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       }
     }

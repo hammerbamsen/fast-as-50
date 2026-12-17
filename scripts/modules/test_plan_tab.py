@@ -132,8 +132,13 @@ def test_build_plan_tab_window_spans_program_switch():
     assert len(t["weeks"]) == 56
     assert t["weeks"][-1]["programId"] == "tds-2027" and t["weeks"][-1]["week"] == 51
     # sessions kun for uger med dage i plan.json (dage t.o.m. 1/11) — opslag på start
-    assert len(t["sessions"]) < len(t["weeks"])
+    # Reglen: der er sessions for uger MED dage, aldrig for uger uden. Den
+    # tidligere "<" antog, at nogle uger stadig var uskrevne — det holdt indtil
+    # 17/12-2026, hvor hele tds-2027 fik dage, og testen faldt af den grund.
+    assert len(t["sessions"]) <= len(t["weeks"])
     assert all(any(w["start"] == s["start"] for w in t["weeks"]) for s in t["sessions"])
+    _med_dage = {w["start"] for w in t["weeks"] if w["hasDays"]}
+    assert {s["start"] for s in t["sessions"]} == _med_dage
     # Vaelg en tom uge dynamisk: hvilke uger der har dage flytter sig med hvert
     # forslag (uge 30 fik dage 27/11-2026). Asserteringen er reglen, ikke ugetallet.
     empty = next((w for w in t["weeks"]

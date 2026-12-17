@@ -185,6 +185,12 @@ def validate(prop: dict) -> None:
             seen_wp.add(pid_)
             _validate_weight_plan(ch.get("weightPlan"))
             continue
+        if ch.get("action") == "set_zones":
+            if not ch.get("ftpW") and not ch.get("thresholdSec"):
+                raise ValueError("set_zones: ftpW og/eller thresholdSec mangler")
+            if ch.get("ftpW") is not None and not 100 <= int(ch["ftpW"]) <= 500:
+                raise ValueError(f"set_zones: ftpW {ch['ftpW']} uden for 100-500 W")
+            continue
         if ch.get("action") == "set_race":
             if not isinstance(ch.get("programId"), str) or not ch["programId"]:
                 raise ValueError("set_race: programId mangler")
@@ -257,7 +263,7 @@ def validate(prop: dict) -> None:
             _validate_actuals(ch)
             continue
         if ch.get("action") != "set_day":
-            raise ValueError(f"Ukendt change-action {ch.get('action')!r} — kun set_day, set_week_targets, set_travel, set_actuals, set_season, set_goals og set_weight_plan understøttes")
+            raise ValueError(f"Ukendt change-action {ch.get('action')!r} — kun set_day, set_week_targets, set_travel, set_actuals, set_season, set_goals, set_weight_plan, set_race og set_zones understøttes")
         try:
             d_iso = date.fromisoformat(str(ch.get("date"))).isoformat()
         except (TypeError, ValueError):
@@ -345,6 +351,9 @@ def apply_changes(plan: dict, changes: list, athlete: str = "kennet") -> tuple[d
             continue                     # ingen dage berørt -> intet at synke
         if ch.get("action") == "set_season":
             _apply_season(sim, ch)
+            continue                     # ingen dage berørt -> intet at synke
+        if ch.get("action") == "set_zones":
+            _apply_zones(sim, ch)
             continue                     # ingen dage berørt -> intet at synke
         if ch.get("action") == "set_race":
             _apply_race(sim, ch)
@@ -790,6 +799,27 @@ def _apply_goals(sim: dict, ch: dict) -> dict:
     for k, v in ch["goals"].items():
         goals[k] = v
     return goals
+
+
+def _apply_zones(sim: dict, ch: dict) -> dict:
+    """Saetter atletens zoner ud fra ftpW og/eller thresholdSec, praecis som
+    edit_apply's set_zones-action. Tilfoejet 17/12-2026: zonerne blev kun skrevet,
+    hvis Kennet selv huskede at dispatche set_zones efter en FTP-test, og en glemt
+    test ville lade hele foraaret koere videre paa et gammelt tal. ftp_detect.py
+    laver forslaget automatisk; mennesket godkender det.
+    """
+    from . import zones as _zones
+    ath = ch.get("athlete", "kennet")
+    cur = (sim.get("athletes", {}).get(ath) or {}).get("zones")
+    if not cur:
+        raise ValueError(f"set_zones: atlet {ath!r} har ingen zones-blok")
+    sim["athletes"][ath]["zones"] = _zones.set_zones(
+        cur, threshold_sec=ch.get("thresholdSec"), ftp_w=ch.get("ftpW"))
+    if ch.get("ftpW"):
+        from . import ftp_track
+        eff = date.fromisoformat(ch["effectiveFrom"]) if ch.get("effectiveFrom") else date.today()
+        ftp_track.record(sim, int(ch["ftpW"]), eff, ch.get("source") or "set_zones (forslag)", ath)
+    return sim["athletes"][ath]["zones"]
 
 
 def _apply_race(sim: dict, ch: dict) -> dict:
