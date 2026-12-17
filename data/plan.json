@@ -409,12 +409,12 @@
           "start": "2026-12-14",
           "phase": "Preparation",
           "blockType": "BASE+",
-          "ctlTarget": 55,
+          "ctlTarget": 40,
           "ftpTarget": 258,
           "tssTarget": 500,
           "location": "Gentofte",
           "wkgTarget": 3.6,
-          "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør, Tær 2×20 tor. Aktivering 60 tir (flyttet fra 22/12).",
+          "purpose": "Grundtur 80 søn — bjergtempo 2×45 taget ud 17/12 (TSB −18, HRV 49→44, syv træningsdage i træk). Lang Z2 2 t lør, Tær 2×20 tor kørt med nedsat effekt. Aktivering 60 tir.",
           "quota": {
             "haard": 1,
             "moderat": 2
@@ -425,7 +425,7 @@
           "start": "2026-12-21",
           "phase": "Preparation",
           "blockType": "RECOVERY",
-          "ctlTarget": 52,
+          "ctlTarget": 40,
           "ftpTarget": 258,
           "tssTarget": 260,
           "location": "Gentofte / jul",
@@ -442,13 +442,13 @@
           "start": "2026-12-28",
           "phase": "Preparation",
           "blockType": "BASE",
-          "ctlTarget": 54,
+          "ctlTarget": 42,
           "ftpTarget": 258,
           "tssTarget": 440,
           "location": "Gentofte / Mallorca",
           "note": "Nytår.",
           "wkgTarget": 3.6,
-          "purpose": "Nytår hjemme: Tærskel 3×12 tir, Grundtur 80 tor, styrke 3×. Afrejse til Mallorca lør 2/1, første tur søn 3/1.",
+          "purpose": "Nytår hjemme: Tærskel 3×12 tir, Grundtur 80 tor, styrke 3×. Nytårsdag fre 1/1 er hviledag. Afrejse til Mallorca lør 2/1, første tur søn 3/1.",
           "quota": {
             "haard": 1,
             "moderat": 0
@@ -459,12 +459,12 @@
           "start": "2027-01-04",
           "phase": "Early Base",
           "blockType": "BASE",
-          "ctlTarget": 56,
+          "ctlTarget": 47,
           "ftpTarget": 263,
-          "tssTarget": 460,
+          "tssTarget": 515,
           "location": "Mallorca / Gentofte",
           "wkgTarget": 3.75,
-          "purpose": "Early Base 1/6 på Mallorca til og med fre 8/1: fire ture i Z1-2 (180/120/150/90 min), volumen frem for intensitet, rejse-styrke 2 runder. Hjemme lør 9/1, R&R i weekenden.",
+          "purpose": "Early Base 1/6 på Mallorca til og med tor 7/1: fire ture i Z1-2 (180/120/150/90 min), volumen frem for intensitet, rejse-styrke 2 runder. Fri fre 8/1 (hjemrejse), hjemme lør 9/1, R&R i weekenden.",
           "quota": {
             "haard": 0,
             "moderat": 0
@@ -475,12 +475,12 @@
           "start": "2027-01-11",
           "phase": "Early Base",
           "blockType": "BASE",
-          "ctlTarget": 58,
+          "ctlTarget": 51,
           "ftpTarget": 263,
           "tssTarget": 480,
           "location": "Gentofte",
           "wkgTarget": 3.75,
-          "purpose": "Early Base 2/6 hjemme. Styrke 3× med 3 runder. VO2 5×3 tir som ugens eneste hårde pas, sweet spot 3×15 tor, søndag 4 t.",
+          "purpose": "Early Base 2/6 hjemme. Styrke 3× med 3 runder, A flyttet til fre 15/1 så lør 16/1 er fri. VO2 5×3 tir som ugens eneste hårde pas, sweet spot 3×15 tor, søndag Langtur 3 t.",
           "quota": {
             "haard": 1,
             "moderat": 1
@@ -491,7 +491,7 @@
           "start": "2027-01-18",
           "phase": "Early Base",
           "blockType": "BASE+",
-          "ctlTarget": 60,
+          "ctlTarget": 54,
           "ftpTarget": 263,
           "tssTarget": 510,
           "location": "Gentofte",
@@ -11202,105 +11202,76 @@
           "date": "2026-12-20",
           "entries": [
             {
-              "id": "46c74940",
-              "libraryId": "bjerg_tds_2x45",
+              "id": "8b31a581",
+              "libraryId": "z2_grundtur_80",
               "workout": {
-                "name": "FaF 6 Bjerg - TdS 2 x 45 træning",
+                "name": "FaF 1 Z2 - Grundtur 80",
                 "type": "Ride",
-                "moving_time": 8040,
-                "description": "- Varm-op 15m ramp 45-68% FTP\n\n2x \n- Aktivering 1m 95% FTP\n- Pause 1m 55% FTP\n\n- Let 5m 62% FTP\n- STIGNING 1 45m 80% FTP @ 74 rpm\n- Nedkørsel 10m 55% FTP @ 95 rpm\n- STIGNING 2 45m 80% FTP @ 74 rpm\n- Cool-down 10m ramp 60-40% FTP\n\nFORMÅL: To stigninger af 45 minutter på 80%. Dette er et TRÆNINGSPAS, ikke en racesimulering — 80% kan ikke holdes i 13 timer af nogen.",
+                "moving_time": 4800,
+                "description": "- Varm-op 10m ramp 45-62% FTP\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Zone 2 25m 66% FTP\n- Kadence 100 5m 70% FTP @ 100 rpm\n- Cool-down 10m ramp 62-40% FTP\n\nFORMÅL: Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
                 "workout_doc": {
                   "steps": [
                     {
                       "ramp": true,
                       "power": {
                         "start": 45,
-                        "end": 68,
+                        "end": 62,
                         "units": "%ftp"
                       },
-                      "duration": 900,
+                      "duration": 600,
                       "warmup": true,
                       "text": "Varm-op"
                     },
                     {
-                      "reps": 2,
-                      "text": "2x",
-                      "steps": [
-                        {
-                          "power": {
-                            "start": 95,
-                            "end": 95,
-                            "units": "%ftp"
-                          },
-                          "duration": 60,
-                          "text": "Aktivering 95% FTP"
-                        },
-                        {
-                          "power": {
-                            "start": 55,
-                            "end": 55,
-                            "units": "%ftp"
-                          },
-                          "duration": 60,
-                          "text": "Pause 55% FTP"
-                        }
-                      ]
+                      "power": {
+                        "start": 66,
+                        "end": 66,
+                        "units": "%ftp"
+                      },
+                      "duration": 1500,
+                      "text": "Zone 2 66% FTP"
                     },
                     {
                       "power": {
-                        "start": 62,
-                        "end": 62,
+                        "start": 70,
+                        "end": 70,
                         "units": "%ftp"
                       },
                       "duration": 300,
-                      "text": "Let 62% FTP"
-                    },
-                    {
-                      "power": {
-                        "start": 80,
-                        "end": 80,
-                        "units": "%ftp"
-                      },
-                      "duration": 2700,
-                      "text": "STIGNING 1 80% FTP",
+                      "text": "Kadence 100 70% FTP",
                       "cadence": {
-                        "start": 74,
-                        "end": 74,
+                        "start": 100,
+                        "end": 100,
                         "units": "rpm"
                       }
                     },
                     {
                       "power": {
-                        "start": 55,
-                        "end": 55,
+                        "start": 66,
+                        "end": 66,
                         "units": "%ftp"
                       },
-                      "duration": 600,
-                      "text": "Nedkørsel 55% FTP",
-                      "cadence": {
-                        "start": 95,
-                        "end": 95,
-                        "units": "rpm"
-                      }
+                      "duration": 1500,
+                      "text": "Zone 2 66% FTP"
                     },
                     {
                       "power": {
-                        "start": 80,
-                        "end": 80,
+                        "start": 70,
+                        "end": 70,
                         "units": "%ftp"
                       },
-                      "duration": 2700,
-                      "text": "STIGNING 2 80% FTP",
+                      "duration": 300,
+                      "text": "Kadence 100 70% FTP",
                       "cadence": {
-                        "start": 74,
-                        "end": 74,
+                        "start": 100,
+                        "end": 100,
                         "units": "rpm"
                       }
                     },
                     {
                       "ramp": true,
                       "power": {
-                        "start": 60,
+                        "start": 62,
                         "end": 40,
                         "units": "%ftp"
                       },
@@ -11310,8 +11281,7 @@
                     }
                   ]
                 }
-              },
-              "note": "Bjerg 2×45 + fri Z2-forlængelse til 3,5 t hvis benene er der."
+              }
             }
           ]
         },
@@ -11972,81 +11942,9 @@
           "date": "2027-01-01",
           "entries": [
             {
-              "id": "e2c7d30a",
-              "workout": {
-                "name": "Løb Z2 45 min",
-                "type": "Run",
-                "moving_time": 2700,
-                "description": "- Varm-op 1 3m 6:28-6:52/km Pace\n- Varm-op 2 3m 5:51-6:11/km Pace\n- Varm-op 3 4m 5:33-5:50/km Pace\n- Base 30m 4:51-5:28/km Pace\n- Cool 1 2m 5:51-6:11/km Pace\n- Cool 2 2m 6:28-6:52/km Pace\n- Cool 3 1m 7:07-7:37/km Pace",
-                "workout_doc": {
-                  "steps": [
-                    {
-                      "text": "Varm-op 1 6:28-6:52/km",
-                      "pace": {
-                        "start": 62,
-                        "end": 66,
-                        "units": "%pace"
-                      },
-                      "duration": 180
-                    },
-                    {
-                      "text": "Varm-op 2 5:51-6:11/km",
-                      "pace": {
-                        "start": 69,
-                        "end": 73,
-                        "units": "%pace"
-                      },
-                      "duration": 180
-                    },
-                    {
-                      "text": "Varm-op 3 5:33-5:50/km",
-                      "pace": {
-                        "start": 73,
-                        "end": 77,
-                        "units": "%pace"
-                      },
-                      "duration": 240
-                    },
-                    {
-                      "text": "Base 4:51-5:28/km",
-                      "pace": {
-                        "start": 78,
-                        "end": 88,
-                        "units": "%pace"
-                      },
-                      "duration": 1800
-                    },
-                    {
-                      "text": "Cool 1 5:51-6:11/km",
-                      "pace": {
-                        "start": 69,
-                        "end": 73,
-                        "units": "%pace"
-                      },
-                      "duration": 120
-                    },
-                    {
-                      "text": "Cool 2 6:28-6:52/km",
-                      "pace": {
-                        "start": 62,
-                        "end": 66,
-                        "units": "%pace"
-                      },
-                      "duration": 120
-                    },
-                    {
-                      "text": "Cool 3 7:07-7:37/km",
-                      "pace": {
-                        "start": 56,
-                        "end": 60,
-                        "units": "%pace"
-                      },
-                      "duration": 60
-                    }
-                  ]
-                }
-              },
-              "note": "Løb Z2 — ugens løb, let Trinvis op- og nedtrapning i stedet for ét fast tempo. Trinnene svarer til 9,0 → 10,0 → 10,5 → 11,0 km/t på båndet og retur. Pulsen styrer; tallene er startpunkt."
+              "id": "e42ad0bb",
+              "workout": null,
+              "note": "Nytårsdag — fri. Hviledag indsat 17/12 efter QA af KU51–KU3."
             }
           ]
         },
@@ -12889,14 +12787,9 @@
                 }
               },
               "note": "Svøm teknik — én cue pr. uge (catch → hoved → hofte)"
-            }
-          ]
-        },
-        {
-          "date": "2027-01-16",
-          "entries": [
+            },
             {
-              "id": "c46b47ab",
+              "id": "10165187",
               "workout": {
                 "name": "Styrke A · Functional 4 · 3 runder",
                 "type": "WeightTraining",
@@ -12908,16 +12801,26 @@
           ]
         },
         {
+          "date": "2027-01-16",
+          "entries": [
+            {
+              "id": "a68ba65b",
+              "workout": null,
+              "note": "Fri før søndagens Langtur 3 t. Styrke A flyttet til fre 15/1."
+            }
+          ]
+        },
+        {
           "date": "2027-01-17",
           "entries": [
             {
-              "id": "5825ea15",
-              "libraryId": "z2_langtur_4t",
+              "id": "49ec861d",
+              "libraryId": "z2_langtur_3t",
               "workout": {
-                "name": "FaF 1 Z2 - Langtur 4 t",
+                "name": "FaF 1 Z2 - Langtur 3 t",
                 "type": "Ride",
-                "moving_time": 14400,
-                "description": "- Varm-op 15m ramp 45-62% FTP\n- Z2 time 1 45m 64% FTP\n- Kadence 100 5m 68% FTP @ 100 rpm\n- Z2 time 2 55m 66% FTP\n- Kadence 100 5m 68% FTP @ 100 rpm\n- Z2 time 3 55m 68% FTP @ 74 rpm\n- Kadence 100 5m 72% FTP @ 100 rpm\n- Z2 time 4 — hold formen 40m 70% FTP @ 74 rpm\n- Cool-down 15m ramp 62-40% FTP\n\nFORMÅL: Fire timer ren Z2 — vintersæsonens længste. Aerob udholdenhed bygges her, ikke i intervallerne. De første to timer skal føles meget lette; de sidste to er dem der tæller.\n\nEnergiplan som ved Lang Z2 2 t: 80-100 g kulhydrat/time fra time 1, drik hvert 15. min. Kadenceblokkene bryder monotonien og holder pedaltrækket rundt. Må køres ude som ren Z2 i samme varighed.",
+                "moving_time": 10800,
+                "description": "- Varm-op 15m ramp 45-62% FTP\n- Z2 time 1 45m 64% FTP\n- Kadence 100 5m 68% FTP @ 100 rpm\n- Z2 time 2 55m 66% FTP\n- Kadence 100 5m 68% FTP @ 100 rpm\n- Z2 time 3 — hold formen 40m 68% FTP @ 74 rpm\n- Cool-down 15m ramp 62-40% FTP\n\nFORMÅL: Tre timer ren Z2 — trinnet før Langtur 4 t. Aerob udholdenhed bygges her, ikke i intervallerne. Den første time skal føles meget let; de sidste 40 minutter er dem der tæller.\n\nEnergiplan som ved Lang Z2 2 t: 80-100 g kulhydrat/time fra time 1, drik hvert 15. min. Kadenceblokkene bryder monotonien og holder pedaltrækket rundt. Må køres ude som ren Z2 i samme varighed. Brug denne frem for 4 t når den længste tur de seneste seks uger er under 2,5 t.",
                 "workout_doc": {
                   "steps": [
                     {
@@ -12983,36 +12886,8 @@
                         "end": 68,
                         "units": "%ftp"
                       },
-                      "duration": 3300,
-                      "text": "Z2 time 3 68% FTP",
-                      "cadence": {
-                        "start": 74,
-                        "end": 74,
-                        "units": "rpm"
-                      }
-                    },
-                    {
-                      "power": {
-                        "start": 72,
-                        "end": 72,
-                        "units": "%ftp"
-                      },
-                      "duration": 300,
-                      "text": "Kadence 100 72% FTP",
-                      "cadence": {
-                        "start": 100,
-                        "end": 100,
-                        "units": "rpm"
-                      }
-                    },
-                    {
-                      "power": {
-                        "start": 70,
-                        "end": 70,
-                        "units": "%ftp"
-                      },
                       "duration": 2400,
-                      "text": "Z2 time 4 — hold formen 70% FTP",
+                      "text": "Z2 time 3 — hold formen 68% FTP",
                       "cadence": {
                         "start": 74,
                         "end": 74,
@@ -13032,8 +12907,7 @@
                     }
                   ]
                 }
-              },
-              "note": "Ugens lange pas. Spis undervejs — 60-80 g kulhydrat i timen."
+              }
             }
           ]
         },
@@ -18410,7 +18284,7 @@
         "tssTarget": 500,
         "location": "Gentofte",
         "wkgTarget": 3.6,
-        "purpose": "Bjergtempo 2×45 søn, Lang Z2 2 t lør, Tær 2×20 tor. Aktivering 60 tir (flyttet fra 22/12).",
+        "purpose": "Grundtur 80 søn — bjergtempo 2×45 taget ud 17/12 (TSB −18, HRV 49→44, syv træningsdage i træk). Lang Z2 2 t lør, Tær 2×20 tor kørt med nedsat effekt. Aktivering 60 tir.",
         "quota": {
           "haard": 1,
           "moderat": 2
@@ -18444,7 +18318,7 @@
         "location": "Gentofte / Mallorca",
         "note": "Nytår.",
         "wkgTarget": 3.6,
-        "purpose": "Nytår hjemme: Tærskel 3×12 tir, Grundtur 80 tor, styrke 3×. Afrejse til Mallorca lør 2/1, første tur søn 3/1.",
+        "purpose": "Nytår hjemme: Tærskel 3×12 tir, Grundtur 80 tor, styrke 3×. Nytårsdag fre 1/1 er hviledag. Afrejse til Mallorca lør 2/1, første tur søn 3/1.",
         "quota": {
           "haard": 1,
           "moderat": 0
@@ -18460,7 +18334,7 @@
         "tssTarget": 460,
         "location": "Mallorca / Gentofte",
         "wkgTarget": 3.75,
-        "purpose": "Early Base 1/6 på Mallorca til og med fre 8/1: fire ture i Z1-2 (180/120/150/90 min), volumen frem for intensitet, rejse-styrke 2 runder. Hjemme lør 9/1, R&R i weekenden.",
+        "purpose": "Early Base 1/6 på Mallorca til og med tor 7/1: fire ture i Z1-2 (180/120/150/90 min), volumen frem for intensitet, rejse-styrke 2 runder. Fri fre 8/1 (hjemrejse), hjemme lør 9/1, R&R i weekenden.",
         "quota": {
           "haard": 0,
           "moderat": 0
@@ -18476,7 +18350,7 @@
         "tssTarget": 480,
         "location": "Gentofte",
         "wkgTarget": 3.75,
-        "purpose": "Early Base 2/6 hjemme. Styrke 3× med 3 runder. VO2 5×3 tir som ugens eneste hårde pas, sweet spot 3×15 tor, søndag 4 t.",
+        "purpose": "Early Base 2/6 hjemme. Styrke 3× med 3 runder, A flyttet til fre 15/1 så lør 16/1 er fri. VO2 5×3 tir som ugens eneste hårde pas, sweet spot 3×15 tor, søndag Langtur 3 t.",
         "quota": {
           "haard": 1,
           "moderat": 1
