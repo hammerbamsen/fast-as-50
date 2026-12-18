@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-18 07:16",
+    "updated": "2026-12-18 08:31",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "35,5",
+      "value": "34,3",
       "unit": "",
       "sub": "Uge 51-mål 38 · BASE+",
       "color": "#E67E22"
     },
     "tsb": {
-      "value": "-18,7",
+      "value": "-13,6",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -70,9 +70,9 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "245",
+      "value": "264",
       "unit": "TSS",
-      "sub": "245 af 446 planlagt TSS",
+      "sub": "264 af 446 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
@@ -82,7 +82,7 @@
       "color": "#27AE60"
     },
     "swimM": {
-      "value": "0",
+      "value": "1500",
       "unit": "m",
       "sub": "Svøm denne uge",
       "color": "#7A6A58"
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 4
   },
-  "coachSpeech": "Uge 51, BASE+-blok, uge 1 af 1 — kroppen er presset efter syv træningsdage i træk; lette dage nu er planen. {HL} Ugen har 6 gennemførte pas og 0 missede — solidt. Torsdagens tærskel-pas leverede 80 TSS mod planlagt 59, men det er gjort under nedsat effekt. CTL er 35,5 mod mål 38,0 — acceptabelt i uge 1 af en BASE+-blok.",
-  "coachHighlight": "Svøm 45 min teknisk — én cue i dag: catch. Hold det let og kortere hvis kroppen siger stop.",
+  "coachSpeech": "Uge 51, BASE+, uge 1/1 — HRV er presset og dagens svømpas er i hus; lad kroppen komme ned før weekendens lange ture. {HL} Svømpas på 31 min og 19 TSS er i hus — dagens arbejde er gjort.",
+  "coachHighlight": "Spis et protein-måltid til aftensmad og læg dig senest kl. 22 — HRV skal op før to lange pas i weekenden.",
   "weekFocus": "Nul alkohol, hold Z2-disciplin og beskyt søvnen",
   "today": [
     {
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -225,11 +225,18 @@
       "day": "Fre",
       "disc": "swim",
       "label": "Svøm 1500m let teknisk",
-      "done": false,
+      "done": true,
       "planned_tss": 15,
       "planned_mins": 45,
       "planned_distance_m": 1500,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 100,
+      "actual_tss": 19,
+      "actual_name": "Svøm i pool",
+      "actual_mins": 31,
+      "actual_distance_m": 1500.0,
+      "intervals_compliance": 126.7
     },
     {
       "day": "Lør",
@@ -274,7 +281,7 @@
     30.0,
     31.0,
     32.3,
-    35.5
+    34.3
   ],
   "weightHistory": [
     {
@@ -1959,12 +1966,12 @@
     },
     {
       "date": "2026-12-17",
-      "v": -24.2,
+      "v": -17.8,
       "real": true
     },
     {
       "date": "2026-12-18",
-      "v": -18.7,
+      "v": -13.7,
       "real": true
     }
   ],
@@ -2446,11 +2453,18 @@
           "day": "Fre",
           "disc": "swim",
           "label": "Svøm 1500m let teknisk",
-          "done": false,
+          "done": true,
           "planned_tss": 15,
           "planned_mins": 45,
           "planned_distance_m": 1500,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 100,
+          "actual_tss": 19,
+          "actual_name": "Svøm i pool",
+          "actual_mins": 31,
+          "actual_distance_m": 1500.0,
+          "intervals_compliance": 126.7
         },
         {
           "day": "Lør",
@@ -3109,11 +3123,12 @@
     }
   ],
   "train_mins": {
+    "swim": 31.0,
     "bike": 217.0,
     "run": 45.0,
     "strength": 47.0,
     "planned": 654.0,
-    "actual_total": 309.0
+    "actual_total": 340.0
   },
   "fatHistory": [
     {
@@ -3451,26 +3466,26 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 103 af 357 · Fredag · Uge 51</strong></p><p class=\"coach-sec coach-big\">Uge 51, BASE+-blok, uge 1 af 1 — kroppen er presset efter syv træningsdage i træk; lette dage nu er planen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Ugen har 6 gennemførte pas og 0 missede — solidt. Torsdagens tærskel-pas leverede 80 TSS mod planlagt 59, men det er gjort under nedsat effekt. CTL er 35,5 mod mål 38,0 — acceptabelt i uge 1 af en BASE+-blok. TSB på −18,7 er håndterbart, men HRV siger kroppen trænger til lette dage nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 74,6 kg mod forventet 74,4 kg — forskel på 0,2 kg, stadig inden for sporet. Fedt på 7-dages snit er steget 0,2 procentpoint den seneste måned — under tærsklen, så retningen er stabil.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>Én dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese; hold alkohol som bevidst valg resten af ugen. Protein registreret 4 af 5 dage — én dag mangler.</p>",
-  "coachAssessmentTs": "07:16",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 103 af 357 · Fredag · Uge 51</strong></p><p class=\"coach-sec coach-big\">Uge 51, BASE+, uge 1/1 — HRV er presset og dagens svømpas er i hus; lad kroppen komme ned før weekendens lange ture.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Svømpas på 31 min og 19 TSS er i hus — dagens arbejde er gjort. Ugen har 264 TSS ud af 446 planlagte med de to lange cykelture og en styrke tilbage i weekenden; CTL ligger på 34,3 mod mål på 38,0, men BASE+ med presset readiness kræver ro nu frem for at jage.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snittet på 74,6 kg er 0,4 kg over cut-planen på 74,4 kg — inden for korridoren og cut-status er bekræftet på plan. Fedtprocent-ændringen den seneste måned er 0,2 procentpoint, under tærsklen på 0,5 — retning er stabil.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>Én dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese, og med HRV på 32,0 ms har kroppen ikke råd til det nu. Protein er registreret 4 ud af 5 dage.</p>",
+  "coachAssessmentTs": "08:31",
   "commute_pairing_warnings": [],
   "warnings": [
+    {
+      "type": "readiness",
+      "level": "critical",
+      "message": "HRV 32,0 ms — 23 % under 7-dages snit (41,4 ms). Readiness er LOW. Vurder lørdag morgen om lang Z2 på 130 min skal afkortes.",
+      "action": null,
+      "source": "ai"
+    },
     {
       "type": "hrv",
       "level": "warn",
       "message": "HRV 32,0 ms — 23% under 7d-snit (41,4 ms). Kroppen er presset.",
       "action": null,
       "source": "rule"
-    },
-    {
-      "type": "readiness",
-      "level": "warn",
-      "message": "HRV 32,0 ms — 23% under 7-dages snit på 41,4 ms. Kroppen er presset. Hold dagens svøm let og kortere end planlagt hvis nødvendigt.",
-      "action": null,
-      "source": "ai"
     }
   ],
-  "tsb": -18.7,
+  "tsb": -13.6,
   "swimHistory": [
     {
       "week": 1,
@@ -3559,11 +3574,11 @@
     {
       "week": 15,
       "date": "2026-12-14",
-      "meters": 0,
-      "cumulative": 5500.0
+      "meters": 1500.0,
+      "cumulative": 7000.0
     }
   ],
-  "coachAssessmentLastActId": "i223828138",
+  "coachAssessmentLastActId": "i224320847",
   "weekFocusWeek": 15,
   "coachAssessmentPlanAtGen": "Svøm 1500m let teknisk",
   "weightGoal": 69.5,
@@ -3817,8 +3832,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-18T06:17:16.355720",
-  "coachAssessmentTsFull": "2026-12-18T06:17:16",
+  "credentialsCheckedTs": "2026-12-18T07:31:51.135580",
+  "coachAssessmentTsFull": "2026-12-18T07:31:51",
   "coachAssessmentWeightAtGen": 74.3,
   "coachAssessmentAfAtGen": 3,
   "event_structure_warnings": [],
@@ -3919,7 +3934,7 @@
     "12": 305,
     "13": 300,
     "14": 336,
-    "15": 245
+    "15": 264
   },
   "racesUpcoming": [
     {
@@ -5446,7 +5461,7 @@
         "mesoWeek": "1/1",
         "ctlTarget": 38,
         "tssTarget": 445,
-        "tssActual": 245,
+        "tssActual": 264,
         "purpose": "Grundtur 80 søn — bjergtempo 2×45 taget ud 17/12 (TSB −18, HRV 49→44, syv træningsdage i træk). Lang Z2 2 t lør, Tær 2×20 tor kørt med nedsat effekt. Aktivering 60 tir.",
         "note": null,
         "quota": {
@@ -5461,7 +5476,14 @@
           "FaF 4 Tær - 2 x 20",
           "FaF 1 Z2 - Lang Z2 2 t"
         ],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "low_readiness",
+            "text": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
+            "historic": false
+          }
+        ],
         "races": [],
         "travel": null,
         "isCurrent": true,
@@ -9942,14 +9964,15 @@
                 "erg": null,
                 "purpose": null,
                 "zwiftName": null,
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 31,
+                "actualTss": 19,
                 "note": "Svøm teknik — én cue pr. uge (catch → hoved → hofte)",
                 "isKey": false,
                 "optional": false,
                 "start": "06:00",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               }
             ],
             "restNote": null,
@@ -17671,7 +17694,7 @@
           "week": 15,
           "programId": "tds-2027",
           "start": "2026-12-14",
-          "ctl": 35.5
+          "ctl": 34.3
         }
       ],
       "projection": [
@@ -18455,61 +18478,61 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-18T06:17:16Z",
-    "inputsHash": "00455c73cd71a2be29ea613fb2d9ddabe5372917",
+    "generatedAt": "2026-12-18T07:31:51Z",
+    "inputsHash": "dd525d384338084256d9ec75f68731a76f3a484f",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Svøm 45 min teknisk — én cue i dag: catch. Hold det let og kortere hvis kroppen siger stop.",
-      "why": "Readiness er LOW med HRV på 32,0 ms — 23% under 7-dages snit. Et let teknisk pas er rigtigt; pres det ikke."
+      "action": "Spis et protein-måltid til aftensmad og læg dig senest kl. 22 — HRV skal op før to lange pas i weekenden.",
+      "why": "HRV er 32,0 ms, 23 % under 7-dages snit. Søvn er det eneste der flytter det inden lørdag."
     },
     "training": {
-      "text": "Ugen har 6 gennemførte pas og 0 missede — solidt. Torsdagens tærskel-pas leverede 80 TSS mod planlagt 59, men det er gjort under nedsat effekt. CTL er 35,5 mod mål 38,0 — acceptabelt i uge 1 af en BASE+-blok. TSB på −18,7 er håndterbart, men HRV siger kroppen trænger til lette dage nu.",
+      "text": "Svømpas på 31 min og 19 TSS er i hus — dagens arbejde er gjort. Ugen har 264 TSS ud af 446 planlagte med de to lange cykelture og en styrke tilbage i weekenden; CTL ligger på 34,3 mod mål på 38,0, men BASE+ med presset readiness kræver ro nu frem for at jage.",
       "refs": [
-        6.0,
-        0.0,
-        80.0,
-        59.0,
-        35.5,
-        38.0,
-        -18.7,
-        32.0
+        31.0,
+        19.0,
+        264.0,
+        446.0,
+        34.3,
+        38.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 74,6 kg mod forventet 74,4 kg — forskel på 0,2 kg, stadig inden for sporet. Fedt på 7-dages snit er steget 0,2 procentpoint den seneste måned — under tærsklen, så retningen er stabil.",
+      "text": "7-dages snittet på 74,6 kg er 0,4 kg over cut-planen på 74,4 kg — inden for korridoren og cut-status er bekræftet på plan. Fedtprocent-ændringen den seneste måned er 0,2 procentpoint, under tærsklen på 0,5 — retning er stabil.",
       "refs": [
         74.6,
         74.4,
-        22.7,
-        0.2
+        0.4,
+        0.2,
+        0.5
       ]
     },
     "habits": {
-      "text": "Én dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese; hold alkohol som bevidst valg resten af ugen. Protein registreret 4 af 5 dage — én dag mangler.",
+      "text": "Én dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese, og med HRV på 32,0 ms har kroppen ikke råd til det nu. Protein er registreret 4 ud af 5 dage.",
       "refs": [
         1.0,
+        32.0,
         4.0,
         5.0
       ]
     },
-    "bigPicture": "Uge 51, BASE+-blok, uge 1 af 1 — kroppen er presset efter syv træningsdage i træk; lette dage nu er planen.",
+    "bigPicture": "Uge 51, BASE+, uge 1/1 — HRV er presset og dagens svømpas er i hus; lad kroppen komme ned før weekendens lange ture.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
+      {
+        "type": "readiness",
+        "level": "act",
+        "message": "HRV 32,0 ms — 23 % under 7-dages snit (41,4 ms). Readiness er LOW. Vurder lørdag morgen om lang Z2 på 130 min skal afkortes.",
+        "action": null,
+        "source": "ai"
+      },
       {
         "type": "hrv",
         "level": "warn",
         "message": "HRV 32,0 ms — 23% under 7d-snit (41,4 ms). Kroppen er presset.",
         "action": null,
         "source": "rule"
-      },
-      {
-        "type": "readiness",
-        "level": "warn",
-        "message": "HRV 32,0 ms — 23% under 7-dages snit på 41,4 ms. Kroppen er presset. Hold dagens svøm let og kortere end planlagt hvis nødvendigt.",
-        "action": null,
-        "source": "ai"
       }
     ],
     "error": null,
@@ -19078,14 +19101,14 @@
     }
   },
   "weekTss": {
-    "actual": 245,
+    "actual": 264,
     "planned": 446
   },
   "martinMail": {
     "week": 15,
     "isoWeek": 51,
     "lines": [
-      "Uge 51: TSS 245 af 446 (55 %) · CTL 35,5 (mål 38) · TSB −18,7",
+      "Uge 51: TSS 264 af 446 (59 %) · CTL 34,3 (mål 38) · TSB −13,6",
       "Vægt 7d 74,6 kg · fedt 14d 22,5 % · på plan mod glidepath (74,4)",
       "HRV 7d 41 (28d 38) · hvilepuls 46 · søvn 7d 8,8 t",
       "AF 4/7 · protein 3/3 4/7 · aftensult —/7",
@@ -19094,7 +19117,7 @@
       "Næste uge (52, RECOVERY): TSS-mål 230 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
       "Planændringer siden sidst: 17 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-18T06:16:59Z"
+    "generatedAt": "2026-12-18T07:31:34Z"
   },
   "proposals": [],
   "ftp": {
@@ -19207,8 +19230,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-18",
-    "ctl": 35.5,
-    "atl": 54.2
+    "ctl": 34.3,
+    "atl": 47.9
   },
   "vo2": {
     "weeks": [
