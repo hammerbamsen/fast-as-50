@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-18 14:11",
+    "updated": "2026-12-18 17:35",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 4
   },
-  "coachSpeech": "Fredag — tre dage tilbage af uge 51. {HL} Fokus: 264 af 446 TSS er i hus — 3 sessioner tilbage, heriblandt Styrke B · Functional 4 · 3 runder, FaF 1 Z2 - Lang Z2 2 t. Vægt på 74,3 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 3 AF-dage i 5 afsluttede dage — 3 mangler i 2 dage tilbage. Hård uge — men det er sådan formen bygges. Hold ved.  \"Kroppen tror, hvad sindet siger.\"",
-  "coachHighlight": "Søvn på 8,8 timer er solid",
+  "coachSpeech": "Uge 51, BASE+, uge 1/1 — svøm er i hus; lav readiness kræver ro resten af dagen. {HL} Svøm 31 min / 19 TSS er i hus — dagens eneste pas er klaret. CTL er 34,3 mod mål 38,0; der er 3 pas tilbage i ugen (styrke + lang Z2 lørdag, grundtur søndag) der kan lukke noget af det gab.",
+  "coachHighlight": "Spis et protein-måltid nu og læg dig til at sove senest kl. 21.30 i aften.",
   "weekFocus": "Nul alkohol, hold Z2-disciplin og beskyt søvnen",
   "today": [
     {
@@ -2172,7 +2172,8 @@
     "2026-12-13": 0,
     "2026-12-14": 0,
     "2026-12-15": 0,
-    "2026-12-16": 0
+    "2026-12-16": 0,
+    "2026-12-18": 1
   },
   "all_weeks": {
     "13": {
@@ -3466,14 +3467,23 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 103 af 357 · Fredag · Uge 51</strong></p><p class=\"coach-sec coach-big\">Uge 51, BASE+, uge 1/1 — HRV er presset og dagens svømpas er i hus; lad kroppen komme ned før weekendens lange ture.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Svømpas på 31 min og 19 TSS er i hus — dagens arbejde er gjort. Ugen har 264 TSS ud af 446 planlagte med de to lange cykelture og en styrke tilbage i weekenden; CTL ligger på 34,3 mod mål på 38,0, men BASE+ med presset readiness kræver ro nu frem for at jage.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snittet på 74,6 kg er 0,4 kg over cut-planen på 74,4 kg — inden for korridoren og cut-status er bekræftet på plan. Fedtprocent-ændringen den seneste måned er 0,2 procentpoint, under tærsklen på 0,5 — retning er stabil.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>Én dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese, og med HRV på 32,0 ms har kroppen ikke råd til det nu. Protein er registreret 4 ud af 5 dage.</p>",
-  "coachAssessmentTs": "08:31",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 103 af 357 · Fredag · Uge 51</strong></p><p class=\"coach-sec coach-big\">Uge 51, BASE+, uge 1/1 — svøm er i hus; lav readiness kræver ro resten af dagen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Svøm 31 min / 19 TSS er i hus — dagens eneste pas er klaret. CTL er 34,3 mod mål 38,0; der er 3 pas tilbage i ugen (styrke + lang Z2 lørdag, grundtur søndag) der kan lukke noget af det gab. Hård kvote er brugt (1/1) — Tær tirsdag tæller.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt er steget 1,8 kg den seneste måned — bevæger sig opad, mens cut-planen kræver nedgang. Delta vs. plan er +0,4 kg. Fortsæt protein ved hvert måltid og hold alkohol bevidst — ingen yderligere handling nu, da restitutionssignalerne (HRV, hvilepuls) er pressede.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese; hold det til 0 i weekenden. Protein kun 4 af 5 registrerede dage; sørg for protein ved hvert måltid lørdag og søndag.</p>",
+  "coachAssessmentTs": "17:35",
   "commute_pairing_warnings": [],
   "warnings": [
     {
+      "type": "readiness",
+      "level": "critical",
+      "message": "HRV 32,0 ms — 23% under 7-dages snit på 41,4 ms og hvilepuls 49 mod snit 45,7. Kroppen er presset. Lørdag-sessionerne er lette Z2 + styrke, men reducer varighed hvis HRV ikke bedrer sig.",
+      "action": null,
+      "source": "ai"
+    },
+    {
       "type": "hrv",
       "level": "warn",
-      "message": "HRV 32,0 ms — 23% under 7d-snit (41,4 ms). Kroppen er presset."
+      "message": "HRV 32,0 ms — 23% under 7d-snit (41,4 ms). Kroppen er presset.",
+      "action": null,
+      "source": "rule"
     }
   ],
   "tsb": -13.6,
@@ -3823,8 +3833,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-18T13:11:44.307414",
-  "coachAssessmentTsFull": "2026-12-18T07:31:51",
+  "credentialsCheckedTs": "2026-12-18T16:35:53.166338",
+  "coachAssessmentTsFull": "2026-12-18T16:35:53",
   "coachAssessmentWeightAtGen": 74.3,
   "coachAssessmentAfAtGen": 3,
   "event_structure_warnings": [],
@@ -4966,7 +4976,7 @@
     },
     {
       "date": "2026-12-18",
-      "alkohol": null,
+      "alkohol": 1,
       "protein": null,
       "energi": null,
       "sult": null
@@ -4986,7 +4996,8 @@
     "2026-12-09": "faa",
     "2026-12-10": "faa",
     "2026-12-11": "faa",
-    "2026-12-12": "mange"
+    "2026-12-12": "mange",
+    "2026-12-18": "faa"
   },
   "planTab": {
     "today": "2026-12-18",
@@ -18469,52 +18480,46 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-18T07:31:51Z",
-    "inputsHash": "dd525d384338084256d9ec75f68731a76f3a484f",
+    "generatedAt": "2026-12-18T16:35:53Z",
+    "inputsHash": "fc0501cb8c4590b0ee0c6d4714b267690f24e530",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Spis et protein-måltid til aftensmad og læg dig senest kl. 22 — HRV skal op før to lange pas i weekenden.",
-      "why": "HRV er 32,0 ms, 23 % under 7-dages snit. Søvn er det eneste der flytter det inden lørdag."
+      "action": "Spis et protein-måltid nu og læg dig til at sove senest kl. 21.30 i aften.",
+      "why": "HRV er 32,0 ms — 23% under 7-dages snit. Lørdag venter 130 min Z2 + styrke; kroppen skal restituere i nat."
     },
     "training": {
-      "text": "Svømpas på 31 min og 19 TSS er i hus — dagens arbejde er gjort. Ugen har 264 TSS ud af 446 planlagte med de to lange cykelture og en styrke tilbage i weekenden; CTL ligger på 34,3 mod mål på 38,0, men BASE+ med presset readiness kræver ro nu frem for at jage.",
+      "text": "Svøm 31 min / 19 TSS er i hus — dagens eneste pas er klaret. CTL er 34,3 mod mål 38,0; der er 3 pas tilbage i ugen (styrke + lang Z2 lørdag, grundtur søndag) der kan lukke noget af det gab. Hård kvote er brugt (1/1) — Tær tirsdag tæller.",
       "refs": [
         31.0,
         19.0,
-        264.0,
-        446.0,
         34.3,
         38.0
       ]
     },
     "body": {
-      "text": "7-dages snittet på 74,6 kg er 0,4 kg over cut-planen på 74,4 kg — inden for korridoren og cut-status er bekræftet på plan. Fedtprocent-ændringen den seneste måned er 0,2 procentpoint, under tærsklen på 0,5 — retning er stabil.",
+      "text": "7-dages snit for vægt er steget 1,8 kg den seneste måned — bevæger sig opad, mens cut-planen kræver nedgang. Delta vs. plan er +0,4 kg. Fortsæt protein ved hvert måltid og hold alkohol bevidst — ingen yderligere handling nu, da restitutionssignalerne (HRV, hvilepuls) er pressede.",
       "refs": [
-        74.6,
-        74.4,
-        0.4,
-        0.2,
-        0.5
+        1.8,
+        0.4
       ]
     },
     "habits": {
-      "text": "Én dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese, og med HRV på 32,0 ms har kroppen ikke råd til det nu. Protein er registreret 4 ud af 5 dage.",
+      "text": "1 dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese; hold det til 0 i weekenden. Protein kun 4 af 5 registrerede dage; sørg for protein ved hvert måltid lørdag og søndag.",
       "refs": [
         1.0,
-        32.0,
         4.0,
         5.0
       ]
     },
-    "bigPicture": "Uge 51, BASE+, uge 1/1 — HRV er presset og dagens svømpas er i hus; lad kroppen komme ned før weekendens lange ture.",
+    "bigPicture": "Uge 51, BASE+, uge 1/1 — svøm er i hus; lav readiness kræver ro resten af dagen.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
       {
         "type": "readiness",
         "level": "act",
-        "message": "HRV 32,0 ms — 23 % under 7-dages snit (41,4 ms). Readiness er LOW. Vurder lørdag morgen om lang Z2 på 130 min skal afkortes.",
+        "message": "HRV 32,0 ms — 23% under 7-dages snit på 41,4 ms og hvilepuls 49 mod snit 45,7. Kroppen er presset. Lørdag-sessionerne er lette Z2 + styrke, men reducer varighed hvis HRV ikke bedrer sig.",
         "action": null,
         "source": "ai"
       },
@@ -18772,10 +18777,10 @@
         "alcohol": {
           "level": null,
           "value": {
-            "days7": 1,
+            "days7": 2,
             "run": 1
           },
-          "text": "1 drikkedag på 7 dage"
+          "text": "2 drikkedage på 7 dage"
         }
       }
     }
@@ -19108,7 +19113,7 @@
       "Næste uge (52, RECOVERY): TSS-mål 230 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
       "Planændringer siden sidst: 17 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-18T13:11:44Z"
+    "generatedAt": "2026-12-18T16:35:35Z"
   },
   "proposals": [],
   "ftp": {
