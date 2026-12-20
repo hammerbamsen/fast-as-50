@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-20 09:22",
+    "updated": "2026-12-20 10:56",
     "week": 15,
     "totalWeeks": 51,
     "blockType": "BASE+",
@@ -106,10 +106,10 @@
       "color": "#F39C12"
     },
     "protein": {
-      "value": "4",
+      "value": "5",
       "unit": "/7",
-      "sub": "3/3-dage · 4 uger 5,8",
-      "color": "#E67E22"
+      "sub": "3/3-dage · 4 uger 6,0",
+      "color": "#27AE60"
     }
   },
   "af": {
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Uge 51 BASE+ afsluttet med 438 TSS (98% af mål) — næste uge er planlagt RECOVERY-uge med jul og lav volumen med vilje. {HL} Uge 51: 9 pas gennemført, 0 misset — 438 TSS mod planlagte 446 (98%). I BASE+ er det præcis rigtigt. CTL er 36,4 mod mål 38,0 — 1,6 point under, men ramp på 4,1 er inden for de bløde 5,0.",
-  "coachHighlight": "Læg nøglepas tirsdag 10×1 i kalenderen nu og sæt en betingelse: HRV normal og hvilepuls normal i morges — ellers skift til Z2 Rolig 60.",
+  "coachSpeech": "Søndag — afslut uge 51 stærkt. {HL} Godt: Søvn på 9,1 timer er solid. Fokus: Vægt på 75,2 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 3 AF-dage i 7 afsluttede dage — 3 mangler i 0 dage tilbage. Alle sessioner i hus. Juster de små ting, og resten følger. 📊 Store billede: CTL 36,4 er 1.6 point BAG ugeplanen (planmål uge 51: 38). Vægten har taget på 2.1 kg over de seneste 89 dage (73,1 → 75,2 kg).  \"Hvil er ikke det modsatte af fremskridt — det er en del af det.\"",
+  "coachHighlight": "98 procent af ugens TSS er i hus",
   "weekFocus": "Nul alkohol, hold Z2-disciplin og beskyt søvnen",
   "today": [
     {
@@ -2194,7 +2194,9 @@
     "2026-12-14": 0,
     "2026-12-15": 0,
     "2026-12-16": 0,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 1,
+    "2026-12-20": 1
   },
   "all_weeks": {
     "13": {
@@ -3516,23 +3518,17 @@
     {
       "type": "tsb",
       "level": "warn",
-      "message": "TSB -20,9 — hård belastning. Hold øje med trætheden.",
-      "action": null,
-      "source": "rule"
+      "message": "TSB -20,9 — hård belastning. Hold øje med trætheden."
     },
     {
-      "type": "readiness",
-      "level": "info",
-      "message": "HRV 44 ligger på 7-dages snit (44) men under normalområdets øvre grænse — tjek HRV og hvilepuls tirsdag morgen før 10×1 besluttes.",
-      "action": null,
-      "source": "ai"
+      "type": "cut",
+      "level": "warn",
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere"
     },
     {
-      "type": "spacing",
-      "level": "info",
-      "message": "72 t-reglen er overholdt: Tær 2×20 (17/12) → 10×1 (22/12) = 120 t. OK.",
-      "action": null,
-      "source": "ai"
+      "type": "alcohol_cluster",
+      "level": "critical",
+      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -20.9,
@@ -3882,7 +3878,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-20T08:23:08.449006",
+  "credentialsCheckedTs": "2026-12-20T09:56:43.845946",
   "coachAssessmentTsFull": "2026-12-20T08:23:08",
   "coachAssessmentWeightAtGen": 75.2,
   "coachAssessmentAfAtGen": 3,
@@ -5036,16 +5032,16 @@
     },
     {
       "date": "2026-12-19",
-      "alkohol": null,
+      "alkohol": 1,
       "protein": null,
       "energi": null,
       "sult": null
     },
     {
       "date": "2026-12-20",
-      "alkohol": null,
-      "protein": null,
-      "energi": null,
+      "alkohol": 1,
+      "protein": 2,
+      "energi": 4,
       "sult": null
     }
   ],
@@ -5064,7 +5060,9 @@
     "2026-12-10": "faa",
     "2026-12-11": "faa",
     "2026-12-12": "mange",
-    "2026-12-18": "faa"
+    "2026-12-18": "faa",
+    "2026-12-19": "faa",
+    "2026-12-20": "faa"
   },
   "planTab": {
     "today": "2026-12-20",
@@ -5645,7 +5643,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.1 i uge 1 (blødt loft 5)",
+            "text": "CTL-ramp +5.2 i uge 1 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -17765,31 +17763,31 @@
       "projection": [
         {
           "d": "2026-12-21",
-          "ctl": 36.5
+          "ctl": 36.6
         },
         {
           "d": "2026-12-22",
-          "ctl": 36.8
+          "ctl": 36.9
         },
         {
           "d": "2026-12-23",
-          "ctl": 37.0
+          "ctl": 37.1
         },
         {
           "d": "2026-12-24",
-          "ctl": 36.1
+          "ctl": 36.2
         },
         {
           "d": "2026-12-25",
-          "ctl": 35.2
+          "ctl": 35.3
         },
         {
           "d": "2026-12-26",
-          "ctl": 35.5
+          "ctl": 35.6
         },
         {
           "d": "2026-12-27",
-          "ctl": 35.7
+          "ctl": 35.8
         },
         {
           "d": "2026-12-28",
@@ -17797,7 +17795,7 @@
         },
         {
           "d": "2026-12-29",
-          "ctl": 36.6
+          "ctl": 36.7
         },
         {
           "d": "2026-12-30",
@@ -17821,43 +17819,43 @@
         },
         {
           "d": "2027-01-04",
-          "ctl": 38.3
+          "ctl": 38.4
         },
         {
           "d": "2027-01-05",
-          "ctl": 39.4
+          "ctl": 39.5
         },
         {
           "d": "2027-01-06",
-          "ctl": 40.4
+          "ctl": 40.5
         },
         {
           "d": "2027-01-07",
-          "ctl": 41.4
+          "ctl": 41.5
         },
         {
           "d": "2027-01-08",
-          "ctl": 40.4
+          "ctl": 40.5
         },
         {
           "d": "2027-01-09",
-          "ctl": 41.4
+          "ctl": 41.5
         },
         {
           "d": "2027-01-10",
-          "ctl": 42.4
+          "ctl": 42.5
         },
         {
           "d": "2027-01-11",
-          "ctl": 43.1
+          "ctl": 43.2
         },
         {
           "d": "2027-01-12",
-          "ctl": 43.8
+          "ctl": 43.9
         },
         {
           "d": "2027-01-13",
-          "ctl": 44.5
+          "ctl": 44.6
         },
         {
           "d": "2027-01-14",
@@ -17865,11 +17863,11 @@
         },
         {
           "d": "2027-01-15",
-          "ctl": 45.8
+          "ctl": 45.9
         },
         {
           "d": "2027-01-16",
-          "ctl": 44.7
+          "ctl": 44.8
         },
         {
           "d": "2027-01-17",
@@ -17877,19 +17875,19 @@
         },
         {
           "d": "2027-01-18",
-          "ctl": 46.0
+          "ctl": 46.1
         },
         {
           "d": "2027-01-19",
-          "ctl": 46.6
+          "ctl": 46.7
         },
         {
           "d": "2027-01-20",
-          "ctl": 47.2
+          "ctl": 47.3
         },
         {
           "d": "2027-01-21",
-          "ctl": 47.8
+          "ctl": 47.9
         },
         {
           "d": "2027-01-22",
@@ -17897,7 +17895,7 @@
         },
         {
           "d": "2027-01-23",
-          "ctl": 48.9
+          "ctl": 49.0
         },
         {
           "d": "2027-01-24",
@@ -17917,7 +17915,7 @@
         },
         {
           "d": "2027-01-28",
-          "ctl": 51.3
+          "ctl": 51.4
         },
         {
           "d": "2027-01-29",
@@ -17937,7 +17935,7 @@
         },
         {
           "d": "2027-02-02",
-          "ctl": 53.2
+          "ctl": 53.3
         },
         {
           "d": "2027-02-03",
@@ -17945,7 +17943,7 @@
         },
         {
           "d": "2027-02-04",
-          "ctl": 51.7
+          "ctl": 51.8
         },
         {
           "d": "2027-02-05",
@@ -17957,7 +17955,7 @@
         },
         {
           "d": "2027-02-07",
-          "ctl": 49.1
+          "ctl": 49.2
         }
       ],
       "targets": [
@@ -18816,8 +18814,8 @@
     },
     "cutCheck": {
       "active": true,
-      "level": null,
-      "text": "På plan — fortsæt",
+      "level": "warn",
+      "text": "3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
       "signals": {
         "rate": {
           "level": null,
@@ -18851,12 +18849,12 @@
           "text": "+1,5 kg over 3 uger"
         },
         "alcohol": {
-          "level": null,
+          "level": "warn",
           "value": {
-            "days7": 1,
-            "run": 1
+            "days7": 3,
+            "run": 3
           },
-          "text": "1 drikkedag på 7 dage"
+          "text": "3 drikkedage på 7 dage · 3 i træk"
         }
       }
     }
@@ -19183,13 +19181,13 @@
       "Uge 51: TSS 438 af 446 (98 %) · CTL 36,4 (mål 38) · TSB −20,9",
       "Vægt 7d 74,5 kg · fedt 14d 22,5 % · på plan mod glidepath (74,2)",
       "HRV 7d 44 (28d 38) · hvilepuls 45 · søvn 7d 9,1 t",
-      "AF 3/7 · protein 3/3 4/7 · aftensult —/7",
+      "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
       "Styrke 3/2 · check-in —",
-      "Cut-tjek: ok — På plan — fortsæt",
+      "Cut-tjek: warn — 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (52, RECOVERY): TSS-mål 230 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-20T08:22:44Z"
+    "generatedAt": "2026-12-20T09:56:43Z"
   },
   "proposals": [],
   "ftp": {
