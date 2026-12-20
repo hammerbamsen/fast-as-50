@@ -579,3 +579,13 @@
 - **tirsdag 2027-07-20** (uge 46, apply_proposal): Cykel bjergdag 2 t Alperne (120 min) [langt] → Cykel bakketur 2 t (120 min) [langt]
 - **onsdag 2027-07-21** (uge 46, apply_proposal): Cykel bjergdag 2 t Alperne (120 min) [langt] → Cykel bakketur 2 t (120 min) [langt]
 - **lørdag 2027-07-24** (uge 46, apply_proposal): Cykel Z2 10 t Alperne (600 min) [langt] → Cykel Z2 10 t udendørs (600 min) [langt]
+
+### Signaler uge 51
+- Uge 51: TSS 373 af 446 (84 %) · CTL 36,3 (mål 38) · TSB −20,3
+- Vægt 7d 74,4 kg · fedt 14d 22,5 % · på plan mod glidepath (74,2)
+- HRV 7d 44 (28d 38) · hvilepuls 45 · søvn 7d 9,1 t
+- AF 3/7 · protein 3/3 4/7 · aftensult —/7
+- Styrke 3/2 · check-in —
+- Cut-tjek: ok — På plan — fortsæt
+- Næste uge (52, RECOVERY): TSS-mål 230 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min
+- Planændringer siden sidst: 17 — se martin_signals.md
