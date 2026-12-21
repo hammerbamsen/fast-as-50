@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-21 17:15",
+    "updated": "2026-12-21 20:40",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -117,9 +117,9 @@
     "target": 6,
     "streak": 1
   },
-  "coachSpeech": "Ny uge starter — uge 52. Restitutionsuge. {HL} Godt: Søvn på 8,8 timer er solid. 1 AF-dage i 1 gennemførte dage — på rette spor. 5 mere og ugens mål er i hus. Fokus: Vægt på 75,1 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. Keep moving forward.  \"AF-dage er ikke et offer — de er en investering i morgendagens energi.\"",
-  "coachHighlight": "Lavere belastning er meningen i en restitutionsuge — der er ingen ugeprocent at jagte",
-  "weekFocus": "AF resten af ugen, protein ved hvert måltid, klar til VO2 tirsdag",
+  "coachSpeech": "Uge 52, RECOVERY-uge — jul med vilje lav, og cut er aktiv: alkohol er den ene variabel der kræver handling nu. {HL} Styrke A er gennemført i dag med 2 runder som planlagt. I morgen venter VO2-pas på cyklen (53 min) — det er ugens eneste hårde pas og kvoten er brugt hertil.",
+  "coachHighlight": "Drik ikke alkohol i dag — og resten af ugen.",
+  "weekFocus": "AF resten af ugen, søvn og protein ved hvert måltid",
   "today": [
     {
       "discipline": "strength",
@@ -2414,7 +2414,7 @@
         }
       ],
       "blockType": "RECOVERY",
-      "focus": "AF resten af ugen, protein ved hvert måltid, klar til VO2 tirsdag"
+      "focus": "AF resten af ugen, søvn og protein ved hvert måltid"
     },
     "17": {
       "sessions": [
@@ -3353,19 +3353,23 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 106 af 357 · Mandag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-uge med vilje — jul, lavt volumen, og cuttet er 0,6 kg bag plan.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrke A er gennemført i dag — 36 min, 8 TSS. Tirsdag venter ugens eneste hårde pas: FaF 5 VO2 10×1 på 53 min. Resten af ugen er let, som planlagt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 0,6 kg over det forventede for uge 2 af cuttet. Retningen de seneste 28 dage er opad med 1,8 kg — hold fast i protein ved hvert måltid og undgå alkohol resten af ugen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 drikkedage de seneste 7 dage, heraf 3 i træk — stop nu. Protein-dage er 5 ud af 5 registrerede, søvn er 8,1 timer i nat — det er godt.</p>",
-  "coachAssessmentTs": "12:05",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 106 af 357 · Mandag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-uge — jul med vilje lav, og cut er aktiv: alkohol er den ene variabel der kræver handling nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrke A er gennemført i dag med 2 runder som planlagt. I morgen venter VO2-pas på cyklen (53 min) — det er ugens eneste hårde pas og kvoten er brugt hertil.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit på 74,6 kg er 0,6 kg over planmålet på 74,2 kg — cuttet er bagud. Hold protein ved hvert måltid og dropper alkoholen resten af ugen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>AF-uge er på 1 af 6 — 3 drikkedage på 7 dage er for mange under et aktivt cut. Protein er registreret 5 dage, søvn 8,1 timer i nat — det sidder godt.</p>",
+  "coachAssessmentTs": "20:40",
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "cut",
-      "level": "warn",
-      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere"
-    },
-    {
       "type": "alcohol_cluster",
       "level": "critical",
-      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage."
+      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage.",
+      "action": null,
+      "source": "rule"
+    },
+    {
+      "type": "cut",
+      "level": "warn",
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "action": null,
+      "source": "rule"
     }
   ],
   "tsb": -15.7,
@@ -3721,8 +3725,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-21T16:15:43.893188",
-  "coachAssessmentTsFull": "2026-12-21T11:05:34",
+  "credentialsCheckedTs": "2026-12-21T19:41:28.415919",
+  "coachAssessmentTsFull": "2026-12-21T19:41:28",
   "coachAssessmentWeightAtGen": 75.1,
   "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
@@ -18411,39 +18415,42 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-21T11:05:34Z",
-    "inputsHash": "bf014f01dce9f476d9db3f4bfc0a12c94f0ff2ba",
+    "generatedAt": "2026-12-21T19:41:28Z",
+    "inputsHash": "9f9776833ae3749c1ca56ba8441d0c92195c32ed",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Drik ikke alkohol i aften — du har 3 drikkedage i træk bag dig, og HRV er allerede under din 7-dages gennemsnit inden VO2-passet i morgen.",
-      "why": "Alkohol-klynger rammer HRV hårdere end spredte dage, og du har brug for bedst mulig readiness til det hårde pas tirsdag."
+      "action": "Drik ikke alkohol i dag — og resten af ugen.",
+      "why": "Du har 3 drikkedage på 7 dage i træk under cuttet; AF resten af ugen er betingelsen, før du skærer mere i maden."
     },
     "training": {
-      "text": "Styrke A er gennemført i dag — 36 min, 8 TSS. Tirsdag venter ugens eneste hårde pas: FaF 5 VO2 10×1 på 53 min. Resten af ugen er let, som planlagt.",
+      "text": "Styrke A er gennemført i dag med 2 runder som planlagt. I morgen venter VO2-pas på cyklen (53 min) — det er ugens eneste hårde pas og kvoten er brugt hertil.",
       "refs": [
-        36.0,
-        8.0,
-        53.0
+        53.0,
+        2.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 0,6 kg over det forventede for uge 2 af cuttet. Retningen de seneste 28 dage er opad med 1,8 kg — hold fast i protein ved hvert måltid og undgå alkohol resten af ugen.",
+      "text": "7-dages snit på 74,6 kg er 0,6 kg over planmålet på 74,2 kg — cuttet er bagud. Hold protein ved hvert måltid og dropper alkoholen resten af ugen.",
       "refs": [
+        74.6,
         0.6,
-        1.8
+        74.2
       ]
     },
     "habits": {
-      "text": "3 drikkedage de seneste 7 dage, heraf 3 i træk — stop nu. Protein-dage er 5 ud af 5 registrerede, søvn er 8,1 timer i nat — det er godt.",
+      "text": "AF-uge er på 1 af 6 — 3 drikkedage på 7 dage er for mange under et aktivt cut. Protein er registreret 5 dage, søvn 8,1 timer i nat — det sidder godt.",
       "refs": [
+        1.0,
+        6.0,
         3.0,
+        7.0,
         5.0,
         8.1
       ]
     },
-    "bigPicture": "Uge 52, RECOVERY-uge med vilje — jul, lavt volumen, og cuttet er 0,6 kg bag plan.",
-    "weekFocus": "AF resten af ugen, protein ved hvert måltid, klar til VO2 tirsdag",
+    "bigPicture": "Uge 52, RECOVERY-uge — jul med vilje lav, og cut er aktiv: alkohol er den ene variabel der kræver handling nu.",
+    "weekFocus": "AF resten af ugen, søvn og protein ved hvert måltid",
     "weekFocusFor": 16,
     "warnings": [
       {
@@ -18463,7 +18470,15 @@
     ],
     "error": null,
     "validationError": null,
-    "validationRejected": null,
+    "validationRejected": [
+      {
+        "errors": [
+          "oneThing.why: tal ikke i konteksten: 18",
+          "warnings[0].message: tal ikke i konteksten: 18"
+        ],
+        "oneThing.why": "Ingen alkohol i dag og resten af ugen — det er reglen, ikke en anmodning."
+      }
+    ],
     "notes": null,
     "stale": false
   },
@@ -19058,7 +19073,7 @@
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-21T16:15:43Z"
+    "generatedAt": "2026-12-21T19:41:00Z"
   },
   "proposals": [],
   "ftp": {
