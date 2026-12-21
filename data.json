@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-21 07:51",
+    "updated": "2026-12-21 10:31",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 1
   },
-  "coachSpeech": "Uge 52, RECOVERY-uge — Jul med vilje lav. Alkohol-klyngen de seneste tre dage er det eneste reelle problem nu. {HL} Styrke A er i hus — 36 min, 8 TSS. RECOVERY-uge: lav TSS er planen, ikke et efterslæb. Tirsdag venter VO2 10×1 på cyklen (53 min, ERG anbefales) — ugens eneste hårde pas inden for kvoten.",
-  "coachHighlight": "Drik ikke alkohol i aften — og hold den linje resten af ugen frem til VO2-passet tirsdag.",
+  "coachSpeech": "Ny uge starter — uge 52. Restitutionsuge. {HL} Godt: Søvn på 8,8 timer er solid. 1 AF-dage i 1 gennemførte dage — på rette spor. 5 mere og ugens mål er i hus. Fokus: Vægt på 75,1 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. Keep moving forward.  \"AF-dage er ikke et offer — de er en investering i morgendagens energi.\"",
+  "coachHighlight": "Lavere belastning er meningen i en restitutionsuge — der er ingen ugeprocent at jagte",
   "weekFocus": "AF resten af ugen, søvn og klar til VO2 tirsdag",
   "today": [
     {
@@ -3327,18 +3327,14 @@
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "alcohol_cluster",
-      "level": "critical",
-      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere"
+    },
+    {
+      "type": "alcohol_cluster",
+      "level": "critical",
+      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -15.2,
@@ -3694,7 +3690,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-21T06:51:22.538592",
+  "credentialsCheckedTs": "2026-12-21T09:31:11.092738",
   "coachAssessmentTsFull": "2026-12-21T06:51:22",
   "coachAssessmentWeightAtGen": 75.1,
   "coachAssessmentAfAtGen": 1,
@@ -5451,7 +5447,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.1 i uge 1 (blødt loft 5)",
+            "text": "CTL-ramp +5.3 i uge 1 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -5561,7 +5557,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +6.0 i uge 4 (blødt loft 5)",
+            "text": "CTL-ramp +6.1 i uge 4 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -6068,7 +6064,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.9 i uge 19 (blødt loft 5)",
+            "text": "CTL-ramp +5.8 i uge 19 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -6410,7 +6406,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +6.1 i uge 29 (blødt loft 5)",
+            "text": "CTL-ramp +6.2 i uge 29 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -17562,223 +17558,223 @@
       "projection": [
         {
           "d": "2026-12-22",
-          "ctl": 37.1
-        },
-        {
-          "d": "2026-12-23",
-          "ctl": 37.3
-        },
-        {
-          "d": "2026-12-24",
-          "ctl": 36.4
-        },
-        {
-          "d": "2026-12-25",
-          "ctl": 35.6
-        },
-        {
-          "d": "2026-12-26",
           "ctl": 35.8
         },
         {
+          "d": "2026-12-23",
+          "ctl": 36.0
+        },
+        {
+          "d": "2026-12-24",
+          "ctl": 35.1
+        },
+        {
+          "d": "2026-12-25",
+          "ctl": 34.3
+        },
+        {
+          "d": "2026-12-26",
+          "ctl": 34.6
+        },
+        {
           "d": "2026-12-27",
-          "ctl": 36.1
+          "ctl": 34.9
         },
         {
           "d": "2026-12-28",
-          "ctl": 36.5
+          "ctl": 35.3
         },
         {
           "d": "2026-12-29",
-          "ctl": 36.9
+          "ctl": 35.7
         },
         {
           "d": "2026-12-30",
-          "ctl": 37.3
+          "ctl": 36.1
         },
         {
           "d": "2026-12-31",
-          "ctl": 37.6
+          "ctl": 36.5
         },
         {
           "d": "2027-01-01",
-          "ctl": 36.8
+          "ctl": 35.7
         },
         {
           "d": "2027-01-02",
-          "ctl": 37.1
+          "ctl": 36.1
         },
         {
           "d": "2027-01-03",
-          "ctl": 37.5
+          "ctl": 36.5
         },
         {
           "d": "2027-01-04",
-          "ctl": 38.6
+          "ctl": 37.6
         },
         {
           "d": "2027-01-05",
-          "ctl": 39.6
+          "ctl": 38.7
         },
         {
           "d": "2027-01-06",
-          "ctl": 40.7
+          "ctl": 39.7
         },
         {
           "d": "2027-01-07",
-          "ctl": 41.7
-        },
-        {
-          "d": "2027-01-08",
           "ctl": 40.7
         },
         {
+          "d": "2027-01-08",
+          "ctl": 39.8
+        },
+        {
           "d": "2027-01-09",
-          "ctl": 41.7
+          "ctl": 40.8
         },
         {
           "d": "2027-01-10",
-          "ctl": 42.6
+          "ctl": 41.8
         },
         {
           "d": "2027-01-11",
-          "ctl": 43.4
+          "ctl": 42.5
         },
         {
           "d": "2027-01-12",
-          "ctl": 44.0
+          "ctl": 43.2
         },
         {
           "d": "2027-01-13",
-          "ctl": 44.7
+          "ctl": 43.9
         },
         {
           "d": "2027-01-14",
-          "ctl": 45.4
+          "ctl": 44.6
         },
         {
           "d": "2027-01-15",
-          "ctl": 46.0
+          "ctl": 45.3
         },
         {
           "d": "2027-01-16",
-          "ctl": 44.9
+          "ctl": 44.2
         },
         {
           "d": "2027-01-17",
-          "ctl": 45.6
+          "ctl": 44.9
         },
         {
           "d": "2027-01-18",
-          "ctl": 46.2
+          "ctl": 45.5
         },
         {
           "d": "2027-01-19",
-          "ctl": 46.8
+          "ctl": 46.1
         },
         {
           "d": "2027-01-20",
-          "ctl": 47.4
+          "ctl": 46.7
         },
         {
           "d": "2027-01-21",
-          "ctl": 48.0
+          "ctl": 47.3
         },
         {
           "d": "2027-01-22",
-          "ctl": 48.6
-        },
-        {
-          "d": "2027-01-23",
-          "ctl": 49.1
-        },
-        {
-          "d": "2027-01-24",
           "ctl": 47.9
         },
         {
+          "d": "2027-01-23",
+          "ctl": 48.5
+        },
+        {
+          "d": "2027-01-24",
+          "ctl": 47.3
+        },
+        {
           "d": "2027-01-25",
-          "ctl": 48.8
+          "ctl": 48.2
         },
         {
           "d": "2027-01-26",
-          "ctl": 49.7
+          "ctl": 49.2
         },
         {
           "d": "2027-01-27",
-          "ctl": 50.6
+          "ctl": 50.0
         },
         {
           "d": "2027-01-28",
-          "ctl": 51.5
+          "ctl": 50.9
         },
         {
           "d": "2027-01-29",
-          "ctl": 52.3
+          "ctl": 51.8
         },
         {
           "d": "2027-01-30",
-          "ctl": 53.1
+          "ctl": 52.6
         },
         {
           "d": "2027-01-31",
-          "ctl": 53.9
-        },
-        {
-          "d": "2027-02-01",
-          "ctl": 53.6
-        },
-        {
-          "d": "2027-02-02",
           "ctl": 53.4
         },
         {
+          "d": "2027-02-01",
+          "ctl": 53.1
+        },
+        {
+          "d": "2027-02-02",
+          "ctl": 52.9
+        },
+        {
           "d": "2027-02-03",
-          "ctl": 52.1
+          "ctl": 51.6
         },
         {
           "d": "2027-02-04",
-          "ctl": 51.9
+          "ctl": 51.4
         },
         {
           "d": "2027-02-05",
-          "ctl": 50.6
+          "ctl": 50.2
         },
         {
           "d": "2027-02-06",
-          "ctl": 49.4
+          "ctl": 49.0
         },
         {
           "d": "2027-02-07",
-          "ctl": 49.3
+          "ctl": 48.8
         },
         {
           "d": "2027-02-08",
-          "ctl": 49.5
-        },
-        {
-          "d": "2027-02-09",
-          "ctl": 49.7
-        },
-        {
-          "d": "2027-02-10",
-          "ctl": 49.9
-        },
-        {
-          "d": "2027-02-11",
-          "ctl": 50.1
-        },
-        {
-          "d": "2027-02-12",
-          "ctl": 50.3
-        },
-        {
-          "d": "2027-02-13",
           "ctl": 49.1
         },
         {
-          "d": "2027-02-14",
+          "d": "2027-02-09",
           "ctl": 49.3
+        },
+        {
+          "d": "2027-02-10",
+          "ctl": 49.5
+        },
+        {
+          "d": "2027-02-11",
+          "ctl": 49.7
+        },
+        {
+          "d": "2027-02-12",
+          "ctl": 49.9
+        },
+        {
+          "d": "2027-02-13",
+          "ctl": 48.7
+        },
+        {
+          "d": "2027-02-14",
+          "ctl": 48.9
         }
       ],
       "targets": [
@@ -19018,7 +19014,7 @@
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-21T06:51:05Z"
+    "generatedAt": "2026-12-21T09:31:11Z"
   },
   "proposals": [],
   "ftp": {
