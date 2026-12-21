@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-21 10:31",
+    "updated": "2026-12-21 12:05",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "35,5",
+      "value": "35,7",
       "unit": "",
       "sub": "Uge 52-mål 37 · RECOVERY",
       "color": "#27AE60"
     },
     "tsb": {
-      "value": "-15,2",
+      "value": "-15,7",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -70,9 +70,9 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "8",
+      "value": "13",
       "unit": "TSS",
-      "sub": "8 af 230 planlagt TSS",
+      "sub": "13 af 230 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
@@ -117,13 +117,21 @@
     "target": 6,
     "streak": 1
   },
-  "coachSpeech": "Ny uge starter — uge 52. Restitutionsuge. {HL} Godt: Søvn på 8,8 timer er solid. 1 AF-dage i 1 gennemførte dage — på rette spor. 5 mere og ugens mål er i hus. Fokus: Vægt på 75,1 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. Keep moving forward.  \"AF-dage er ikke et offer — de er en investering i morgendagens energi.\"",
-  "coachHighlight": "Lavere belastning er meningen i en restitutionsuge — der er ingen ugeprocent at jagte",
-  "weekFocus": "AF resten af ugen, søvn og klar til VO2 tirsdag",
+  "coachSpeech": "Uge 52, RECOVERY-uge med vilje — jul, lavt volumen, og cuttet er 0,6 kg bag plan. {HL} Styrke A er gennemført i dag — 36 min, 8 TSS. Tirsdag venter ugens eneste hårde pas: FaF 5 VO2 10×1 på 53 min. Resten af ugen er let, som planlagt.",
+  "coachHighlight": "Drik ikke alkohol i aften — du har 3 drikkedage i træk bag dig, og HRV er allerede under din 7-dages gennemsnit inden VO2-passet i morgen.",
+  "weekFocus": "AF resten af ugen, protein ved hvert måltid, klar til VO2 tirsdag",
   "today": [
     {
       "discipline": "strength",
       "title": "Styrke A · Functional 4 · 2 runder",
+      "duration": "",
+      "zone": "–",
+      "desc": "",
+      "completed": true
+    },
+    {
+      "discipline": "walk",
+      "title": "Gentofte Gang",
       "duration": "",
       "zone": "–",
       "desc": "",
@@ -147,6 +155,17 @@
       "actual_mins": 36,
       "actual_distance_m": null,
       "intervals_compliance": 66.7
+    },
+    {
+      "day": "Man",
+      "disc": "walk",
+      "label": "Gentofte Gang",
+      "done": true,
+      "extra": true,
+      "actual_tss": 5,
+      "actual_mins": 53,
+      "actual_distance_m": 4745.25,
+      "today": true
     },
     {
       "day": "Tir",
@@ -219,7 +238,7 @@
     31.0,
     32.3,
     36.4,
-    35.5
+    35.7
   ],
   "weightHistory": [
     {
@@ -1909,7 +1928,7 @@
     },
     {
       "date": "2026-12-21",
-      "v": -15.2,
+      "v": -15.7,
       "real": true
     }
   ],
@@ -2329,6 +2348,17 @@
           "intervals_compliance": 66.7
         },
         {
+          "day": "Man",
+          "disc": "walk",
+          "label": "Gentofte Gang",
+          "done": true,
+          "extra": true,
+          "actual_tss": 5,
+          "actual_mins": 53,
+          "actual_distance_m": 4745.25,
+          "today": true
+        },
+        {
           "day": "Tir",
           "disc": "bike",
           "label": "FaF 5 VO2 - 10 x 1",
@@ -2384,7 +2414,7 @@
         }
       ],
       "blockType": "RECOVERY",
-      "focus": "AF resten af ugen, søvn og klar til VO2 tirsdag"
+      "focus": "AF resten af ugen, protein ved hvert måltid, klar til VO2 tirsdag"
     },
     "17": {
       "sessions": [
@@ -2982,9 +3012,10 @@
     }
   ],
   "train_mins": {
+    "walk": 53.0,
     "strength": 36.0,
     "planned": 343.0,
-    "actual_total": 36.0
+    "actual_total": 89.0
   },
   "fatHistory": [
     {
@@ -3322,22 +3353,26 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 106 af 357 · Mandag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-uge — Jul med vilje lav. Alkohol-klyngen de seneste tre dage er det eneste reelle problem nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrke A er i hus — 36 min, 8 TSS. RECOVERY-uge: lav TSS er planen, ikke et efterslæb. Tirsdag venter VO2 10×1 på cyklen (53 min, ERG anbefales) — ugens eneste hårde pas inden for kvoten.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 74,6 kg mod planlagt 74,2 kg — 0,6 kg over plan. Retningen de seneste 28 dage er opad med 1,8 kg, klart over tærsklen. Protein ved hvert måltid og AF resten af ugen er de to håndtag du har.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 AF-dage på 7 dage mod et mål på 6 — og 3 i træk under cuttet er en klynge, der koster HRV mere end spredte dage. Søvn er god (7-dages snit 8,8 t). 5 proteindage ud af 5 registrerede er solidt.</p>",
-  "coachAssessmentTs": "07:51",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 106 af 357 · Mandag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-uge med vilje — jul, lavt volumen, og cuttet er 0,6 kg bag plan.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrke A er gennemført i dag — 36 min, 8 TSS. Tirsdag venter ugens eneste hårde pas: FaF 5 VO2 10×1 på 53 min. Resten af ugen er let, som planlagt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 0,6 kg over det forventede for uge 2 af cuttet. Retningen de seneste 28 dage er opad med 1,8 kg — hold fast i protein ved hvert måltid og undgå alkohol resten af ugen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 drikkedage de seneste 7 dage, heraf 3 i træk — stop nu. Protein-dage er 5 ud af 5 registrerede, søvn er 8,1 timer i nat — det er godt.</p>",
+  "coachAssessmentTs": "12:05",
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "cut",
-      "level": "warn",
-      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere"
-    },
-    {
       "type": "alcohol_cluster",
       "level": "critical",
-      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage."
+      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage.",
+      "action": null,
+      "source": "rule"
+    },
+    {
+      "type": "cut",
+      "level": "warn",
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "action": null,
+      "source": "rule"
     }
   ],
-  "tsb": -15.2,
+  "tsb": -15.7,
   "swimHistory": [
     {
       "week": 1,
@@ -3436,7 +3471,7 @@
       "cumulative": 7000.0
     }
   ],
-  "coachAssessmentLastActId": "i225683354",
+  "coachAssessmentLastActId": "i225787040",
   "weekFocusWeek": 16,
   "coachAssessmentPlanAtGen": "Styrke A · Functional 4 · 2 runder",
   "weightGoal": 69.5,
@@ -3690,8 +3725,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-21T09:31:11.092738",
-  "coachAssessmentTsFull": "2026-12-21T06:51:22",
+  "credentialsCheckedTs": "2026-12-21T11:05:34.051865",
+  "coachAssessmentTsFull": "2026-12-21T11:05:34",
   "coachAssessmentWeightAtGen": 75.1,
   "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
@@ -3793,7 +3828,7 @@
     "13": 300,
     "14": 336,
     "15": 438,
-    "16": 8
+    "16": 13
   },
   "racesUpcoming": [
     {
@@ -5364,7 +5399,7 @@
         "mesoWeek": "R",
         "ctlTarget": 37,
         "tssTarget": 230,
-        "tssActual": 8,
+        "tssActual": 13,
         "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, VO2 10×1 tir. Lav uge med vilje.",
         "note": "Jul. Planlagt lav — ikke en fiasko.",
         "quota": {
@@ -9945,6 +9980,24 @@
                 "start": "06:30",
                 "startFixed": false,
                 "completion": "done"
+              },
+              {
+                "id": null,
+                "name": "Gentofte Gang",
+                "type": null,
+                "disc": "walk",
+                "mins": 53,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": true,
+                "actualMins": 53,
+                "actualTss": 5,
+                "note": null,
+                "isKey": false,
+                "extra": true
               }
             ],
             "restNote": null,
@@ -17552,7 +17605,7 @@
           "week": 16,
           "programId": "tds-2027",
           "start": "2026-12-21",
-          "ctl": 35.5
+          "ctl": 35.7
         }
       ],
       "projection": [
@@ -18362,16 +18415,16 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-21T06:51:22Z",
-    "inputsHash": "063a6603307bc15cae79a6350325a500840080d0",
+    "generatedAt": "2026-12-21T11:05:34Z",
+    "inputsHash": "bf014f01dce9f476d9db3f4bfc0a12c94f0ff2ba",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Drik ikke alkohol i aften — og hold den linje resten af ugen frem til VO2-passet tirsdag.",
-      "why": "Tre drikkedage i træk presser HRV og muskelproteinsyntese hårdere end spredte dage; du skal møde tirsdag frisk."
+      "action": "Drik ikke alkohol i aften — du har 3 drikkedage i træk bag dig, og HRV er allerede under din 7-dages gennemsnit inden VO2-passet i morgen.",
+      "why": "Alkohol-klynger rammer HRV hårdere end spredte dage, og du har brug for bedst mulig readiness til det hårde pas tirsdag."
     },
     "training": {
-      "text": "Styrke A er i hus — 36 min, 8 TSS. RECOVERY-uge: lav TSS er planen, ikke et efterslæb. Tirsdag venter VO2 10×1 på cyklen (53 min, ERG anbefales) — ugens eneste hårde pas inden for kvoten.",
+      "text": "Styrke A er gennemført i dag — 36 min, 8 TSS. Tirsdag venter ugens eneste hårde pas: FaF 5 VO2 10×1 på 53 min. Resten af ugen er let, som planlagt.",
       "refs": [
         36.0,
         8.0,
@@ -18379,27 +18432,22 @@
       ]
     },
     "body": {
-      "text": "7-dages snit er 74,6 kg mod planlagt 74,2 kg — 0,6 kg over plan. Retningen de seneste 28 dage er opad med 1,8 kg, klart over tærsklen. Protein ved hvert måltid og AF resten af ugen er de to håndtag du har.",
+      "text": "7-dages snit er 0,6 kg over det forventede for uge 2 af cuttet. Retningen de seneste 28 dage er opad med 1,8 kg — hold fast i protein ved hvert måltid og undgå alkohol resten af ugen.",
       "refs": [
-        74.6,
-        74.2,
         0.6,
         1.8
       ]
     },
     "habits": {
-      "text": "3 AF-dage på 7 dage mod et mål på 6 — og 3 i træk under cuttet er en klynge, der koster HRV mere end spredte dage. Søvn er god (7-dages snit 8,8 t). 5 proteindage ud af 5 registrerede er solidt.",
+      "text": "3 drikkedage de seneste 7 dage, heraf 3 i træk — stop nu. Protein-dage er 5 ud af 5 registrerede, søvn er 8,1 timer i nat — det er godt.",
       "refs": [
         3.0,
-        6.0,
-        3.0,
-        8.8,
         5.0,
-        5.0
+        8.1
       ]
     },
-    "bigPicture": "Uge 52, RECOVERY-uge — Jul med vilje lav. Alkohol-klyngen de seneste tre dage er det eneste reelle problem nu.",
-    "weekFocus": "AF resten af ugen, søvn og klar til VO2 tirsdag",
+    "bigPicture": "Uge 52, RECOVERY-uge med vilje — jul, lavt volumen, og cuttet er 0,6 kg bag plan.",
+    "weekFocus": "AF resten af ugen, protein ved hvert måltid, klar til VO2 tirsdag",
     "weekFocusFor": 16,
     "warnings": [
       {
@@ -18998,14 +19046,14 @@
     }
   },
   "weekTss": {
-    "actual": 8,
+    "actual": 13,
     "planned": 230
   },
   "martinMail": {
     "week": 16,
     "isoWeek": 52,
     "lines": [
-      "Uge 52: TSS 8 af 230 (3 %) · CTL 35,5 (mål 37) · TSB −15,2",
+      "Uge 52: TSS 13 af 230 (6 %) · CTL 35,7 (mål 37) · TSB −15,7",
       "Vægt 7d 74,6 kg · fedt 14d 22,5 % · på plan mod glidepath (74,2)",
       "HRV 7d 42 (28d 38) · hvilepuls 46 · søvn 7d 8,8 t",
       "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
@@ -19014,7 +19062,7 @@
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-21T09:31:11Z"
+    "generatedAt": "2026-12-21T11:05:19Z"
   },
   "proposals": [],
   "ftp": {
@@ -19127,8 +19175,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-21",
-    "ctl": 35.5,
-    "atl": 50.7
+    "ctl": 35.7,
+    "atl": 51.4
   },
   "vo2": {
     "weeks": [
