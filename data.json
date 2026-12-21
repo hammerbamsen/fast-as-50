@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-21 06:47",
+    "updated": "2026-12-21 07:51",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "36,9",
+      "value": "35,5",
       "unit": "",
       "sub": "Uge 52-mål 37 · RECOVERY",
       "color": "#27AE60"
     },
     "tsb": {
-      "value": "-21,3",
+      "value": "-15,2",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -70,10 +70,10 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "0",
+      "value": "8",
       "unit": "TSS",
-      "sub": "0 af 230 planlagt TSS",
-      "color": "#7A6A58"
+      "sub": "8 af 230 planlagt TSS",
+      "color": "#C0392B"
     },
     "bikeKm": {
       "value": "0,0",
@@ -88,9 +88,9 @@
       "color": "#7A6A58"
     },
     "afStreak": {
-      "value": "0",
+      "value": "1",
       "unit": "",
-      "sub": "af 6 denne uge · snit 4 uger 2,8",
+      "sub": "af 6 denne uge · snit 4 uger 2,8 · streak 1",
       "color": "#59182A"
     },
     "ftp": {
@@ -106,20 +106,20 @@
       "color": "#27AE60"
     },
     "protein": {
-      "value": "4",
+      "value": "5",
       "unit": "/7",
-      "sub": "3/3-dage · 4 uger 5,8",
-      "color": "#E67E22"
+      "sub": "3/3-dage · 4 uger 6,0",
+      "color": "#27AE60"
     }
   },
   "af": {
-    "weekDone": 0,
+    "weekDone": 1,
     "target": 6,
-    "streak": 0
+    "streak": 1
   },
-  "coachSpeech": "Uge 52, RECOVERY-blok — jul med vilje lav, og 3 drikkedage i træk har ramt HRV og vægtsnittet. {HL} Intet er gennemført endnu denne uge. I dag er Styrke A (25 min, let). TSB er -21,3 — hold alle pas inden for planen og jag ingenting.",
-  "coachHighlight": "Gennemfør Styrke A · Functional 4 · 2 runder (25 min) — ingen progression, hold det let som noten siger.",
-  "weekFocus": "Hold kroppen i gang, alkohol i nul resten af ugen",
+  "coachSpeech": "Uge 52, RECOVERY-uge — Jul med vilje lav. Alkohol-klyngen de seneste tre dage er det eneste reelle problem nu. {HL} Styrke A er i hus — 36 min, 8 TSS. RECOVERY-uge: lav TSS er planen, ikke et efterslæb. Tirsdag venter VO2 10×1 på cyklen (53 min, ERG anbefales) — ugens eneste hårde pas inden for kvoten.",
+  "coachHighlight": "Drik ikke alkohol i aften — og hold den linje resten af ugen frem til VO2-passet tirsdag.",
+  "weekFocus": "AF resten af ugen, søvn og klar til VO2 tirsdag",
   "today": [
     {
       "discipline": "strength",
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -135,11 +135,18 @@
       "day": "Man",
       "disc": "strength",
       "label": "Styrke A · Functional 4 · 2 runder",
-      "done": false,
+      "done": true,
       "planned_tss": 12,
       "planned_mins": 25,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 144,
+      "actual_tss": 8,
+      "actual_name": "Styrketræning",
+      "actual_mins": 36,
+      "actual_distance_m": null,
+      "intervals_compliance": 66.7
     },
     {
       "day": "Tir",
@@ -211,8 +218,8 @@
     30.0,
     31.0,
     32.3,
-    37.8,
-    36.9
+    36.4,
+    35.5
   ],
   "weightHistory": [
     {
@@ -1897,12 +1904,12 @@
     },
     {
       "date": "2026-12-20",
-      "v": -27.4,
+      "v": -20.9,
       "real": true
     },
     {
       "date": "2026-12-21",
-      "v": -21.2,
+      "v": -15.2,
       "real": true
     }
   ],
@@ -2106,7 +2113,8 @@
     "2026-12-16": 0,
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 0
   },
   "all_weeks": {
     "14": {
@@ -2307,11 +2315,18 @@
           "day": "Man",
           "disc": "strength",
           "label": "Styrke A · Functional 4 · 2 runder",
-          "done": false,
+          "done": true,
           "planned_tss": 12,
           "planned_mins": 25,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 144,
+          "actual_tss": 8,
+          "actual_name": "Styrketræning",
+          "actual_mins": 36,
+          "actual_distance_m": null,
+          "intervals_compliance": 66.7
         },
         {
           "day": "Tir",
@@ -2369,7 +2384,7 @@
         }
       ],
       "blockType": "RECOVERY",
-      "focus": "Hold kroppen i gang, alkohol i nul resten af ugen"
+      "focus": "AF resten af ugen, søvn og klar til VO2 tirsdag"
     },
     "17": {
       "sessions": [
@@ -2961,14 +2976,15 @@
       "week": 16,
       "iso": 52,
       "monday": "2026-12-21",
-      "done": 0,
+      "done": 1,
       "total": 1,
       "label": "Uge 52"
     }
   ],
   "train_mins": {
+    "strength": 36.0,
     "planned": 343.0,
-    "actual_total": 0
+    "actual_total": 36.0
   },
   "fatHistory": [
     {
@@ -3306,21 +3322,14 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 106 af 357 · Mandag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-blok — jul med vilje lav, og 3 drikkedage i træk har ramt HRV og vægtsnittet.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Intet er gennemført endnu denne uge. I dag er Styrke A (25 min, let). TSB er -21,3 — hold alle pas inden for planen og jag ingenting.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 74,6 kg mod forventet 74,2 kg — 0,6 kg over plan. 28-dages ændringen er 1,8 kg opad, som overstiger tærsklen, men under cuttet er retningen forkert: det er alkoholen der trækker op, ikke maden.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 drikkedage i træk (18/12–20/12) under et aktivt cut skader både HRV og muskelproteinsyntese — AF nul resten af ugen er ikke optional. Protein dækket 4 af 7 dage; hold protein som første prioritet ved hvert måltid.</p>",
-  "coachAssessmentTs": "06:47",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 106 af 357 · Mandag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-uge — Jul med vilje lav. Alkohol-klyngen de seneste tre dage er det eneste reelle problem nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrke A er i hus — 36 min, 8 TSS. RECOVERY-uge: lav TSS er planen, ikke et efterslæb. Tirsdag venter VO2 10×1 på cyklen (53 min, ERG anbefales) — ugens eneste hårde pas inden for kvoten.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 74,6 kg mod planlagt 74,2 kg — 0,6 kg over plan. Retningen de seneste 28 dage er opad med 1,8 kg, klart over tærsklen. Protein ved hvert måltid og AF resten af ugen er de to håndtag du har.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 AF-dage på 7 dage mod et mål på 6 — og 3 i træk under cuttet er en klynge, der koster HRV mere end spredte dage. Søvn er god (7-dages snit 8,8 t). 5 proteindage ud af 5 registrerede er solidt.</p>",
+  "coachAssessmentTs": "07:51",
   "commute_pairing_warnings": [],
   "warnings": [
     {
       "type": "alcohol_cluster",
       "level": "critical",
       "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
-      "type": "tsb",
-      "level": "warn",
-      "message": "TSB -21,3 — hård belastning. Hold øje med trætheden.",
       "action": null,
       "source": "rule"
     },
@@ -3332,7 +3341,7 @@
       "source": "rule"
     }
   ],
-  "tsb": -21.3,
+  "tsb": -15.2,
   "swimHistory": [
     {
       "week": 1,
@@ -3431,7 +3440,7 @@
       "cumulative": 7000.0
     }
   ],
-  "coachAssessmentLastActId": null,
+  "coachAssessmentLastActId": "i225683354",
   "weekFocusWeek": 16,
   "coachAssessmentPlanAtGen": "Styrke A · Functional 4 · 2 runder",
   "weightGoal": 69.5,
@@ -3685,10 +3694,10 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-21T05:47:42.778827",
-  "coachAssessmentTsFull": "2026-12-21T05:47:42",
+  "credentialsCheckedTs": "2026-12-21T06:51:22.538592",
+  "coachAssessmentTsFull": "2026-12-21T06:51:22",
   "coachAssessmentWeightAtGen": 75.1,
-  "coachAssessmentAfAtGen": 0,
+  "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
   "coachAssessmentFatAtGen": 22.4,
   "zones": {
@@ -3787,7 +3796,8 @@
     "12": 305,
     "13": 300,
     "14": 336,
-    "15": 438
+    "15": 438,
+    "16": 8
   },
   "racesUpcoming": [
     {
@@ -4837,9 +4847,9 @@
     },
     {
       "date": "2026-12-21",
-      "alkohol": null,
-      "protein": null,
-      "energi": null,
+      "alkohol": 0,
+      "protein": 2,
+      "energi": 4,
       "sult": null
     }
   ],
@@ -5358,7 +5368,7 @@
         "mesoWeek": "R",
         "ctlTarget": 37,
         "tssTarget": 230,
-        "tssActual": null,
+        "tssActual": 8,
         "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, VO2 10×1 tir. Lav uge med vilje.",
         "note": "Jul. Planlagt lav — ikke en fiasko.",
         "quota": {
@@ -9930,14 +9940,15 @@
                 "erg": null,
                 "purpose": null,
                 "zwiftName": null,
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 36,
+                "actualTss": 8,
                 "note": "Recovery: 2 runder, ingen progression.",
                 "isKey": false,
                 "optional": false,
                 "start": "06:30",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               }
             ],
             "restNote": null,
@@ -17539,13 +17550,13 @@
           "week": 15,
           "programId": "tds-2027",
           "start": "2026-12-14",
-          "ctl": 37.8
+          "ctl": 36.4
         },
         {
           "week": 16,
           "programId": "tds-2027",
           "start": "2026-12-21",
-          "ctl": 36.9
+          "ctl": 35.5
         }
       ],
       "projection": [
@@ -18355,23 +18366,24 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-21T05:47:42Z",
-    "inputsHash": "ec3d7eb92b6bfa43fc965b4c730f1e418d911d71",
+    "generatedAt": "2026-12-21T06:51:22Z",
+    "inputsHash": "063a6603307bc15cae79a6350325a500840080d0",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Gennemfør Styrke A · Functional 4 · 2 runder (25 min) — ingen progression, hold det let som noten siger.",
-      "why": "Det er ugens første pas og starter styrke-kvoten rigtigt; restitution er målet, ikke belastning."
+      "action": "Drik ikke alkohol i aften — og hold den linje resten af ugen frem til VO2-passet tirsdag.",
+      "why": "Tre drikkedage i træk presser HRV og muskelproteinsyntese hårdere end spredte dage; du skal møde tirsdag frisk."
     },
     "training": {
-      "text": "Intet er gennemført endnu denne uge. I dag er Styrke A (25 min, let). TSB er -21,3 — hold alle pas inden for planen og jag ingenting.",
+      "text": "Styrke A er i hus — 36 min, 8 TSS. RECOVERY-uge: lav TSS er planen, ikke et efterslæb. Tirsdag venter VO2 10×1 på cyklen (53 min, ERG anbefales) — ugens eneste hårde pas inden for kvoten.",
       "refs": [
-        25.0,
-        -21.3
+        36.0,
+        8.0,
+        53.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 74,6 kg mod forventet 74,2 kg — 0,6 kg over plan. 28-dages ændringen er 1,8 kg opad, som overstiger tærsklen, men under cuttet er retningen forkert: det er alkoholen der trækker op, ikke maden.",
+      "text": "7-dages snit er 74,6 kg mod planlagt 74,2 kg — 0,6 kg over plan. Retningen de seneste 28 dage er opad med 1,8 kg, klart over tærsklen. Protein ved hvert måltid og AF resten af ugen er de to håndtag du har.",
       "refs": [
         74.6,
         74.2,
@@ -18380,27 +18392,24 @@
       ]
     },
     "habits": {
-      "text": "3 drikkedage i træk (18/12–20/12) under et aktivt cut skader både HRV og muskelproteinsyntese — AF nul resten af ugen er ikke optional. Protein dækket 4 af 7 dage; hold protein som første prioritet ved hvert måltid.",
+      "text": "3 AF-dage på 7 dage mod et mål på 6 — og 3 i træk under cuttet er en klynge, der koster HRV mere end spredte dage. Søvn er god (7-dages snit 8,8 t). 5 proteindage ud af 5 registrerede er solidt.",
       "refs": [
         3.0,
-        4.0
+        6.0,
+        3.0,
+        8.8,
+        5.0,
+        5.0
       ]
     },
-    "bigPicture": "Uge 52, RECOVERY-blok — jul med vilje lav, og 3 drikkedage i træk har ramt HRV og vægtsnittet.",
-    "weekFocus": "Hold kroppen i gang, alkohol i nul resten af ugen",
+    "bigPicture": "Uge 52, RECOVERY-uge — Jul med vilje lav. Alkohol-klyngen de seneste tre dage er det eneste reelle problem nu.",
+    "weekFocus": "AF resten af ugen, søvn og klar til VO2 tirsdag",
     "weekFocusFor": 16,
     "warnings": [
       {
         "type": "alcohol_cluster",
         "level": "act",
         "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage.",
-        "action": null,
-        "source": "rule"
-      },
-      {
-        "type": "tsb",
-        "level": "warn",
-        "message": "TSB -21,3 — hård belastning. Hold øje med trætheden.",
         "action": null,
         "source": "rule"
       },
@@ -18525,6 +18534,15 @@
         "rpe": null,
         "complete": null,
         "template": null
+      },
+      {
+        "date": "2026-12-21",
+        "name": "Styrketræning",
+        "source": "activity",
+        "note": "",
+        "rpe": null,
+        "complete": null,
+        "template": null
       }
     ]
   },
@@ -18611,7 +18629,7 @@
       "holdKg": -0.5
     },
     "strengthWeek": {
-      "done": 0,
+      "done": 1,
       "target": 3
     },
     "strengthWeeks": {
@@ -18919,6 +18937,14 @@
     },
     "last4": [
       {
+        "date": "2026-12-21",
+        "name": "Styrketræning",
+        "ab": null,
+        "rpe": null,
+        "complete": null,
+        "note": ""
+      },
+      {
         "date": "2026-12-19",
         "name": "Styrketræning",
         "ab": null,
@@ -18941,19 +18967,11 @@
         "rpe": null,
         "complete": null,
         "note": ""
-      },
-      {
-        "date": "2026-12-12",
-        "name": "Styrketræning",
-        "ab": null,
-        "rpe": null,
-        "complete": null,
-        "note": ""
       }
     ],
     "frequency": {
       "target": 3,
-      "thisWeek": 0,
+      "thisWeek": 1,
       "weeks": [
         {
           "start": "2026-11-23",
@@ -18977,30 +18995,30 @@
         },
         {
           "start": "2026-12-21",
-          "n": 0,
+          "n": 1,
           "hit": false
         }
       ]
     }
   },
   "weekTss": {
-    "actual": 0,
+    "actual": 8,
     "planned": 230
   },
   "martinMail": {
     "week": 16,
     "isoWeek": 52,
     "lines": [
-      "Uge 52: TSS 0 af 230 (0 %) · CTL 36,9 (mål 37) · TSB −21,3",
+      "Uge 52: TSS 8 af 230 (3 %) · CTL 35,5 (mål 37) · TSB −15,2",
       "Vægt 7d 74,6 kg · fedt 14d 22,5 % · på plan mod glidepath (74,2)",
       "HRV 7d 42 (28d 38) · hvilepuls 46 · søvn 7d 8,8 t",
-      "AF 2/7 · protein 3/3 4/7 · aftensult —/7",
-      "Styrke 3/2 · check-in —",
+      "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
+      "Styrke 4/2 · check-in —",
       "Cut-tjek: warn — 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-21T05:47:25Z"
+    "generatedAt": "2026-12-21T06:51:05Z"
   },
   "proposals": [],
   "ftp": {
@@ -19113,8 +19131,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-21",
-    "ctl": 36.9,
-    "atl": 58.2
+    "ctl": 35.5,
+    "atl": 50.7
   },
   "vo2": {
     "weeks": [
