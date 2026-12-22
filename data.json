@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-22 09:42",
+    "updated": "2026-12-22 12:58",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 2
   },
-  "coachSpeech": "Uge 52, RECOVERY — VO2-passet er i hus; alkohol-mønsteret under cuttet er det eneste reelle problem nu. {HL} VO2-passet (53 min, 55 TSS) er klaret med godkendt spacing. CTL er 36,1 mod målet 37,0 — marginalt under i en RECOVERY-uge, men det er forventet og uproblematisk.",
-  "coachHighlight": "Ingen alkohol i aften — og resten af ugen.",
+  "coachSpeech": "Tirsdag — uge 52. {HL} Godt: Søvn på 8,4 timer er solid. 2 AF-dage i 2 gennemførte dage — på rette spor. 4 mere og ugens mål er i hus. Fokus: Vægt på 74,8 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. Keep moving forward.  \"Det er ikke at have for lidt, der gør et menneske fattigt, men at ville have mere.\" — Seneca",
+  "coachHighlight": "Lavere belastning er meningen i en restitutionsuge — der er ingen ugeprocent at jagte",
   "weekFocus": "AF resten af ugen, søvn og protein ved hvert måltid",
   "today": [
     {
@@ -3364,18 +3364,14 @@
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "alcohol_cluster",
-      "level": "critical",
-      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere"
+    },
+    {
+      "type": "alcohol_cluster",
+      "level": "critical",
+      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -15.8,
@@ -3731,7 +3727,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-22T08:43:24.138036",
+  "credentialsCheckedTs": "2026-12-22T11:58:41.621697",
   "coachAssessmentTsFull": "2026-12-22T08:43:24",
   "coachAssessmentWeightAtGen": 74.8,
   "coachAssessmentAfAtGen": 2,
@@ -18475,14 +18471,7 @@
     ],
     "error": null,
     "validationError": null,
-    "validationRejected": [
-      {
-        "errors": [
-          "oneThing.why: tal ikke i konteksten: 18"
-        ],
-        "oneThing.why": "Drik ikke alkohol i aften — hold AF resten af ugen."
-      }
-    ],
+    "validationRejected": null,
     "notes": null,
     "stale": false
   },
@@ -19071,7 +19060,7 @@
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-22T08:42:56Z"
+    "generatedAt": "2026-12-22T11:58:41Z"
   },
   "proposals": [],
   "ftp": {
