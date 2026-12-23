@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-23 13:21",
+    "updated": "2026-12-23 17:20",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 3
   },
-  "coachSpeech": "Onsdag — uge 52. {HL} Godt: Søvn på 8,2 timer er solid. 3 AF-dage i 3 gennemførte dage — på rette spor. 3 mere og ugens mål er i hus. Fokus: Vægt på 74,7 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. Keep moving forward.  \"Den bedste træning er den, du faktisk gennemfører.\"",
-  "coachHighlight": "Lavere belastning er meningen i en restitutionsuge — der er ingen ugeprocent at jagte",
+  "coachSpeech": "Uge 52, RECOVERY-uge — Jul med vilje lav. Alkohol-klyngen er det eneste der kan vælte cut og restitution nu. {HL} Svøm i dag: 31 min og 9 TSS — planlagt 45 min, men passet er klaret og i hus. Ugen har 77 af 230 planlagte TSS (33 %), men det er en planlagt lav RECOVERY-uge, ikke et efterslæb.",
+  "coachHighlight": "AF resten af ugen — ingen alkohol torsdag, fredag, lørdag, søndag.",
   "weekFocus": "AF resten af ugen, søvn og protein ved hvert måltid",
   "today": [
     {
@@ -3373,19 +3373,23 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 108 af 357 · Onsdag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-uge med vilje — jul, lav volumen er planen, ikke et problem. Cut er bagud, og alkohol er den primære bremseklods nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Svømmen endte på 31 min mod planlagte 45 — fint nok for et let teknisk pas. Styrke B mangler stadig i dag. CTL er 35,5 mod mål 37,0, men i en RECOVERY-uge er det korrekt at holde lavt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 1,7 kg op den seneste måned — det er den forkerte retning under et aktivt cut, og du er 0,8 kg bag plan. Protein ved hvert måltid og AF resten af ugen er de to håndtag.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 drikkedage i træk — klynger rammer HRV hårdere end spredte dage. Protein er registreret 5 af 7 dage, søvn er 8,2 timer, energi 4,0 — søvn og energi er på plads.</p>",
-  "coachAssessmentTs": "09:39",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 108 af 357 · Onsdag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-uge — Jul med vilje lav. Alkohol-klyngen er det eneste der kan vælte cut og restitution nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Svøm i dag: 31 min og 9 TSS — planlagt 45 min, men passet er klaret og i hus. Ugen har 77 af 230 planlagte TSS (33 %), men det er en planlagt lav RECOVERY-uge, ikke et efterslæb. CTL er 35,8 mod mål 37,0 — marginalt under, men RECOVERY-fasen er ikke stedet at jage det op.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt er steget 1,7 kg den seneste måned — retningen er opad og cuttet er 0,8 kg bagud på planen. Fedt-snittet er ændret 0,4 procentpoint — under tærsklen på 0,5 pp, så fedtretningen er stabil.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 drikkedage på 7 dage, ingen dage med 3+, men 3 i træk — stop nu. Protein er registreret 5 af 7 dage, søvn snitter 8,2 timer — begge dele på planen.</p>",
+  "coachAssessmentTs": "17:20",
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "cut",
-      "level": "warn",
-      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere"
-    },
-    {
       "type": "alcohol_cluster",
       "level": "critical",
-      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage."
+      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage.",
+      "action": null,
+      "source": "rule"
+    },
+    {
+      "type": "cut",
+      "level": "warn",
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "action": null,
+      "source": "rule"
     }
   ],
   "tsb": -12.3,
@@ -3741,8 +3745,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-23T12:21:26.037198",
-  "coachAssessmentTsFull": "2026-12-23T08:39:23",
+  "credentialsCheckedTs": "2026-12-23T16:20:26.995429",
+  "coachAssessmentTsFull": "2026-12-23T16:20:26",
   "coachAssessmentWeightAtGen": 74.7,
   "coachAssessmentAfAtGen": 3,
   "event_structure_warnings": [],
@@ -18426,40 +18430,47 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-23T08:39:23Z",
-    "inputsHash": "0c12d27457d462bc23d8714118e05361ab5011b8",
+    "generatedAt": "2026-12-23T16:20:26Z",
+    "inputsHash": "f0f2ca0d10d3155d7b3a8ab8956d0974d05b372e",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Lav Styrke B · Functional 4 · 2 runder (25 min) — svømmen er i hus, styrken mangler.",
-      "why": "Anden styrketur i ugen holder fundamentet, og 25 min recovery-runder kræver intet af restitutionen."
+      "action": "AF resten af ugen — ingen alkohol torsdag, fredag, lørdag, søndag.",
+      "why": "3 drikkedage i træk rammer HRV hårdere end spredte dage, og cuttet er allerede 0,8 kg bagud på planen."
     },
     "training": {
-      "text": "Svømmen endte på 31 min mod planlagte 45 — fint nok for et let teknisk pas. Styrke B mangler stadig i dag. CTL er 35,5 mod mål 37,0, men i en RECOVERY-uge er det korrekt at holde lavt.",
+      "text": "Svøm i dag: 31 min og 9 TSS — planlagt 45 min, men passet er klaret og i hus. Ugen har 77 af 230 planlagte TSS (33 %), men det er en planlagt lav RECOVERY-uge, ikke et efterslæb. CTL er 35,8 mod mål 37,0 — marginalt under, men RECOVERY-fasen er ikke stedet at jage det op.",
       "refs": [
         31.0,
+        9.0,
         45.0,
-        35.5,
+        77.0,
+        230.0,
+        33.0,
+        35.8,
         37.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 1,7 kg op den seneste måned — det er den forkerte retning under et aktivt cut, og du er 0,8 kg bag plan. Protein ved hvert måltid og AF resten af ugen er de to håndtag.",
+      "text": "7-dages snit for vægt er steget 1,7 kg den seneste måned — retningen er opad og cuttet er 0,8 kg bagud på planen. Fedt-snittet er ændret 0,4 procentpoint — under tærsklen på 0,5 pp, så fedtretningen er stabil.",
       "refs": [
         1.7,
-        0.8
+        0.8,
+        0.4,
+        0.5
       ]
     },
     "habits": {
-      "text": "3 drikkedage i træk — klynger rammer HRV hårdere end spredte dage. Protein er registreret 5 af 7 dage, søvn er 8,2 timer, energi 4,0 — søvn og energi er på plads.",
+      "text": "3 drikkedage på 7 dage, ingen dage med 3+, men 3 i træk — stop nu. Protein er registreret 5 af 7 dage, søvn snitter 8,2 timer — begge dele på planen.",
       "refs": [
         3.0,
+        3.0,
         5.0,
-        8.2,
-        4.0
+        7.0,
+        8.2
       ]
     },
-    "bigPicture": "Uge 52, RECOVERY-uge med vilje — jul, lav volumen er planen, ikke et problem. Cut er bagud, og alkohol er den primære bremseklods nu.",
+    "bigPicture": "Uge 52, RECOVERY-uge — Jul med vilje lav. Alkohol-klyngen er det eneste der kan vælte cut og restitution nu.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
@@ -19069,7 +19080,7 @@
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-23T12:21:26Z"
+    "generatedAt": "2026-12-23T16:20:10Z"
   },
   "proposals": [],
   "ftp": {
