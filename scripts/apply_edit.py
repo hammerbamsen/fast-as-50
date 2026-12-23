@@ -195,6 +195,26 @@ def write_result(request_id: str, payload: dict):
            f"edit_result: {request_id[:12]} {payload.get('status')}")
 
 
+def start_dashboard_update() -> bool:
+    """Start update-kpi.yml, så data.json følger planen med det samme.
+
+    23/12-2026: planen, Intervals og Outlook var rigtige efter en flytning, men
+    dashboardet viste det gamle, indtil næste cron (reelt op til flere timer).
+    workflow_dispatch er undtaget fra reglen om, at GITHUB_TOKEN ikke udløser
+    workflows; det kræver `actions: write` i det kaldende workflow.
+    Må aldrig fælde kørslen: planen er allerede gemt og synket."""
+    try:
+        r = requests.post(
+            f"https://api.github.com/repos/{REPO}/actions/workflows/update-kpi.yml/dispatches",
+            headers=GH_HEADERS, json={"ref": "main"}, timeout=30)
+        r.raise_for_status()
+        print("Dashboard-opdatering startet")
+        return True
+    except Exception as ex:
+        print(f"ADVARSEL dashboard-opdatering ikke startet (næste cron tager den): {ex}")
+        return False
+
+
 def main():
     event = json.loads(os.environ["GH_EVENT_PAYLOAD"])
     cp = event.get("client_payload", {})
@@ -338,6 +358,7 @@ def main():
             "athlete": athlete,
             "request_ts": result["request_ts"],
         })
+        start_dashboard_update()
         print(f"=== FÆRDIG: {'check-in' if action == 'strength_checkin' else 'styrkelog'} {entry_id} gemt ===")
         return
 
@@ -451,6 +472,7 @@ def main():
         payload.update({"action": action, "proposal_id": proposal_id,
                         "proposal_commit": proposal_commit})
     write_result(request_id, payload)
+    start_dashboard_update()
     print(f"=== FÆRDIG: {len(sync_errors)} sync-fejl ===")
 
 
