@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-23 09:39",
+    "updated": "2026-12-23 11:43",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -34,13 +34,13 @@
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "35,5",
+      "value": "35,8",
       "unit": "",
       "sub": "Uge 52-mål 37 · RECOVERY",
       "color": "#27AE60"
     },
     "tsb": {
-      "value": "-12,2",
+      "value": "-12,3",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 3
   },
-  "coachSpeech": "Uge 52, RECOVERY-uge med vilje — jul, lav volumen er planen, ikke et problem. Cut er bagud, og alkohol er den primære bremseklods nu. {HL} Svømmen endte på 31 min mod planlagte 45 — fint nok for et let teknisk pas. Styrke B mangler stadig i dag. CTL er 35,5 mod mål 37,0, men i en RECOVERY-uge er det korrekt at holde lavt.",
-  "coachHighlight": "Lav Styrke B · Functional 4 · 2 runder (25 min) — svømmen er i hus, styrken mangler.",
+  "coachSpeech": "Onsdag — uge 52. {HL} Godt: Søvn på 8,2 timer er solid. 3 AF-dage i 3 gennemførte dage — på rette spor. 3 mere og ugens mål er i hus. Fokus: Vægt på 74,7 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. Keep moving forward.  \"Den bedste træning er den, du faktisk gennemfører.\"",
+  "coachHighlight": "Lavere belastning er meningen i en restitutionsuge — der er ingen ugeprocent at jagte",
   "weekFocus": "AF resten af ugen, søvn og protein ved hvert måltid",
   "today": [
     {
@@ -128,14 +128,6 @@
       "zone": "–",
       "desc": "",
       "completed": true
-    },
-    {
-      "discipline": "strength",
-      "title": "Styrke B · Functional 4 · 2 runder",
-      "duration": "",
-      "zone": "–",
-      "desc": "",
-      "completed": false
     }
   ],
   "week_sessions": [
@@ -195,18 +187,16 @@
       "actual_tss": 9,
       "actual_name": "Svøm i pool",
       "actual_mins": 31,
-      "actual_distance_m": 1500.0,
-      "intervals_compliance": 60.0
+      "actual_distance_m": 1500.0
     },
     {
-      "day": "Ons",
+      "day": "Fre",
       "disc": "strength",
       "label": "Styrke B · Functional 4 · 2 runder",
       "done": false,
       "planned_tss": 12,
       "planned_mins": 25,
-      "planned_distance_m": null,
-      "today": true
+      "planned_distance_m": null
     },
     {
       "day": "Lør",
@@ -252,7 +242,7 @@
     31.0,
     32.3,
     36.4,
-    35.5
+    35.8
   ],
   "weightHistory": [
     {
@@ -2402,18 +2392,16 @@
           "actual_tss": 9,
           "actual_name": "Svøm i pool",
           "actual_mins": 31,
-          "actual_distance_m": 1500.0,
-          "intervals_compliance": 60.0
+          "actual_distance_m": 1500.0
         },
         {
-          "day": "Ons",
+          "day": "Fre",
           "disc": "strength",
           "label": "Styrke B · Functional 4 · 2 runder",
           "done": false,
           "planned_tss": 12,
           "planned_mins": 25,
-          "planned_distance_m": null,
-          "today": true
+          "planned_distance_m": null
         },
         {
           "day": "Lør",
@@ -3390,21 +3378,17 @@
   "commute_pairing_warnings": [],
   "warnings": [
     {
-      "type": "alcohol_cluster",
-      "level": "critical",
-      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere"
+    },
+    {
+      "type": "alcohol_cluster",
+      "level": "critical",
+      "message": "3 drikkedage i træk 18/12–20/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
-  "tsb": -12.2,
+  "tsb": -12.3,
   "swimHistory": [
     {
       "week": 1,
@@ -3757,7 +3741,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-23T08:39:23.412710",
+  "credentialsCheckedTs": "2026-12-23T10:43:41.704027",
   "coachAssessmentTsFull": "2026-12-23T08:39:23",
   "coachAssessmentWeightAtGen": 74.7,
   "coachAssessmentAfAtGen": 3,
@@ -10087,29 +10071,9 @@
                 "note": "Svøm teknik — én cue pr. uge (catch → hoved → hofte)",
                 "isKey": false,
                 "optional": false,
-                "start": "07:15",
+                "start": "06:00",
                 "startFixed": false,
                 "completion": "partial"
-              },
-              {
-                "id": "70008c1b",
-                "name": "Styrke B · Functional 4 · 2 runder",
-                "type": "WeightTraining",
-                "disc": "strength",
-                "mins": 25,
-                "libraryId": null,
-                "load": "let",
-                "erg": null,
-                "purpose": null,
-                "zwiftName": null,
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
-                "note": "Recovery: 2 runder.",
-                "isKey": false,
-                "optional": false,
-                "start": "06:30",
-                "startFixed": false
               }
             ],
             "restNote": null,
@@ -10127,9 +10091,30 @@
           {
             "date": "2026-12-25",
             "weekday": "Fre",
-            "entries": [],
-            "restNote": "Juledag — fri.",
-            "restId": "61004b91",
+            "entries": [
+              {
+                "id": "70008c1b",
+                "name": "Styrke B · Functional 4 · 2 runder",
+                "type": "WeightTraining",
+                "disc": "strength",
+                "mins": 25,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": false,
+                "actualMins": null,
+                "actualTss": null,
+                "note": "Recovery: 2 runder.",
+                "isKey": false,
+                "optional": false,
+                "start": "09:15",
+                "startFixed": true
+              }
+            ],
+            "restNote": null,
+            "restId": null,
             "isToday": false
           },
           {
@@ -17639,7 +17624,7 @@
           "week": 16,
           "programId": "tds-2027",
           "start": "2026-12-21",
-          "ctl": 35.5
+          "ctl": 35.8
         }
       ],
       "projection": [
@@ -18940,8 +18925,8 @@
       "templateId": "styrke-fs4-b-2r",
       "name": "Styrke B · Functional 4 · 2 runder",
       "rounds": 2,
-      "date": "2026-12-23",
-      "reasoning": "Planlagt 23/12: Styrke B · Functional 4 · 2 runder",
+      "date": "2026-12-25",
+      "reasoning": "Planlagt 25/12: Styrke B · Functional 4 · 2 runder",
       "recovery": true,
       "exercises": [
         {
@@ -19075,7 +19060,7 @@
     "week": 16,
     "isoWeek": 52,
     "lines": [
-      "Uge 52: TSS 77 af 230 (33 %) · CTL 35,5 (mål 37) · TSB −12,2",
+      "Uge 52: TSS 77 af 230 (33 %) · CTL 35,8 (mål 37) · TSB −12,3",
       "Vægt 7d 74,7 kg · fedt 14d 22,6 % · bagud 0,6 kg mod glidepath (74,1)",
       "HRV 7d 42 (28d 39) · hvilepuls 46 · søvn 7d 8,2 t",
       "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
@@ -19084,7 +19069,7 @@
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-23T08:39:08Z"
+    "generatedAt": "2026-12-23T10:43:41Z"
   },
   "proposals": [],
   "ftp": {
@@ -19197,8 +19182,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-23",
-    "ctl": 35.5,
-    "atl": 47.7
+    "ctl": 35.8,
+    "atl": 48.1
   },
   "vo2": {
     "weeks": [
