@@ -14,6 +14,9 @@ Regler (jf. PROJECT_KICKOFF.md):
 
 Input er plan.json-strukturen (dict). Output er liste af flags:
   {"week": int, "rule": str, "level": "WARN"|"HARD", "msg": str}
+  Regler med et måltal har også "severity" (højere = værre) og evt. "subject"
+  (hvad tallet gælder). edit_apply.gate_check bruger dem til at se, om en
+  ændring forværrer en advarsel, der allerede stod i planen.
 Reset-års-prioritet: konsistens og løbefrekvens vægtes hårdest —
 løbe-regler er HARD (undtagen fortløbende løbedage = WARN fra 27/9-2026), ramp/TSB er HARD ved brud på hårdt loft, WARN ved blødt.
 """
@@ -328,12 +331,14 @@ def edition2_flags(plan, athlete="kennet", today=None):
         # tirsdag + VO2 paa cyklen torsdag gik ubemaerket igennem.
         if b["haard"] > MAX_HARD_PER_WEEK:
             flags.append({"week": w, "rule": "hard_per_week", "level": "WARN",
+                          "severity": b["haard"],
                           "msg": f"{b['haard']} hårde dage i uge {_iso(plan_start, w)} "
                                  f"(Friel: max {MAX_HARD_PER_WEEK}, alle discipliner)"})
         # Regel 3: 5-2 — mindst 3 dage om ugen helt lette eller fri.
         # Kun uger der faktisk er planlagt hele vejen igennem.
         if sum(b.values()) >= 7 and b["let"] < MIN_EASY_DAYS:
             flags.append({"week": w, "rule": "easy_days_min", "level": "WARN",
+                          "severity": -b["let"],
                           "msg": f"Kun {b['let']} lette dage i uge {_iso(plan_start, w)} "
                                  f"(Friel 5-2: mindst {MIN_EASY_DAYS})"})
 
@@ -424,6 +429,7 @@ def structural_flags(plan, athlete="kennet", today=None):
                               "msg": f"Ingen VO2-stimulus i build-uge {_iso(plan_start, w)}"})
             elif vo2_per_week[w] > 1:
                 flags.append({"week": w, "rule": "vo2_excess", "level": "WARN",
+                              "severity": vo2_per_week[w],
                               "msg": f"{vo2_per_week[w]} VO2-pas i uge {_iso(plan_start, w)} (plan: 1)"})
 
     # Regel 4 (Friel 2. udgave, 27/11-2026): R&R efter TO belastningsuger, ikke
@@ -556,12 +562,15 @@ def load_flags(plan, seed_ctl, seed_atl, seed_date,
                 # CTL SKAL falde her — negativ ramp er korrekt, stigning er fejl
                 if ramp > TAPER_RAMP_RISE_WARN:
                     flags.append({"week": w, "rule": "taper_ctl_rising", "level": "WARN",
+                                  "severity": round(ramp, 1),
                                   "msg": f"CTL stiger +{ramp:.1f} i {phase.lower()}-uge {_iso(plan_start, w)} — belastningen skal ned"})
             elif ramp > RAMP_HARD:
                 flags.append({"week": w, "rule": "ctl_ramp", "level": "HARD",
+                              "severity": round(ramp, 1),
                               "msg": f"CTL-ramp +{ramp:.1f} i uge {_iso(plan_start, w)} (hårdt loft {RAMP_HARD:.0f})"})
             elif ramp > RAMP_SOFT:
                 flags.append({"week": w, "rule": "ctl_ramp", "level": "WARN",
+                              "severity": round(ramp, 1),
                               "msg": f"CTL-ramp +{ramp:.1f} i uge {_iso(plan_start, w)} (blødt loft {RAMP_SOFT:.0f})"})
         prev = week_end_ctl[w]
 
@@ -577,9 +586,11 @@ def load_flags(plan, seed_ctl, seed_atl, seed_date,
         name = r.get("name", d_iso)
         if v["tsb"] < RACE_TSB_MIN:
             flags.append({"week": w, "rule": "race_tsb", "level": "WARN",
+                          "severity": -v["tsb"], "subject": f"{d_iso} under",
                           "msg": f"TSB {v['tsb']} på race-dag ({name}) — mål +{RACE_TSB_MIN} til +15"})
         elif v["tsb"] > RACE_TSB_MAX:
             flags.append({"week": w, "rule": "race_tsb", "level": "WARN",
+                          "severity": v["tsb"], "subject": f"{d_iso} over",
                           "msg": f"TSB {v['tsb']} på race-dag ({name}) — over +{RACE_TSB_MAX}, mulig overtaper"})
 
     # T1: rådgivende signal ved lav morgen-readiness i den aktuelle uge.

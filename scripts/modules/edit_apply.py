@@ -371,6 +371,26 @@ def _live_seed(seed: dict) -> dict:
     return seed or {}
 
 
+def _new_or_worse_warns(before_flags: list, new_flags: list) -> list:
+    """WARN-flag der er nye eller værre end i planen før ændringen.
+
+    23/12-2026: gaten sammenlignede kun flagets tekst. Teksten rummer måltallet,
+    så en flytning der sænkede CTL-ramp fra +5,4 til +5,2 lignede en ny advarsel
+    og blev holdt tilbage. Har reglen en "severity", stopper den nu kun, når
+    tallet er blevet værre. HARD-flag er ikke omfattet — de afvises som før."""
+    def _subject(f):
+        return (f["week"], f["rule"], f.get("subject"))
+    worst = {}
+    for f in before_flags:
+        if f.get("severity") is not None:
+            k = _subject(f)
+            worst[k] = max(worst.get(k, f["severity"]), f["severity"])
+    return [f for f in new_flags if f["level"] == "WARN"
+            and not (f.get("severity") is not None
+                     and _subject(f) in worst
+                     and f["severity"] <= worst[_subject(f)])]
+
+
 def gate_check(plan: dict, sim_plan: dict, confirmed_warn: bool = False,
                athlete: str = "kennet") -> dict:
     """
@@ -384,20 +404,20 @@ def gate_check(plan: dict, sim_plan: dict, confirmed_warn: bool = False,
         seed = _live_seed(plan.get("fitnessSeed", {}).get("current", {}))
         kwargs = dict(seed_ctl=seed.get("ctl"), seed_atl=seed.get("atl"),
                       seed_date=seed.get("date"))
-        before = {_key(f) for f in friel.validate(plan, **kwargs)
-                  if not f.get("historic")}
+        before_flags = friel.validate(plan, **kwargs)
         after_flags = friel.validate(sim_plan, **kwargs)
     else:
         # Eva: kun strukturregler (structural_flags for eva-atleten)
-        before = {_key(f) for f in friel.validate(plan, athlete=athlete)
-                  if not f.get("historic")}
+        before_flags = friel.validate(plan, athlete=athlete)
         after_flags = friel.validate(sim_plan, athlete=athlete)
 
+    before_flags = [f for f in before_flags if not f.get("historic")]
+    before = {_key(f) for f in before_flags}
     new_flags = [f for f in after_flags
                  if _key(f) not in before and not f.get("historic")]
 
     hard_new = [f for f in new_flags if f["level"] == "HARD"]
-    warn_new = [f for f in new_flags if f["level"] == "WARN"]
+    warn_new = _new_or_worse_warns(before_flags, new_flags)
 
     if hard_new:
         return {"status": "reject", "flags": hard_new,

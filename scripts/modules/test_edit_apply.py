@@ -242,6 +242,41 @@ def test_reject_when_adding_hard_flag():
     assert "gate" in result
 
 
+def _gate_med_flag(monkeypatch, foer, efter):
+    """Kør gate_check med givne flag før/efter — uafhængigt af plan.json."""
+    from modules import friel
+    svar = iter([foer, efter])
+    monkeypatch.setattr(friel, "validate", lambda *a, **k: next(svar))
+    return edit_apply.gate_check({}, {}, athlete="kennet")
+
+
+def _ramp(tal, level="WARN", week=18):
+    return {"week": week, "rule": "ctl_ramp", "level": level, "severity": tal,
+            "msg": f"CTL-ramp +{tal}", "historic": False}
+
+
+@pytest.mark.parametrize("foer,efter,status", [
+    ([_ramp(5.4)], [_ramp(5.2)], "ok"),            # bedre: 23/12-2026-fejlen
+    ([_ramp(5.4)], [_ramp(5.6)], "warn"),          # værre
+    ([], [_ramp(5.2)], "warn"),                    # ny
+    ([_ramp(5.4, week=17)], [_ramp(5.2)], "warn"), # samme regel, anden uge
+    ([_ramp(8.6, "HARD")], [_ramp(7.0)], "ok"),    # fra hårdt til blødt brud
+    ([_ramp(7.0)], [_ramp(8.6, "HARD")], "reject"),
+    ([_ramp(8.9, "HARD")], [_ramp(8.6, "HARD")], "reject"),  # HARD uændret streng
+])
+def test_gate_stopper_kun_nye_eller_vaerre_advarsler(monkeypatch, foer, efter, status):
+    assert _gate_med_flag(monkeypatch, foer, efter)["status"] == status
+
+
+def test_gate_race_tsb_skelner_mellem_loeb(monkeypatch):
+    """En gammel advarsel på ét løb må ikke skjule en ny på et andet i samme uge."""
+    def tsb(dato, tal):
+        return {"week": 5, "rule": "race_tsb", "level": "WARN", "severity": -tal,
+                "subject": f"{dato} under", "msg": f"TSB {tal} {dato}", "historic": False}
+    a, b = tsb("2030-01-01", 1.0), tsb("2030-01-05", 2.0)
+    assert _gate_med_flag(monkeypatch, [a], [a, b])["status"] == "warn"
+
+
 def test_ok_action_returns_new_plan_raw():
     plan = _plan_copy()
     _, e = _future_run_entry(plan)

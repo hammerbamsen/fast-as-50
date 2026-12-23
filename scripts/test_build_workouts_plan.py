@@ -56,11 +56,15 @@ def test_hviledag_og_pas_uaendret(monkeypatch):
     assert out[1][1]["name"] == "Løb Z2 45 min (valgfri)"
 
 
-def test_rigtig_plan_har_de_ryddede_dage():
-    """Mod den faktiske plan.json: ryddede dage skal være med i listen, så
-    byg-scriptet rydder dem i Intervals. Blok 11 (11/9-2026): planen løber til
-    3/1-2027; juleaftensdag har kun styrke og 1. juledag (fre 25/12) er ryddet."""
-    out = {dt: wo for dt, wo, _ in bw.make_plan()}
-    d = date(2026, 12, 25)
-    assert d in out and out[d] is None, "25/12 mangler i make_plan()"
-    assert date(2027, 1, 3) in out, "planen skal løbe til søn 3/1-2027"
+def test_rigtig_plan_har_alle_dage_med():
+    """Mod den faktiske plan.json: hver dag skal være med i listen, og dage uden
+    pas skal give None, så byg-scriptet rydder dem i Intervals. Dagene vælges
+    dynamisk — planens indhold ændres via forslag og må ikke låses her."""
+    dage = bw.load_plan_json()["athletes"]["kennet"]["days"]
+    out = {}
+    for dt, wo, _ in bw.make_plan():
+        out.setdefault(dt.isoformat(), []).append(wo)
+    assert {d["date"] for d in dage} <= set(out)
+    for d in dage:
+        if not any(e.get("workout") for e in d.get("entries") or []):
+            assert out[d["date"]] and all(w is None for w in out[d["date"]]), d["date"]
