@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # apply_edit.py starter update-kpi.yml efter en planændring
 
 concurrency:
   group: plan-inbox

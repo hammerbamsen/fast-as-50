@@ -123,3 +123,56 @@ def test_aegte_kodefejl_faelder_stadig_koerslen(monkeypatch):
     with pytest.raises(KeyError):
         mod.main()
     assert written == {}
+
+
+# -- Dashboard-opdatering efter planændring (23/12-2026) --
+
+def _koer_med_resultat(monkeypatch, status, action="strength_log"):
+    """Kør main() med et givet gate-resultat. Returnerer rækkefølgen af skridt."""
+    mod = _load_module()
+    skridt = []
+    gate = {"status": status, "flags": [], "msg": "test"}
+    monkeypatch.setattr(mod, "gh_get", lambda path, ref=None: ("sha123", "{}"))
+    monkeypatch.setattr(mod, "gh_put", lambda *a, **k: "c0ffee1234")
+    monkeypatch.setattr(mod, "write_result", lambda rid, p: skridt.append("result"))
+    monkeypatch.setattr(mod, "start_dashboard_update", lambda: skridt.append("dashboard"))
+    monkeypatch.setattr(mod.edit_apply, "apply_edit", lambda *a, **k: {
+        "status": status, "gate": gate, "dates_changed": [], "athlete": "kennet",
+        "request_ts": "2030-01-01T00:00:00+00:00", "new_plan_raw": "{}"})
+    monkeypatch.setenv("GH_EVENT_PAYLOAD", json.dumps({"client_payload": {
+        "requestId": "r1", "action": action, "entryId": "log:2030-01-01"}}))
+    mod.main()
+    return skridt
+
+
+def test_gemt_aendring_starter_dashboard_efter_resultatet(monkeypatch):
+    assert _koer_med_resultat(monkeypatch, "ok") == ["result", "dashboard"]
+
+
+@pytest.mark.parametrize("status", ["warn", "reject"])
+def test_ikke_gemt_aendring_starter_ikke_dashboard(monkeypatch, status):
+    assert _koer_med_resultat(monkeypatch, status) == ["result"]
+
+
+def test_dashboard_start_kalder_update_kpi_og_taaler_fejl(monkeypatch):
+    mod = _load_module()
+    kald = []
+
+    class _Svar:
+        def raise_for_status(self):
+            pass
+    monkeypatch.setattr(mod.requests, "post", lambda url, **k: (kald.append((url, k["json"])), _Svar())[1])
+    assert mod.start_dashboard_update() is True
+    assert kald[0][0].endswith("/actions/workflows/update-kpi.yml/dispatches")
+    assert kald[0][1] == {"ref": "main"}
+
+    def _fejl(*a, **k):
+        raise mod.requests.ConnectionError("nede")
+    monkeypatch.setattr(mod.requests, "post", _fejl)
+    assert mod.start_dashboard_update() is False
+
+
+def test_workflows_med_apply_edit_maa_starte_dashboardet():
+    """Uden `actions: write` giver dispatch 403, og dashboardet halter igen."""
+    for navn in ("plan-edit.yml", "plan-inbox.yml"):
+        assert "actions: write" in (ROOT / ".github" / "workflows" / navn).read_text(encoding="utf-8")
