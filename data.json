@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-24 02:43",
+    "updated": "2026-12-24 08:21",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -22,57 +22,57 @@
   },
   "kpis": {
     "weight": {
-      "value": "74,8",
+      "value": "74,7",
       "unit": "kg",
       "sub": "forventet 74,1 · bagud 0,7",
       "color": "#E67E22"
     },
     "fat": {
-      "value": "22,6",
+      "value": "22,7",
       "unit": "%",
       "sub": "14d-snit · forventet 22,3",
       "color": "#27AE60"
     },
     "ctl": {
-      "value": "35,0",
+      "value": "35,5",
       "unit": "",
       "sub": "Uge 52-mål 37 · RECOVERY",
-      "color": "#E67E22"
+      "color": "#27AE60"
     },
     "tsb": {
-      "value": "-6,7",
+      "value": "-9,3",
       "unit": "",
       "sub": "Form · CTL−ATL, frisk >0",
       "color": "#27AE60"
     },
     "sleep": {
-      "value": "8,2",
+      "value": "7,8",
       "unit": "t",
       "sub": "Snit 7d 8,2t · mål 7t",
       "color": "#27AE60"
     },
     "runKm": {
-      "value": "0,0",
+      "value": "7,0",
       "unit": "km",
       "sub": "Løb denne uge",
       "color": "#7A6A58"
     },
     "hrv": {
-      "value": "41,3",
+      "value": "41,7",
       "unit": "ms",
       "sub": "Snit 7d",
       "color": "#7A6A58"
     },
     "rhr": {
-      "value": "46",
+      "value": "45",
       "unit": "slag",
       "sub": "Hvilepuls · snit 7d",
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "77",
+      "value": "113",
       "unit": "TSS",
-      "sub": "77 af 230 planlagt TSS",
+      "sub": "113 af 230 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
@@ -117,17 +117,17 @@
     "target": 6,
     "streak": 3
   },
-  "coachSpeech": "string {HL} Ingen planlagte pas i dag — det er rigtigt. Ugen har 3 gennemførte pas: styrke, VO2 på cykel og svøm. TSS er 77 af 230 planlagt, men uge 52 er en RECOVERY-uge med vilje — lavt TSS er ikke et efterslæb.",
-  "coachHighlight": "Hold dig alkoholfri i dag og resten af ugen — det er jul, men cuttet er 0,9 kg bagud.",
+  "coachSpeech": "Uge 52, RECOVERY-uge med vilje — jul, lavt volumen, og dagens løb er i hus. {HL} Gentofte Løb er i hus: 44 min, 36 TSS. Ugen har ingen missede pas og alle tre planlagte pas er gennemført. CTL ligger på 35,5 mod mål på 37,0 — det er fint i en RECOVERY-uge, som er planlagt lav med vilje.",
+  "coachHighlight": "Hold dig alkoholfri i dag og resten af ugen — det er den ene ting der rykker mest på cuttet lige nu.",
   "weekFocus": "AF resten af ugen, søvn og protein ved hvert måltid",
   "today": [
     {
-      "discipline": "rest",
-      "title": "Hviledag",
+      "discipline": "run",
+      "title": "Gentofte Løb",
       "duration": "",
       "zone": "–",
-      "desc": "Ingen planlagt træning i dag.",
-      "completed": false
+      "desc": "",
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -189,6 +189,17 @@
       "actual_distance_m": 1500.0
     },
     {
+      "day": "Tor",
+      "disc": "run",
+      "label": "Gentofte Løb",
+      "done": true,
+      "extra": true,
+      "actual_tss": 36,
+      "actual_mins": 44,
+      "actual_distance_m": 6952.06,
+      "today": true
+    },
+    {
       "day": "Fre",
       "disc": "strength",
       "label": "Styrke B · Functional 4 · 2 runder",
@@ -241,7 +252,7 @@
     31.0,
     32.3,
     36.4,
-    35.0
+    35.5
   ],
   "weightHistory": [
     {
@@ -573,7 +584,11 @@
       "v": 74.7,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-24",
+      "v": 74.3,
+      "real": true
+    }
   ],
   "hrvHistory": [
     {
@@ -1021,7 +1036,11 @@
       "v": 49.0,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-24",
+      "v": 44.0,
+      "real": true
+    }
   ],
   "sleepHistory": [
     {
@@ -1469,7 +1488,11 @@
       "v": 8.2,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-24",
+      "v": 7.8,
+      "real": true
+    }
   ],
   "tsbHistory": [
     {
@@ -1914,12 +1937,12 @@
     },
     {
       "date": "2026-12-23",
-      "v": -12.3,
+      "v": -10.7,
       "real": true
     },
     {
       "date": "2026-12-24",
-      "v": -6.7,
+      "v": -9.3,
       "real": true
     }
   ],
@@ -2379,6 +2402,17 @@
           "actual_name": "Svøm i pool",
           "actual_mins": 31,
           "actual_distance_m": 1500.0
+        },
+        {
+          "day": "Tor",
+          "disc": "run",
+          "label": "Gentofte Løb",
+          "done": true,
+          "extra": true,
+          "actual_tss": 36,
+          "actual_mins": 44,
+          "actual_distance_m": 6952.06,
+          "today": true
         },
         {
           "day": "Fre",
@@ -3016,12 +3050,13 @@
     }
   ],
   "train_mins": {
+    "run": 44.0,
     "swim": 31.0,
     "bike": 53.0,
     "walk": 53.0,
     "strength": 36.0,
     "planned": 343.0,
-    "actual_total": 173.0
+    "actual_total": 217.0
   },
   "fatHistory": [
     {
@@ -3353,10 +3388,14 @@
       "v": 23.5,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-24",
+      "v": 23.3,
+      "real": true
+    }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 109 af 357 · Torsdag · Uge 52</strong></p><p class=\"coach-sec coach-big\">string</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Ingen planlagte pas i dag — det er rigtigt. Ugen har 3 gennemførte pas: styrke, VO2 på cykel og svøm. TSS er 77 af 230 planlagt, men uge 52 er en RECOVERY-uge med vilje — lavt TSS er ikke et efterslæb. CTL er 35,0 mod mål på 37,0.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit på 74,8 kg er 0,9 kg over planlagt 74,1 kg — cuttet er bagud. Fedtprocenten på 7-dages snit er 22,6 mod forventet 22,3. Protein 5 ud af 7 dage er godt, men AF resten af ugen er vigtigere end alt andet for at komme tættere på planen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 AF-dage af 6 i mål — og de seneste 3 dage i træk med alkohol er en klynge der rammer HRV hårdere end spredte dage. Søvn er god: 8,2 timer i snit.</p>",
-  "coachAssessmentTs": "02:43",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 109 af 357 · Torsdag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-uge med vilje — jul, lavt volumen, og dagens løb er i hus.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Gentofte Løb er i hus: 44 min, 36 TSS. Ugen har ingen missede pas og alle tre planlagte pas er gennemført. CTL ligger på 35,5 mod mål på 37,0 — det er fint i en RECOVERY-uge, som er planlagt lav med vilje.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit på 74,7 kg er 0,8 kg over planlagt 74,1 kg — du er bagud i cuttet. Fedt-snittet er stabil (ændring på 0,4 procentpoint er under tærsklen).</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>3 drikkedage på 7 dage — og 3 i træk — er det der hæmmer fremgangen i cuttet mest. Protein er registreret 5 af 7 dage, søvn snitter 8,2 timer, energi 4,0 — begge solide.</p>",
+  "coachAssessmentTs": "08:21",
   "commute_pairing_warnings": [],
   "warnings": [
     {
@@ -3374,7 +3413,7 @@
       "source": "rule"
     }
   ],
-  "tsb": -6.7,
+  "tsb": -9.3,
   "swimHistory": [
     {
       "week": 1,
@@ -3473,9 +3512,9 @@
       "cumulative": 8500.0
     }
   ],
-  "coachAssessmentLastActId": "i226691411",
+  "coachAssessmentLastActId": "i227135947",
   "weekFocusWeek": 16,
-  "coachAssessmentPlanAtGen": "",
+  "coachAssessmentPlanAtGen": "Gentofte Løb",
   "weightGoal": 69.5,
   "bodyFatGoal": 19,
   "weightMovingAvg7": [
@@ -3568,7 +3607,7 @@
     74.63,
     74.71,
     74.73,
-    74.8
+    74.73
   ],
   "fatMovingAvg7": [
     null,
@@ -3660,7 +3699,7 @@
     22.66,
     22.64,
     22.69,
-    22.62
+    22.71
   ],
   "ctlPlan": [
     47,
@@ -3727,12 +3766,12 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-24T01:44:19.179033",
-  "coachAssessmentTsFull": "2026-12-24T01:44:19",
-  "coachAssessmentWeightAtGen": 74.7,
+  "credentialsCheckedTs": "2026-12-24T07:21:27.138926",
+  "coachAssessmentTsFull": "2026-12-24T07:21:27",
+  "coachAssessmentWeightAtGen": 74.3,
   "coachAssessmentAfAtGen": 3,
   "event_structure_warnings": [],
-  "coachAssessmentFatAtGen": 23.5,
+  "coachAssessmentFatAtGen": 23.3,
   "zones": {
     "runThreshold": "4:16/km",
     "bikeFtpW": 257,
@@ -3830,7 +3869,7 @@
     "13": 300,
     "14": 336,
     "15": 438,
-    "16": 77
+    "16": 113
   },
   "racesUpcoming": [
     {
@@ -3952,6 +3991,15 @@
         "hr": 140,
         "name": "Løb Z2 45 min",
         "id": "i223405813"
+      },
+      {
+        "date": "2026-12-24",
+        "v": 1.128,
+        "real": true,
+        "mins": 44,
+        "hr": 141,
+        "name": "Gentofte Løb",
+        "id": "i227135947"
       }
     ],
     "bike": [
@@ -4157,13 +4205,13 @@
   },
   "efTrend": {
     "run": {
-      "current": null,
+      "current": 1.263,
       "previous": null,
       "pct": null,
-      "n": 2,
+      "n": 3,
       "n_prev": 0,
       "window": 42,
-      "thin": true
+      "thin": false
     },
     "bike": {
       "current": 1.348,
@@ -4623,7 +4671,7 @@
     },
     {
       "date": "2026-12-24",
-      "v": 50,
+      "v": 44,
       "real": true
     }
   ],
@@ -5401,7 +5449,7 @@
         "mesoWeek": "R",
         "ctlTarget": 37,
         "tssTarget": 230,
-        "tssActual": 77,
+        "tssActual": 113,
         "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, VO2 10×1 tir. Lav uge med vilje.",
         "note": "Jul. Planlagt lav — ikke en fiasko.",
         "quota": {
@@ -5594,7 +5642,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +6.0 i uge 4 (blødt loft 5)",
+            "text": "CTL-ramp +6.1 i uge 4 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -10069,7 +10117,26 @@
           {
             "date": "2026-12-24",
             "weekday": "Tor",
-            "entries": [],
+            "entries": [
+              {
+                "id": null,
+                "name": "Gentofte Løb",
+                "type": null,
+                "disc": "run",
+                "mins": 44,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": true,
+                "actualMins": 44,
+                "actualTss": 36,
+                "note": null,
+                "isKey": false,
+                "extra": true
+              }
+            ],
             "restNote": "Juleaften — fri.",
             "restId": "77b2e8b7",
             "isToday": true
@@ -17610,21 +17677,17 @@
           "week": 16,
           "programId": "tds-2027",
           "start": "2026-12-21",
-          "ctl": 35.0
+          "ctl": 35.5
         }
       ],
       "projection": [
         {
-          "d": "2026-12-24",
-          "ctl": 34.9
-        },
-        {
           "d": "2026-12-25",
-          "ctl": 35.0
+          "ctl": 35.1
         },
         {
           "d": "2026-12-26",
-          "ctl": 35.1
+          "ctl": 35.2
         },
         {
           "d": "2026-12-27",
@@ -17632,15 +17695,15 @@
         },
         {
           "d": "2026-12-28",
-          "ctl": 35.6
+          "ctl": 35.7
         },
         {
           "d": "2026-12-29",
-          "ctl": 36.0
+          "ctl": 36.1
         },
         {
           "d": "2026-12-30",
-          "ctl": 36.4
+          "ctl": 36.5
         },
         {
           "d": "2026-12-31",
@@ -17664,7 +17727,7 @@
         },
         {
           "d": "2027-01-05",
-          "ctl": 38.9
+          "ctl": 39.0
         },
         {
           "d": "2027-01-06",
@@ -17676,11 +17739,11 @@
         },
         {
           "d": "2027-01-08",
-          "ctl": 40.0
+          "ctl": 40.1
         },
         {
           "d": "2027-01-09",
-          "ctl": 41.0
+          "ctl": 41.1
         },
         {
           "d": "2027-01-10",
@@ -17688,15 +17751,15 @@
         },
         {
           "d": "2027-01-11",
-          "ctl": 42.7
+          "ctl": 42.8
         },
         {
           "d": "2027-01-12",
-          "ctl": 43.4
+          "ctl": 43.5
         },
         {
           "d": "2027-01-13",
-          "ctl": 44.1
+          "ctl": 44.2
         },
         {
           "d": "2027-01-14",
@@ -17736,7 +17799,7 @@
         },
         {
           "d": "2027-01-23",
-          "ctl": 48.6
+          "ctl": 48.7
         },
         {
           "d": "2027-01-24",
@@ -17768,7 +17831,7 @@
         },
         {
           "d": "2027-01-31",
-          "ctl": 53.5
+          "ctl": 53.6
         },
         {
           "d": "2027-02-01",
@@ -17780,7 +17843,7 @@
         },
         {
           "d": "2027-02-03",
-          "ctl": 51.7
+          "ctl": 51.8
         },
         {
           "d": "2027-02-04",
@@ -17796,7 +17859,7 @@
         },
         {
           "d": "2027-02-07",
-          "ctl": 48.9
+          "ctl": 49.0
         },
         {
           "d": "2027-02-08",
@@ -17824,7 +17887,7 @@
         },
         {
           "d": "2027-02-14",
-          "ctl": 49.0
+          "ctl": 49.1
         }
       ],
       "targets": [
@@ -18412,44 +18475,43 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-24T01:44:19Z",
-    "inputsHash": "11cb49837616b570a62e2ae1f085de3c07270835",
+    "generatedAt": "2026-12-24T07:21:27Z",
+    "inputsHash": "ac6db38107c7adbcfff7762a002e70e33d34d177",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Hold dig alkoholfri i dag og resten af ugen — det er jul, men cuttet er 0,9 kg bagud.",
-      "why": "3 drikkedage i træk har ramt HRV og cuttet; AF resten af ugen er den ene ting der rykker mest nu."
+      "action": "Hold dig alkoholfri i dag og resten af ugen — det er den ene ting der rykker mest på cuttet lige nu.",
+      "why": "3 drikkedage i træk har bremset vægttabet; du er 0,8 kg bagud på planen, og AF-stregen skal brydes nu."
     },
     "training": {
-      "text": "Ingen planlagte pas i dag — det er rigtigt. Ugen har 3 gennemførte pas: styrke, VO2 på cykel og svøm. TSS er 77 af 230 planlagt, men uge 52 er en RECOVERY-uge med vilje — lavt TSS er ikke et efterslæb. CTL er 35,0 mod mål på 37,0.",
+      "text": "Gentofte Løb er i hus: 44 min, 36 TSS. Ugen har ingen missede pas og alle tre planlagte pas er gennemført. CTL ligger på 35,5 mod mål på 37,0 — det er fint i en RECOVERY-uge, som er planlagt lav med vilje.",
       "refs": [
-        77.0,
-        230.0,
-        35.0,
+        44.0,
+        36.0,
+        35.5,
         37.0
       ]
     },
     "body": {
-      "text": "7-dages snit på 74,8 kg er 0,9 kg over planlagt 74,1 kg — cuttet er bagud. Fedtprocenten på 7-dages snit er 22,6 mod forventet 22,3. Protein 5 ud af 7 dage er godt, men AF resten af ugen er vigtigere end alt andet for at komme tættere på planen.",
+      "text": "7-dages snit på 74,7 kg er 0,8 kg over planlagt 74,1 kg — du er bagud i cuttet. Fedt-snittet er stabil (ændring på 0,4 procentpoint er under tærsklen).",
       "refs": [
-        74.8,
+        74.7,
         74.1,
-        0.9,
-        22.6,
-        22.3,
-        5.0
+        0.8,
+        0.4
       ]
     },
     "habits": {
-      "text": "3 AF-dage af 6 i mål — og de seneste 3 dage i træk med alkohol er en klynge der rammer HRV hårdere end spredte dage. Søvn er god: 8,2 timer i snit.",
+      "text": "3 drikkedage på 7 dage — og 3 i træk — er det der hæmmer fremgangen i cuttet mest. Protein er registreret 5 af 7 dage, søvn snitter 8,2 timer, energi 4,0 — begge solide.",
       "refs": [
         3.0,
-        6.0,
         3.0,
-        8.2
+        5.0,
+        8.2,
+        4.0
       ]
     },
-    "bigPicture": "string",
+    "bigPicture": "Uge 52, RECOVERY-uge med vilje — jul, lavt volumen, og dagens løb er i hus.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
@@ -18607,14 +18669,14 @@
       "targetKg": 72.5,
       "expectedKg": 74.1,
       "corridorKg": 0.5,
-      "avg7": 74.8,
-      "avg7Date": "2026-12-23",
+      "avg7": 74.7,
+      "avg7Date": "2026-12-24",
       "delta": 0.7,
       "status": "bagud",
       "confirmed": false,
       "note": "over korridoren — bekræftes tidligst mandag 28/12",
       "ratePerWeek": -0.35,
-      "actualRate4w": 0.45,
+      "actualRate4w": 0.43,
       "series": [
         {
           "date": "2026-12-14",
@@ -18657,7 +18719,7 @@
       ]
     },
     "fat": {
-      "avg14": 22.6,
+      "avg14": 22.7,
       "avg14Change28d": 0.2,
       "expected": 22.3,
       "target": 21.5,
@@ -18666,8 +18728,8 @@
       "note": "±0,5 pp er måleusikkerhed"
     },
     "ffm": {
-      "now": 57.8,
-      "change28d": 1.3,
+      "now": 57.7,
+      "change28d": 1.2,
       "target": 56.9,
       "status": "ok",
       "baseline": 57.5,
@@ -18691,13 +18753,13 @@
       "signals": {
         "rate": {
           "level": null,
-          "value": 1.02,
-          "text": "1,02 kg/uge (2 uger)"
+          "value": 0.98,
+          "text": "0,98 kg/uge (2 uger)"
         },
         "ffm": {
           "level": null,
-          "value": 1.3,
-          "text": "+1,3 kg på 4 uger"
+          "value": 1.2,
+          "text": "+1,2 kg på 4 uger"
         },
         "strength": {
           "level": null,
@@ -18710,15 +18772,15 @@
         "recovery": {
           "level": null,
           "value": {
-            "rhr": -2.1,
-            "hrvPct": 14.9
+            "rhr": -2.5,
+            "hrvPct": 15.4
           },
           "text": "hvilepuls −2 · HRV +15 % (14 dage)"
         },
         "plateau": {
           "level": null,
-          "value": 2.0,
-          "text": "+2,0 kg over 3 uger"
+          "value": 1.9,
+          "text": "+1,9 kg over 3 uger"
         },
         "alcohol": {
           "level": "warn",
@@ -19043,29 +19105,29 @@
     }
   },
   "weekTss": {
-    "actual": 77,
+    "actual": 113,
     "planned": 230
   },
   "martinMail": {
     "week": 16,
     "isoWeek": 52,
     "lines": [
-      "Uge 52: TSS 77 af 230 (33 %) · CTL 35,0 (mål 37) · TSB −6,7",
-      "Vægt 7d 74,8 kg · fedt 14d 22,6 % · bagud 0,7 kg mod glidepath (74,1)",
-      "HRV 7d 41 (28d 39) · hvilepuls 46 · søvn 7d 8,2 t",
+      "Uge 52: TSS 113 af 230 (49 %) · CTL 35,5 (mål 37) · TSB −9,3",
+      "Vægt 7d 74,7 kg · fedt 14d 22,7 % · bagud 0,7 kg mod glidepath (74,1)",
+      "HRV 7d 42 (28d 39) · hvilepuls 45 · søvn 7d 8,2 t",
       "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
       "Styrke 2/2 · check-in —",
       "Cut-tjek: warn — 3 drikkedage på 7 dage · 3 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-24T01:44:01Z"
+    "generatedAt": "2026-12-24T07:21:10Z"
   },
   "proposals": [],
   "ftp": {
     "ftpW": 257,
     "wkg": 3.44,
-    "weightAvg7": 74.8,
+    "weightAvg7": 74.7,
     "phase": "Preparation",
     "phaseTarget": 258,
     "phaseWkgTarget": 3.6,
@@ -19172,8 +19234,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-24",
-    "ctl": 35.0,
-    "atl": 41.7
+    "ctl": 35.5,
+    "atl": 44.8
   },
   "vo2": {
     "weeks": [
