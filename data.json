@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-26 02:30",
+    "updated": "2026-12-26 07:23",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -24,11 +24,11 @@
     "weight": {
       "value": "74,9",
       "unit": "kg",
-      "sub": "forventet 74,0 · bagud 1,0",
+      "sub": "forventet 74,0 · bagud 0,9",
       "color": "#E67E22"
     },
     "fat": {
-      "value": "22,7",
+      "value": "22,8",
       "unit": "%",
       "sub": "14d-snit · forventet 22,3",
       "color": "#27AE60"
@@ -46,9 +46,9 @@
       "color": "#27AE60"
     },
     "sleep": {
-      "value": "8,3",
+      "value": "8,9",
       "unit": "t",
-      "sub": "Snit 7d 8,1t · mål 7t",
+      "sub": "Snit 7d 8,2t · mål 7t",
       "color": "#27AE60"
     },
     "runKm": {
@@ -58,7 +58,7 @@
       "color": "#7A6A58"
     },
     "hrv": {
-      "value": "43,7",
+      "value": "42,6",
       "unit": "ms",
       "sub": "Snit 7d",
       "color": "#7A6A58"
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "string {HL} RECOVERY-uge med vilje — 53 % af ugens TSS-mål er i hus. Readiness er LOW: HRV 32,0 ms mod 7-dages snit 43,7 ms. Hårde pas er brugt op for ugen, og 72-timers spacing til næste hårde pas er overholdt.",
-  "coachHighlight": "Drop eller kortskær løbet i dag — gå i stedet en rolig tur. Styrken kan du tage, men hold det til 2 runder som planlagt.",
+  "coachSpeech": "Uge 52, RECOVERY-uge — jul med vilje lav. Readiness er LOW i dag; hold begge pas korte og lette. {HL} 4 planlagte pas gennemført denne uge, ingen misset. I dag venter Løb Z2 40 min og Styrke A 2 runder — begge lette. CTL er 34,9 mod mål på 37,0, men i en RECOVERY-uge er det korrekt og ikke et efterslæb.",
+  "coachHighlight": "Gennemfør Løb Z2 40 min og Styrke A 2 runder — men lad pulsen styre løbet, ikke farten. Trinvis op fra 9,0 km/t; træk i håndbremsen hvis pul",
   "weekFocus": "AF resten af ugen, søvn og protein ved hvert måltid",
   "today": [
     {
@@ -613,7 +613,11 @@
       "v": 75.5,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-26",
+      "v": 74.6,
+      "real": true
+    }
   ],
   "hrvHistory": [
     {
@@ -1061,7 +1065,11 @@
       "v": 32.0,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-26",
+      "v": 36.0,
+      "real": true
+    }
   ],
   "sleepHistory": [
     {
@@ -1509,7 +1517,11 @@
       "v": 8.3,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-26",
+      "v": 8.9,
+      "real": true
+    }
   ],
   "tsbHistory": [
     {
@@ -3427,31 +3439,36 @@
       "v": 23.1,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-26",
+      "v": 22.9,
+      "real": true
+    }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 111 af 357 · Lørdag · Uge 52</strong></p><p class=\"coach-sec coach-big\">string</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>RECOVERY-uge med vilje — 53 % af ugens TSS-mål er i hus. Readiness er LOW: HRV 32,0 ms mod 7-dages snit 43,7 ms. Hårde pas er brugt op for ugen, og 72-timers spacing til næste hårde pas er overholdt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 1,1 kg over cutplanen (74,9 kg mod forventet 74,0 kg) — cut er bagud. 7-dages fedtsnit er steget 0,9 procentpoint den seneste måned: retningen er opad. Hold protein ved hvert måltid og undgå alkohol i aftenen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>Én dag med 3+ genstande i denne uge — det koster søvn og muskelproteinsyntese; den næste aften er et bevidst valg. Proteinregistrering 5 af 7 dage er tæt på mål — hold det.</p>",
-  "coachAssessmentTs": "02:30",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 111 af 357 · Lørdag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52, RECOVERY-uge — jul med vilje lav. Readiness er LOW i dag; hold begge pas korte og lette.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>4 planlagte pas gennemført denne uge, ingen misset. I dag venter Løb Z2 40 min og Styrke A 2 runder — begge lette. CTL er 34,9 mod mål på 37,0, men i en RECOVERY-uge er det korrekt og ikke et efterslæb.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt er steget 2,1 kg den seneste måned — cut-status er 'bagud', 1,1 kg over plan. Retningen er klar og kræver fortsat opmærksomhed på protein ved hvert måltid.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese; hold alkohol som bevidst valg. Protein registreret 5 ud af 7 dage — de sidste to dage mangler.</p>",
+  "coachAssessmentTs": "07:23",
   "commute_pairing_warnings": [],
   "warnings": [
     {
+      "type": "hrv",
+      "level": "warn",
+      "message": "HRV 36,0 ms — 15% under 7d-snit (42,6 ms). Kroppen er presset.",
+      "action": null,
+      "source": "rule"
+    },
+    {
       "type": "readiness",
-      "level": "critical",
-      "message": "HRV 32,0 ms — 27 % under 7-dages snit på 43,7 ms. Kroppen er presset. Drop eller kortskær løbet i dag.",
-      "action": {
-        "label": "Aflys løb i dag",
-        "edit": {
-          "action": "cancel",
-          "entryId": "8ad957a3"
-        }
-      },
+      "level": "warn",
+      "message": "Readiness LOW: HRV 36,0 ms er 15 % under 7-dages snit på 42,6 ms. Hold dagens to pas lette og korte — lad pulsen styre, ikke planen.",
+      "action": null,
       "source": "ai"
     },
     {
-      "type": "hrv",
+      "type": "cut",
       "level": "warn",
-      "message": "HRV 32,0 ms — 27% under 7d-snit (43,7 ms). Kroppen er presset.",
+      "message": "Cut er 1,1 kg bagud efter uge 2 af planen. Protein ved hvert måltid og alkohol som bevidst valg er de eneste håndtag.",
       "action": null,
-      "source": "rule"
+      "source": "ai"
     }
   ],
   "tsb": -8.2,
@@ -3648,7 +3665,7 @@
     74.73,
     74.73,
     74.9,
-    74.93
+    74.89
   ],
   "fatMovingAvg7": [
     null,
@@ -3740,7 +3757,7 @@
     22.69,
     22.71,
     22.81,
-    22.85
+    22.86
   ],
   "ctlPlan": [
     47,
@@ -3807,12 +3824,12 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-26T01:31:18.407590",
-  "coachAssessmentTsFull": "2026-12-26T01:31:18",
-  "coachAssessmentWeightAtGen": 75.5,
+  "credentialsCheckedTs": "2026-12-26T06:24:09.115213",
+  "coachAssessmentTsFull": "2026-12-26T06:24:09",
+  "coachAssessmentWeightAtGen": 74.6,
   "coachAssessmentAfAtGen": 3,
   "event_structure_warnings": [],
-  "coachAssessmentFatAtGen": 23.1,
+  "coachAssessmentFatAtGen": 22.9,
   "zones": {
     "runThreshold": "4:16/km",
     "bikeFtpW": 257,
@@ -4710,7 +4727,11 @@
       "v": 46,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-26",
+      "v": 47,
+      "real": true
+    }
   ],
   "blockType": "RECOVERY",
   "blockTypes": {
@@ -4958,7 +4979,7 @@
     },
     {
       "date": "2026-12-25",
-      "alkohol": null,
+      "alkohol": 1,
       "protein": null,
       "energi": null,
       "sult": null
@@ -4988,7 +5009,8 @@
     "2026-12-18": "faa",
     "2026-12-19": "faa",
     "2026-12-20": "faa",
-    "2026-12-24": "mange"
+    "2026-12-24": "mange",
+    "2026-12-25": "faa"
   },
   "planTab": {
     "today": "2026-12-26",
@@ -17745,10 +17767,6 @@
       ],
       "projection": [
         {
-          "d": "2026-12-26",
-          "ctl": 34.9
-        },
-        {
           "d": "2026-12-27",
           "ctl": 35.0
         },
@@ -17762,7 +17780,7 @@
         },
         {
           "d": "2026-12-30",
-          "ctl": 36.2
+          "ctl": 36.3
         },
         {
           "d": "2026-12-31",
@@ -18534,64 +18552,62 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-26T01:31:18Z",
-    "inputsHash": "0d0b46b2a331a58b0f3cbf4763987e63c2451ef5",
+    "generatedAt": "2026-12-26T06:24:09Z",
+    "inputsHash": "8e27e2b4ff17900e6f280b37af8aef148249f1ac",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Drop eller kortskær løbet i dag — gå i stedet en rolig tur. Styrken kan du tage, men hold det til 2 runder som planlagt.",
-      "why": "HRV er 32,0 ms — 27 % under 7-dages snit. Det er et klart stop-signal; mere belastning nu forsinker recovery til søndagens lange Z2."
+      "action": "Gennemfør Løb Z2 40 min og Styrke A 2 runder — men lad pulsen styre løbet, ikke farten. Trinvis op fra 9,0 km/t; træk i håndbremsen hvis pul",
+      "why": "HRV er 36,0 ms — 15 % under 7-dages snit. Kroppen er presset; kvalitet i dag er at holde sig inden for grænsen."
     },
     "training": {
-      "text": "RECOVERY-uge med vilje — 53 % af ugens TSS-mål er i hus. Readiness er LOW: HRV 32,0 ms mod 7-dages snit 43,7 ms. Hårde pas er brugt op for ugen, og 72-timers spacing til næste hårde pas er overholdt.",
+      "text": "4 planlagte pas gennemført denne uge, ingen misset. I dag venter Løb Z2 40 min og Styrke A 2 runder — begge lette. CTL er 34,9 mod mål på 37,0, men i en RECOVERY-uge er det korrekt og ikke et efterslæb.",
       "refs": [
-        32.0,
-        43.7,
-        53.0,
-        230.0
+        34.9,
+        37.0,
+        40.0,
+        25.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 1,1 kg over cutplanen (74,9 kg mod forventet 74,0 kg) — cut er bagud. 7-dages fedtsnit er steget 0,9 procentpoint den seneste måned: retningen er opad. Hold protein ved hvert måltid og undgå alkohol i aftenen.",
+      "text": "7-dages snit for vægt er steget 2,1 kg den seneste måned — cut-status er 'bagud', 1,1 kg over plan. Retningen er klar og kræver fortsat opmærksomhed på protein ved hvert måltid.",
       "refs": [
-        74.9,
-        74.0,
-        1.1,
-        22.9,
-        0.9
+        2.1,
+        1.1
       ]
     },
     "habits": {
-      "text": "Én dag med 3+ genstande i denne uge — det koster søvn og muskelproteinsyntese; den næste aften er et bevidst valg. Proteinregistrering 5 af 7 dage er tæt på mål — hold det.",
+      "text": "1 dag med 3+ genstande denne uge — det koster søvn og muskelproteinsyntese; hold alkohol som bevidst valg. Protein registreret 5 ud af 7 dage — de sidste to dage mangler.",
       "refs": [
         1.0,
         5.0,
         7.0
       ]
     },
-    "bigPicture": "string",
+    "bigPicture": "Uge 52, RECOVERY-uge — jul med vilje lav. Readiness er LOW i dag; hold begge pas korte og lette.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
       {
+        "type": "hrv",
+        "level": "warn",
+        "message": "HRV 36,0 ms — 15% under 7d-snit (42,6 ms). Kroppen er presset.",
+        "action": null,
+        "source": "rule"
+      },
+      {
         "type": "readiness",
-        "level": "act",
-        "message": "HRV 32,0 ms — 27 % under 7-dages snit på 43,7 ms. Kroppen er presset. Drop eller kortskær løbet i dag.",
-        "action": {
-          "label": "Aflys løb i dag",
-          "edit": {
-            "action": "cancel",
-            "entryId": "8ad957a3"
-          }
-        },
+        "level": "warn",
+        "message": "Readiness LOW: HRV 36,0 ms er 15 % under 7-dages snit på 42,6 ms. Hold dagens to pas lette og korte — lad pulsen styre, ikke planen.",
+        "action": null,
         "source": "ai"
       },
       {
-        "type": "hrv",
+        "type": "cut",
         "level": "warn",
-        "message": "HRV 32,0 ms — 27% under 7d-snit (43,7 ms). Kroppen er presset.",
+        "message": "Cut er 1,1 kg bagud efter uge 2 af planen. Protein ved hvert måltid og alkohol som bevidst valg er de eneste håndtag.",
         "action": null,
-        "source": "rule"
+        "source": "ai"
       }
     ],
     "error": null,
@@ -18743,13 +18759,13 @@
       "expectedKg": 74.0,
       "corridorKg": 0.5,
       "avg7": 74.9,
-      "avg7Date": "2026-12-25",
-      "delta": 1.0,
+      "avg7Date": "2026-12-26",
+      "delta": 0.9,
       "status": "bagud",
       "confirmed": false,
       "note": "over korridoren — bekræftes tidligst mandag 28/12",
       "ratePerWeek": -0.35,
-      "actualRate4w": 0.48,
+      "actualRate4w": 0.47,
       "series": [
         {
           "date": "2026-12-14",
@@ -18792,7 +18808,7 @@
       ]
     },
     "fat": {
-      "avg14": 22.7,
+      "avg14": 22.8,
       "avg14Change28d": 0.4,
       "expected": 22.3,
       "target": 21.5,
@@ -18826,8 +18842,8 @@
       "signals": {
         "rate": {
           "level": null,
-          "value": 0.42,
-          "text": "0,42 kg/uge (2 uger)"
+          "value": 0.39,
+          "text": "0,39 kg/uge (2 uger)"
         },
         "ffm": {
           "level": null,
@@ -18845,15 +18861,15 @@
         "recovery": {
           "level": null,
           "value": {
-            "rhr": -3.2,
-            "hrvPct": 21.1
+            "rhr": -3.1,
+            "hrvPct": 19.8
           },
-          "text": "hvilepuls −3 · HRV +21 % (14 dage)"
+          "text": "hvilepuls −3 · HRV +20 % (14 dage)"
         },
         "plateau": {
           "level": null,
-          "value": 2.2,
-          "text": "+2,2 kg over 3 uger"
+          "value": 2.1,
+          "text": "+2,1 kg over 3 uger"
         },
         "alcohol": {
           "level": null,
@@ -19186,15 +19202,15 @@
     "isoWeek": 52,
     "lines": [
       "Uge 52: TSS 122 af 230 (53 %) · CTL 34,9 (mål 37) · TSB −8,2",
-      "Vægt 7d 74,9 kg · fedt 14d 22,7 % · bagud 1,0 kg mod glidepath (74,0)",
-      "HRV 7d 44 (28d 39) · hvilepuls 45 · søvn 7d 8,1 t",
+      "Vægt 7d 74,9 kg · fedt 14d 22,8 % · bagud 0,9 kg mod glidepath (74,0)",
+      "HRV 7d 43 (28d 39) · hvilepuls 45 · søvn 7d 8,2 t",
       "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
       "Styrke 2/2 · check-in —",
       "Cut-tjek: ok — På plan — fortsæt",
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-26T01:31:00Z"
+    "generatedAt": "2026-12-26T06:23:52Z"
   },
   "proposals": [],
   "ftp": {
