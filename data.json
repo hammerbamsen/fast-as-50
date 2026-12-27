@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-27 09:23",
+    "updated": "2026-12-27 10:52",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 1
   },
-  "coachSpeech": "Uge 52 er lukket — recovery-blok som planlagt. Uge 53 åbner BASE med tærskel tirsdag og Mallorca-volumen i weekenden. {HL} Uge 52 (RECOVERY): 275 TSS mod et mål på 230 — 120 % primært drevet af VO2-passet tirsdag (55 TSS mod planlagte 40) og det uplanlagte løb torsdag. Ingen missede pas.",
-  "coachHighlight": "Læg nytårsplanerne fast nu: beslut hvad du drikker nytårsaften, og hvornår du sover — tærskel-passet tirsdag kræver HRV i orden.",
+  "coachSpeech": "Søndag — afslut uge 52 stærkt. {HL} Godt: Søvn på 8,1 timer er solid. Fokus: Vægt på 75,2 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 4 AF-dage i 7 afsluttede dage — 2 mangler i 0 dage tilbage. Alle sessioner i hus. Juster de små ting, og resten følger. 📊 Store billede: CTL 36,5 er 0.5 point BAG ugeplanen (planmål uge 52: 37). Vægten har taget på 1.7 kg over de seneste 85 dage (73,5 → 75,2 kg).  \"AF-dage er ikke et offer — de er en investering i morgendagens energi.\"",
+  "coachHighlight": "Lavere belastning er meningen i en restitutionsuge — der er ingen ugeprocent at jagte",
   "weekFocus": "AF resten af ugen, søvn og protein ved hvert måltid",
   "today": [
     {
@@ -3494,30 +3494,12 @@
     {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere"
     },
     {
       "type": "alcohol_cluster",
       "level": "warn",
-      "message": "2 drikkedage i træk 24/12–25/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
-    },
-    {
-      "type": "readiness",
-      "level": "warn",
-      "message": "Tær 3×12 tirsdag 29/12 er betinget: kun hvis HRV og hvilepuls er normale i morges. Er gaten lukket, byttes til Z2 Grundtur 80 (z2_grundtur_80).",
-      "action": {
-        "label": "Byt til Z2 Grundtur 80",
-        "edit": {
-          "action": "swap_template",
-          "entryId": "0e70b0ac",
-          "templateId": "z2_grundtur_80"
-        }
-      },
-      "source": "ai"
+      "message": "2 drikkedage i træk 24/12–25/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -13.0,
@@ -3873,7 +3855,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-27T08:23:53.520501",
+  "credentialsCheckedTs": "2026-12-27T09:52:16.985203",
   "coachAssessmentTsFull": "2026-12-27T08:23:53",
   "coachAssessmentWeightAtGen": 75.2,
   "coachAssessmentAfAtGen": 4,
@@ -5589,14 +5571,7 @@
           "FaF 5 VO2 - 10 x 1",
           "FaF 1 Z2 - Lang Z2 2 t"
         ],
-        "flags": [
-          {
-            "level": "WARN",
-            "rule": "low_readiness",
-            "text": "Lav readiness i dag (HRV/søvn) — overvej at reducere dagens/ugens belastning",
-            "historic": false
-          }
-        ],
+        "flags": [],
         "races": [],
         "travel": null,
         "isCurrent": true,
@@ -19295,7 +19270,7 @@
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-27T08:23:24Z"
+    "generatedAt": "2026-12-27T09:52:16Z"
   },
   "proposals": [],
   "ftp": {
