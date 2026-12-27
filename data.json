@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-27 03:44",
+    "updated": "2026-12-27 09:23",
     "week": 16,
     "totalWeeks": 51,
     "blockType": "RECOVERY",
@@ -22,9 +22,9 @@
   },
   "kpis": {
     "weight": {
-      "value": "74,8",
+      "value": "74,9",
       "unit": "kg",
-      "sub": "forventet 73,9 · bagud 0,9",
+      "sub": "forventet 73,9 · bagud 1,0",
       "color": "#E67E22"
     },
     "fat": {
@@ -46,9 +46,9 @@
       "color": "#E67E22"
     },
     "sleep": {
-      "value": "8,9",
+      "value": "7,9",
       "unit": "t",
-      "sub": "Snit 7d 8,2t · mål 7t",
+      "sub": "Snit 7d 8,1t · mål 7t",
       "color": "#27AE60"
     },
     "runKm": {
@@ -58,28 +58,28 @@
       "color": "#7A6A58"
     },
     "hrv": {
-      "value": "42,3",
+      "value": "44,1",
       "unit": "ms",
       "sub": "Snit 7d",
       "color": "#7A6A58"
     },
     "rhr": {
-      "value": "45",
+      "value": "44",
       "unit": "slag",
       "sub": "Hvilepuls · snit 7d",
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "177",
+      "value": "275",
       "unit": "TSS",
-      "sub": "177 af 230 planlagt TSS",
-      "color": "#E67E22"
+      "sub": "275 af 230 planlagt TSS",
+      "color": "#27AE60"
     },
     "bikeKm": {
-      "value": "26,0",
+      "value": "95,2",
       "unit": "km",
       "sub": "Cykel denne uge",
-      "color": "#C0392B"
+      "color": "#27AE60"
     },
     "swimM": {
       "value": "1500",
@@ -96,7 +96,7 @@
     "ftp": {
       "value": "257",
       "unit": "W",
-      "sub": "3,44 W/kg · mål 258 (Preparation) · test 16/2",
+      "sub": "3,43 W/kg · mål 258 (Preparation) · test 16/2",
       "color": "#C0392B"
     },
     "vo2": {
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 1
   },
-  "coachSpeech": "Uge 52 slutter: planlagt lav RECOVERY-uge (Jul) — ingen missede pas. Næste uge (uge 1) starter BASE med tærskelkvoten brugt fra tirsdag. {HL} Uge 52: 6 pas gennemført, ingen misset. Faktisk TSS 177 mod planlagt 230 — 77 % af mål, men RECOVERY-blok gør lavere TSS til en succes, ikke et efterslæb. CTL 36,5 mod mål 37,0 — tæt nok.",
-  "coachHighlight": "Gennemfør Lang Z2 2 t nu — ren Z2, ingen spurt. Spis protein til aftensmad bagefter.",
+  "coachSpeech": "Uge 52 er lukket — recovery-blok som planlagt. Uge 53 åbner BASE med tærskel tirsdag og Mallorca-volumen i weekenden. {HL} Uge 52 (RECOVERY): 275 TSS mod et mål på 230 — 120 % primært drevet af VO2-passet tirsdag (55 TSS mod planlagte 40) og det uplanlagte løb torsdag. Ingen missede pas.",
+  "coachHighlight": "Læg nytårsplanerne fast nu: beslut hvad du drikker nytårsaften, og hvornår du sover — tærskel-passet tirsdag kræver HRV i orden.",
   "weekFocus": "AF resten af ugen, søvn og protein ved hvert måltid",
   "today": [
     {
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -259,11 +259,18 @@
       "day": "Søn",
       "disc": "bike",
       "label": "FaF 1 Z2 - Lang Z2 2 t",
-      "done": false,
+      "done": true,
       "planned_tss": 98,
       "planned_mins": 130,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 100,
+      "actual_tss": 98,
+      "actual_name": "FaF 1 Z2 - Lang Z2 2 t",
+      "actual_mins": 123,
+      "actual_distance_m": 69147.63,
+      "intervals_compliance": 100.0
     }
   ],
   "ctlCurve": [
@@ -622,7 +629,11 @@
       "v": 74.6,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-27",
+      "v": 75.2,
+      "real": true
+    }
   ],
   "hrvHistory": [
     {
@@ -1070,7 +1081,11 @@
       "v": 36.0,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-27",
+      "v": 55.0,
+      "real": true
+    }
   ],
   "sleepHistory": [
     {
@@ -1518,7 +1533,11 @@
       "v": 8.9,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-27",
+      "v": 7.9,
+      "real": true
+    }
   ],
   "tsbHistory": [
     {
@@ -2503,11 +2522,18 @@
           "day": "Søn",
           "disc": "bike",
           "label": "FaF 1 Z2 - Lang Z2 2 t",
-          "done": false,
+          "done": true,
           "planned_tss": 98,
           "planned_mins": 130,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 100,
+          "actual_tss": 98,
+          "actual_name": "FaF 1 Z2 - Lang Z2 2 t",
+          "actual_mins": 123,
+          "actual_distance_m": 69147.63,
+          "intervals_compliance": 100.0
         }
       ],
       "blockType": "RECOVERY",
@@ -2587,7 +2613,7 @@
         }
       ],
       "blockType": "BASE",
-      "focus": "Tærskel tirsdag, Z2 grundtur torsdag, Mallorca søndag"
+      "focus": "Tærskel tirsdag, derefter Z2-volumen hele Mallorca-ugen"
     },
     "18": {
       "sessions": [
@@ -3109,13 +3135,13 @@
     }
   ],
   "train_mins": {
+    "bike": 176.0,
     "run": 84.0,
     "strength": 90.0,
     "walk": 104.0,
     "swim": 31.0,
-    "bike": 53.0,
     "planned": 343.0,
-    "actual_total": 362.0
+    "actual_total": 485.0
   },
   "fatHistory": [
     null,
@@ -3455,19 +3481,16 @@
       "v": 22.9,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-27",
+      "v": 22.7,
+      "real": true
+    }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 112 af 357 · Søndag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52 slutter: planlagt lav RECOVERY-uge (Jul) — ingen missede pas. Næste uge (uge 1) starter BASE med tærskelkvoten brugt fra tirsdag.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Uge 52: 6 pas gennemført, ingen misset. Faktisk TSS 177 mod planlagt 230 — 77 % af mål, men RECOVERY-blok gør lavere TSS til en succes, ikke et efterslæb. CTL 36,5 mod mål 37,0 — tæt nok. Ramp 0,1/uge, klart under grænsen på 5,0. Næste uge (uge 1) er BASE, meso 1/3: kvote er 1 hårdt og 0 moderate — tærskelpasset tirsdag (3 x 12) er den eneste hårde slot, derefter Z2 torsdag og Z2-langtur søndag på Mallorca. CTL-mål 38,0.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit 74,8 kg og 23,0 % fedt — 1,1 kg bagud mod cutplanen (forventet 73,9 kg). Ét kost-fokus næste uge: protein ved hvert måltid og alkohol som bevidst valg, ikke vane.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>AF-dage i uge 52: 4 af 6 mål — mangler 2. 1 dag med 3+ genstande: det rammer HRV hårdere end spredte dage. Protein registreret 5 af 7 dage. Søvnsnit 8,2 t — over målet, god platform. Næste uge: nul dage med 3+ genstande.</p>",
-  "coachAssessmentTs": "03:44",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 112 af 357 · Søndag · Uge 52</strong></p><p class=\"coach-sec coach-big\">Uge 52 er lukket — recovery-blok som planlagt. Uge 53 åbner BASE med tærskel tirsdag og Mallorca-volumen i weekenden.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Uge 52 (RECOVERY): 275 TSS mod et mål på 230 — 120 % primært drevet af VO2-passet tirsdag (55 TSS mod planlagte 40) og det uplanlagte løb torsdag. Ingen missede pas. CTL er 36,5 mod mål 37,0, ramp 0,1 — begge inden for rammen af en planlagt lav uge. Næste uge (uge 53, BASE, meso 1/3): tærskel 3×12 tirsdag er nøglepas — kun hvis HRV/RHR er normal i morges; kvote er 1 hårdt, 0 moderate. Langtur 180 min søndag på Mallorca er ugens andet nøglepas.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 74,9 kg mod forventet 73,9 kg — 1,1 kg bagud på cut-planen. Fedtsnit er 22,9 %, retningen er opad (1,0 procentpoint den seneste måned) — det er den forkerte vej. Protein ved hvert måltid er din ene kost-handling næste uge, særligt på rejsedagen og Mallorca-dagene.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>AF-dage i uge 52: 4 ud af mål 6 — og 1 dag med 3+ genstande, som koster søvn og muskelproteinsyntese. Protein-dage: 5 ud af 7. Søvnsnit 8,1 timer — over målet, godt. Næste uge: nul dage med 3+ genstande; Nytårsaften er et bevidst valg, ikke en kutyme.</p>",
+  "coachAssessmentTs": "09:23",
   "commute_pairing_warnings": [],
   "warnings": [
-    {
-      "type": "hrv",
-      "level": "warn",
-      "message": "HRV 36,0 ms — 15% under 7d-snit (42,3 ms). Kroppen er presset.",
-      "action": null,
-      "source": "rule"
-    },
     {
       "type": "cut",
       "level": "warn",
@@ -3481,6 +3504,20 @@
       "message": "2 drikkedage i træk 24/12–25/12 — klynger rammer HRV hårdere end spredte dage.",
       "action": null,
       "source": "rule"
+    },
+    {
+      "type": "readiness",
+      "level": "warn",
+      "message": "Tær 3×12 tirsdag 29/12 er betinget: kun hvis HRV og hvilepuls er normale i morges. Er gaten lukket, byttes til Z2 Grundtur 80 (z2_grundtur_80).",
+      "action": {
+        "label": "Byt til Z2 Grundtur 80",
+        "edit": {
+          "action": "swap_template",
+          "entryId": "0e70b0ac",
+          "templateId": "z2_grundtur_80"
+        }
+      },
+      "source": "ai"
     }
   ],
   "tsb": -13.0,
@@ -3582,7 +3619,7 @@
       "cumulative": 8500.0
     }
   ],
-  "coachAssessmentLastActId": "i227894140",
+  "coachAssessmentLastActId": "i228292555",
   "weekFocusWeek": 16,
   "coachAssessmentPlanAtGen": "FaF 1 Z2 - Lang Z2 2 t",
   "weightGoal": 69.5,
@@ -3677,7 +3714,7 @@
     74.73,
     74.9,
     74.89,
-    74.83
+    74.89
   ],
   "fatMovingAvg7": [
     null,
@@ -3769,7 +3806,7 @@
     22.71,
     22.81,
     22.86,
-    22.98
+    22.94
   ],
   "ctlPlan": [
     47,
@@ -3836,12 +3873,12 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-27T02:44:48.765929",
-  "coachAssessmentTsFull": "2026-12-27T02:44:48",
-  "coachAssessmentWeightAtGen": 74.6,
+  "credentialsCheckedTs": "2026-12-27T08:23:53.520501",
+  "coachAssessmentTsFull": "2026-12-27T08:23:53",
+  "coachAssessmentWeightAtGen": 75.2,
   "coachAssessmentAfAtGen": 4,
   "event_structure_warnings": [],
-  "coachAssessmentFatAtGen": 22.9,
+  "coachAssessmentFatAtGen": 22.7,
   "zones": {
     "runThreshold": "4:16/km",
     "bikeFtpW": 257,
@@ -3939,7 +3976,7 @@
     "13": 300,
     "14": 336,
     "15": 438,
-    "16": 177
+    "16": 275
   },
   "racesUpcoming": [
     {
@@ -4279,6 +4316,15 @@
         "hr": 132,
         "name": "Intervals icu: FaF 1 Z2 - Grundtur 80",
         "id": "i225202181"
+      },
+      {
+        "date": "2026-12-27",
+        "v": 1.391,
+        "real": true,
+        "mins": 123,
+        "hr": 138,
+        "name": "FaF 1 Z2 - Lang Z2 2 t",
+        "id": "i228292555"
       }
     ]
   },
@@ -4293,10 +4339,10 @@
       "thin": false
     },
     "bike": {
-      "current": 1.348,
+      "current": 1.36,
       "previous": null,
       "pct": null,
-      "n": 7,
+      "n": 8,
       "n_prev": 2,
       "window": 42,
       "thin": false
@@ -4750,7 +4796,7 @@
     },
     {
       "date": "2026-12-27",
-      "v": 48,
+      "v": 44,
       "real": true
     }
   ],
@@ -5528,7 +5574,7 @@
         "mesoWeek": "R",
         "ctlTarget": 37,
         "tssTarget": 230,
-        "tssActual": 177,
+        "tssActual": 275,
         "purpose": "Jul: styrke 2×, Lang Z2 2 t søn, VO2 10×1 tir. Lav uge med vilje.",
         "note": "Jul. Planlagt lav — ikke en fiasko.",
         "quota": {
@@ -5618,7 +5664,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.2 i uge 1 (blødt loft 5)",
+            "text": "CTL-ramp +5.1 i uge 1 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -5728,7 +5774,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +6.1 i uge 4 (blødt loft 5)",
+            "text": "CTL-ramp +5.9 i uge 4 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -6404,7 +6450,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.7 i uge 24 (blødt loft 5)",
+            "text": "CTL-ramp +5.6 i uge 24 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -6577,7 +6623,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +6.2 i uge 29 (blødt loft 5)",
+            "text": "CTL-ramp +6.1 i uge 29 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -10341,14 +10387,15 @@
                 "erg": true,
                 "purpose": "To timer Z2 med fast energiplan. Lige så meget mavetræning som bentræning. Race-evalueringerne siger det samme i ni år: energiplanen er det der knækker dig.",
                 "zwiftName": "FaF 1 Z2 - Lang Z2 2 t",
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 123,
+                "actualTss": 98,
                 "note": "Recovery-ugens lange: kun 2 t, ren Z2.",
                 "isKey": true,
                 "optional": false,
                 "start": "07:00",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               }
             ],
             "restNote": null,
@@ -17789,204 +17836,200 @@
       ],
       "projection": [
         {
-          "d": "2026-12-27",
-          "ctl": 35.1
-        },
-        {
           "d": "2026-12-28",
-          "ctl": 35.5
+          "ctl": 36.9
         },
         {
           "d": "2026-12-29",
-          "ctl": 35.9
+          "ctl": 37.3
         },
         {
           "d": "2026-12-30",
-          "ctl": 36.4
+          "ctl": 37.7
         },
         {
           "d": "2026-12-31",
-          "ctl": 36.8
+          "ctl": 38.0
         },
         {
           "d": "2027-01-01",
-          "ctl": 35.9
+          "ctl": 37.1
         },
         {
           "d": "2027-01-02",
-          "ctl": 36.3
+          "ctl": 37.5
         },
         {
           "d": "2027-01-03",
-          "ctl": 36.7
+          "ctl": 37.9
         },
         {
           "d": "2027-01-04",
-          "ctl": 37.8
+          "ctl": 39.0
         },
         {
           "d": "2027-01-05",
-          "ctl": 38.9
+          "ctl": 40.0
         },
         {
           "d": "2027-01-06",
-          "ctl": 39.9
-        },
-        {
-          "d": "2027-01-07",
-          "ctl": 40.9
-        },
-        {
-          "d": "2027-01-08",
-          "ctl": 39.9
-        },
-        {
-          "d": "2027-01-09",
           "ctl": 41.0
         },
         {
+          "d": "2027-01-07",
+          "ctl": 42.0
+        },
+        {
+          "d": "2027-01-08",
+          "ctl": 41.0
+        },
+        {
+          "d": "2027-01-09",
+          "ctl": 42.0
+        },
+        {
           "d": "2027-01-10",
-          "ctl": 41.9
+          "ctl": 43.0
         },
         {
           "d": "2027-01-11",
-          "ctl": 42.7
+          "ctl": 43.7
         },
         {
           "d": "2027-01-12",
-          "ctl": 43.4
-        },
-        {
-          "d": "2027-01-13",
-          "ctl": 44.1
-        },
-        {
-          "d": "2027-01-14",
-          "ctl": 44.7
-        },
-        {
-          "d": "2027-01-15",
-          "ctl": 45.4
-        },
-        {
-          "d": "2027-01-16",
           "ctl": 44.3
         },
         {
-          "d": "2027-01-17",
+          "d": "2027-01-13",
           "ctl": 45.0
         },
         {
-          "d": "2027-01-18",
-          "ctl": 45.6
+          "d": "2027-01-14",
+          "ctl": 45.7
         },
         {
-          "d": "2027-01-19",
+          "d": "2027-01-15",
           "ctl": 46.3
         },
         {
+          "d": "2027-01-16",
+          "ctl": 45.2
+        },
+        {
+          "d": "2027-01-17",
+          "ctl": 45.9
+        },
+        {
+          "d": "2027-01-18",
+          "ctl": 46.5
+        },
+        {
+          "d": "2027-01-19",
+          "ctl": 47.1
+        },
+        {
           "d": "2027-01-20",
-          "ctl": 46.9
+          "ctl": 47.7
         },
         {
           "d": "2027-01-21",
-          "ctl": 47.4
+          "ctl": 48.2
         },
         {
           "d": "2027-01-22",
-          "ctl": 48.0
-        },
-        {
-          "d": "2027-01-23",
-          "ctl": 48.6
-        },
-        {
-          "d": "2027-01-24",
-          "ctl": 47.4
-        },
-        {
-          "d": "2027-01-25",
-          "ctl": 48.4
-        },
-        {
-          "d": "2027-01-26",
-          "ctl": 49.3
-        },
-        {
-          "d": "2027-01-27",
-          "ctl": 50.2
-        },
-        {
-          "d": "2027-01-28",
-          "ctl": 51.0
-        },
-        {
-          "d": "2027-01-29",
-          "ctl": 51.9
-        },
-        {
-          "d": "2027-01-30",
-          "ctl": 52.7
-        },
-        {
-          "d": "2027-01-31",
-          "ctl": 53.5
-        },
-        {
-          "d": "2027-02-01",
-          "ctl": 53.2
-        },
-        {
-          "d": "2027-02-02",
-          "ctl": 53.0
-        },
-        {
-          "d": "2027-02-03",
-          "ctl": 51.7
-        },
-        {
-          "d": "2027-02-04",
-          "ctl": 51.5
-        },
-        {
-          "d": "2027-02-05",
-          "ctl": 50.3
-        },
-        {
-          "d": "2027-02-06",
-          "ctl": 49.1
-        },
-        {
-          "d": "2027-02-07",
-          "ctl": 48.9
-        },
-        {
-          "d": "2027-02-08",
-          "ctl": 49.1
-        },
-        {
-          "d": "2027-02-09",
-          "ctl": 49.4
-        },
-        {
-          "d": "2027-02-10",
-          "ctl": 49.6
-        },
-        {
-          "d": "2027-02-11",
-          "ctl": 49.8
-        },
-        {
-          "d": "2027-02-12",
-          "ctl": 50.0
-        },
-        {
-          "d": "2027-02-13",
           "ctl": 48.8
         },
         {
+          "d": "2027-01-23",
+          "ctl": 49.3
+        },
+        {
+          "d": "2027-01-24",
+          "ctl": 48.2
+        },
+        {
+          "d": "2027-01-25",
+          "ctl": 49.1
+        },
+        {
+          "d": "2027-01-26",
+          "ctl": 50.0
+        },
+        {
+          "d": "2027-01-27",
+          "ctl": 50.8
+        },
+        {
+          "d": "2027-01-28",
+          "ctl": 51.7
+        },
+        {
+          "d": "2027-01-29",
+          "ctl": 52.5
+        },
+        {
+          "d": "2027-01-30",
+          "ctl": 53.3
+        },
+        {
+          "d": "2027-01-31",
+          "ctl": 54.1
+        },
+        {
+          "d": "2027-02-01",
+          "ctl": 53.8
+        },
+        {
+          "d": "2027-02-02",
+          "ctl": 53.6
+        },
+        {
+          "d": "2027-02-03",
+          "ctl": 52.3
+        },
+        {
+          "d": "2027-02-04",
+          "ctl": 52.0
+        },
+        {
+          "d": "2027-02-05",
+          "ctl": 50.8
+        },
+        {
+          "d": "2027-02-06",
+          "ctl": 49.6
+        },
+        {
+          "d": "2027-02-07",
+          "ctl": 49.4
+        },
+        {
+          "d": "2027-02-08",
+          "ctl": 49.6
+        },
+        {
+          "d": "2027-02-09",
+          "ctl": 49.8
+        },
+        {
+          "d": "2027-02-10",
+          "ctl": 50.0
+        },
+        {
+          "d": "2027-02-11",
+          "ctl": 50.2
+        },
+        {
+          "d": "2027-02-12",
+          "ctl": 50.4
+        },
+        {
+          "d": "2027-02-13",
+          "ctl": 49.2
+        },
+        {
           "d": "2027-02-14",
-          "ctl": 49.0
+          "ctl": 49.5
         }
       ],
       "targets": [
@@ -18574,58 +18617,55 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-27T02:44:48Z",
-    "inputsHash": "e2396ef590fb1dc88fb7aab6ad52a94b67ed3d42",
+    "generatedAt": "2026-12-27T08:23:53Z",
+    "inputsHash": "8c0e447409785e2b42fd768fcece589e38934fe7",
     "model": "claude-sonnet-4-6",
     "mode": "sunday",
     "oneThing": {
-      "action": "Gennemfør Lang Z2 2 t nu — ren Z2, ingen spurt. Spis protein til aftensmad bagefter.",
-      "why": "HRV er 15 % under 7-dages snit; Z2 er netop det der ikke presser systemet yderligere, og proteinet støtter restitution over natten."
+      "action": "Læg nytårsplanerne fast nu: beslut hvad du drikker nytårsaften, og hvornår du sover — tærskel-passet tirsdag kræver HRV i orden.",
+      "why": "2 drikkedage i træk har allerede ramt cut-planen og HRV; én bevidst plan i aften beskytter tirsdagens nøglepas og ugens eneste hårde kvote."
     },
     "training": {
-      "text": "Uge 52: 6 pas gennemført, ingen misset. Faktisk TSS 177 mod planlagt 230 — 77 % af mål, men RECOVERY-blok gør lavere TSS til en succes, ikke et efterslæb. CTL 36,5 mod mål 37,0 — tæt nok. Ramp 0,1/uge, klart under grænsen på 5,0. Næste uge (uge 1) er BASE, meso 1/3: kvote er 1 hårdt og 0 moderate — tærskelpasset tirsdag (3 x 12) er den eneste hårde slot, derefter Z2 torsdag og Z2-langtur søndag på Mallorca. CTL-mål 38,0.",
+      "text": "Uge 52 (RECOVERY): 275 TSS mod et mål på 230 — 120 % primært drevet af VO2-passet tirsdag (55 TSS mod planlagte 40) og det uplanlagte løb torsdag. Ingen missede pas. CTL er 36,5 mod mål 37,0, ramp 0,1 — begge inden for rammen af en planlagt lav uge. Næste uge (uge 53, BASE, meso 1/3): tærskel 3×12 tirsdag er nøglepas — kun hvis HRV/RHR er normal i morges; kvote er 1 hårdt, 0 moderate. Langtur 180 min søndag på Mallorca er ugens andet nøglepas.",
       "refs": [
-        177.0,
+        275.0,
         230.0,
-        77.0,
+        120.0,
+        55.0,
+        40.0,
         36.5,
         37.0,
         0.1,
-        5.0,
-        38.0
+        1.0,
+        0.0,
+        180.0
       ]
     },
     "body": {
-      "text": "7-dages snit 74,8 kg og 23,0 % fedt — 1,1 kg bagud mod cutplanen (forventet 73,9 kg). Ét kost-fokus næste uge: protein ved hvert måltid og alkohol som bevidst valg, ikke vane.",
+      "text": "7-dages snit er 74,9 kg mod forventet 73,9 kg — 1,1 kg bagud på cut-planen. Fedtsnit er 22,9 %, retningen er opad (1,0 procentpoint den seneste måned) — det er den forkerte vej. Protein ved hvert måltid er din ene kost-handling næste uge, særligt på rejsedagen og Mallorca-dagene.",
       "refs": [
-        74.8,
-        23.0,
+        74.9,
+        73.9,
         1.1,
-        73.9
+        22.9,
+        1.0
       ]
     },
     "habits": {
-      "text": "AF-dage i uge 52: 4 af 6 mål — mangler 2. 1 dag med 3+ genstande: det rammer HRV hårdere end spredte dage. Protein registreret 5 af 7 dage. Søvnsnit 8,2 t — over målet, god platform. Næste uge: nul dage med 3+ genstande.",
+      "text": "AF-dage i uge 52: 4 ud af mål 6 — og 1 dag med 3+ genstande, som koster søvn og muskelproteinsyntese. Protein-dage: 5 ud af 7. Søvnsnit 8,1 timer — over målet, godt. Næste uge: nul dage med 3+ genstande; Nytårsaften er et bevidst valg, ikke en kutyme.",
       "refs": [
         4.0,
         6.0,
         1.0,
         5.0,
         7.0,
-        8.2
+        8.1
       ]
     },
-    "bigPicture": "Uge 52 slutter: planlagt lav RECOVERY-uge (Jul) — ingen missede pas. Næste uge (uge 1) starter BASE med tærskelkvoten brugt fra tirsdag.",
-    "weekFocus": "Tærskel tirsdag, Z2 grundtur torsdag, Mallorca søndag",
+    "bigPicture": "Uge 52 er lukket — recovery-blok som planlagt. Uge 53 åbner BASE med tærskel tirsdag og Mallorca-volumen i weekenden.",
+    "weekFocus": "Tærskel tirsdag, derefter Z2-volumen hele Mallorca-ugen",
     "weekFocusFor": 17,
     "warnings": [
-      {
-        "type": "hrv",
-        "level": "warn",
-        "message": "HRV 36,0 ms — 15% under 7d-snit (42,3 ms). Kroppen er presset.",
-        "action": null,
-        "source": "rule"
-      },
       {
         "type": "cut",
         "level": "warn",
@@ -18639,6 +18679,20 @@
         "message": "2 drikkedage i træk 24/12–25/12 — klynger rammer HRV hårdere end spredte dage.",
         "action": null,
         "source": "rule"
+      },
+      {
+        "type": "readiness",
+        "level": "warn",
+        "message": "Tær 3×12 tirsdag 29/12 er betinget: kun hvis HRV og hvilepuls er normale i morges. Er gaten lukket, byttes til Z2 Grundtur 80 (z2_grundtur_80).",
+        "action": {
+          "label": "Byt til Z2 Grundtur 80",
+          "edit": {
+            "action": "swap_template",
+            "entryId": "0e70b0ac",
+            "templateId": "z2_grundtur_80"
+          }
+        },
+        "source": "ai"
       }
     ],
     "error": null,
@@ -18650,7 +18704,7 @@
   "weekFocusNext": {
     "week": 17,
     "programId": "tds-2027",
-    "text": "Tærskel tirsdag, Z2 grundtur torsdag, Mallorca søndag"
+    "text": "Tærskel tirsdag, derefter Z2-volumen hele Mallorca-ugen"
   },
   "strengthLog": {
     "from": "2026-11-29",
@@ -18789,14 +18843,14 @@
       "targetKg": 72.5,
       "expectedKg": 73.9,
       "corridorKg": 0.5,
-      "avg7": 74.8,
-      "avg7Date": "2026-12-26",
-      "delta": 0.9,
+      "avg7": 74.9,
+      "avg7Date": "2026-12-27",
+      "delta": 1.0,
       "status": "bagud",
       "confirmed": false,
       "note": "over korridoren — bekræftes tidligst mandag 28/12",
       "ratePerWeek": -0.35,
-      "actualRate4w": 0.46,
+      "actualRate4w": 0.47,
       "series": [
         {
           "date": "2026-12-14",
@@ -18848,7 +18902,7 @@
       "note": "±0,5 pp er måleusikkerhed"
     },
     "ffm": {
-      "now": 57.6,
+      "now": 57.7,
       "change28d": 1.1,
       "target": 56.9,
       "status": "ok",
@@ -18873,8 +18927,8 @@
       "signals": {
         "rate": {
           "level": null,
-          "value": 0.23,
-          "text": "0,23 kg/uge (2 uger)"
+          "value": 0.25,
+          "text": "0,25 kg/uge (2 uger)"
         },
         "ffm": {
           "level": null,
@@ -18892,10 +18946,10 @@
         "recovery": {
           "level": null,
           "value": {
-            "rhr": -3.1,
-            "hrvPct": 25.0
+            "rhr": -3.4,
+            "hrvPct": 27.5
           },
-          "text": "hvilepuls −3 · HRV +25 % (14 dage)"
+          "text": "hvilepuls −3 · HRV +27 % (14 dage)"
         },
         "plateau": {
           "level": null,
@@ -19225,29 +19279,29 @@
     }
   },
   "weekTss": {
-    "actual": 177,
+    "actual": 275,
     "planned": 230
   },
   "martinMail": {
     "week": 16,
     "isoWeek": 52,
     "lines": [
-      "Uge 52: TSS 177 af 230 (77 %) · CTL 36,5 (mål 37) · TSB −13,0",
-      "Vægt 7d 74,8 kg · fedt 14d 22,8 % · bagud 0,9 kg mod glidepath (73,9)",
-      "HRV 7d 42 (28d 39) · hvilepuls 45 · søvn 7d 8,1 t",
+      "Uge 52: TSS 275 af 230 (120 %) · CTL 36,5 (mål 37) · TSB −13,0",
+      "Vægt 7d 74,9 kg · fedt 14d 22,8 % · bagud 1,0 kg mod glidepath (73,9)",
+      "HRV 7d 44 (28d 39) · hvilepuls 44 · søvn 7d 8,1 t",
       "AF 4/7 · protein 3/3 5/7 · aftensult —/7",
       "Styrke 3/2 · check-in —",
       "Cut-tjek: warn — 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-27T02:44:19Z"
+    "generatedAt": "2026-12-27T08:23:24Z"
   },
   "proposals": [],
   "ftp": {
     "ftpW": 257,
-    "wkg": 3.44,
-    "weightAvg7": 74.8,
+    "wkg": 3.43,
+    "weightAvg7": 74.9,
     "phase": "Preparation",
     "phaseTarget": 258,
     "phaseWkgTarget": 3.6,
@@ -19561,18 +19615,18 @@
     "kolonne": ">4t"
   },
   "aerobicFlag": {
-    "date": "2026-12-26",
-    "discipline": "run",
-    "name": "Z2 40 min",
-    "id": "i227894140",
-    "ef": 1.3,
-    "baseline": 1.263,
-    "pct": 2.9,
-    "n_baseline": 3,
+    "date": "2026-12-27",
+    "discipline": "bike",
+    "name": "FaF 1 Z2 - Lang Z2 2 t",
+    "id": "i228292555",
+    "ef": 1.391,
+    "baseline": 1.348,
+    "pct": 3.2,
+    "n_baseline": 7,
     "level": "ok",
     "flagged": false,
-    "avg_hr": 142,
-    "start_hour": 8,
+    "avg_hr": 138,
+    "start_hour": 7,
     "temp_c": null,
     "afternoon": false,
     "warm": false,
