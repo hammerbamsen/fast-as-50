@@ -589,3 +589,13 @@
 - Cut-tjek: ok — På plan — fortsæt
 - Næste uge (52, RECOVERY): TSS-mål 230 · hårde/lange dage: tir 22/12 FaF 5 VO2 - 10 x 1 53 min, søn 27/12 FaF 1 Z2 - Lang Z2 2 t 130 min
 - Planændringer siden sidst: 17 — se martin_signals.md
+
+### Signaler uge 52
+- Uge 52: TSS 177 af 230 (77 %) · CTL 36,5 (mål 37) · TSB −13,0
+- Vægt 7d 74,8 kg · fedt 14d 22,8 % · bagud 0,9 kg mod glidepath (73,9)
+- HRV 7d 42 (28d 39) · hvilepuls 45 · søvn 7d 8,1 t
+- AF 4/7 · protein 3/3 5/7 · aftensult —/7
+- Styrke 3/2 · check-in —
+- Cut-tjek: warn — 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere
+- Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min
+- Planændringer siden sidst: 0 — se martin_signals.md
