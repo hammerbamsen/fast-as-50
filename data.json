@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-28 09:45",
+    "updated": "2026-12-28 12:06",
     "week": 17,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -34,13 +34,13 @@
       "color": "#E67E22"
     },
     "ctl": {
-      "value": "35,6",
+      "value": "35,8",
       "unit": "",
       "sub": "Uge 53-mål 38 · BASE",
       "color": "#E67E22"
     },
     "tsb": {
-      "value": "-9,0",
+      "value": "-9,6",
       "unit": "",
       "sub": "Form · CTL−ATL, frisk >0",
       "color": "#27AE60"
@@ -70,9 +70,9 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "13",
+      "value": "19",
       "unit": "TSS",
-      "sub": "13 af 322 planlagt TSS",
+      "sub": "19 af 322 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
@@ -117,13 +117,21 @@
     "target": 6,
     "streak": 2
   },
-  "coachSpeech": "Ny uge starter — uge 53. Træningsuge. {HL} Godt: Ny uge med 2 dages streak i ryggen. Hold den. Fokus: 13 af 322 TSS er i hus — 6 sessioner tilbage, heriblandt FaF 4 Tær - 3 x 12, Svøm 1500m let teknisk. Vægt på 75,9 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. Keep moving forward.  \"Keep moving forward.\"",
-  "coachHighlight": "Søvn på 8,1 timer er solid",
-  "weekFocus": "AF hele ugen, protein ved hvert måltid, hold tærskelpas tirsdag",
+  "coachSpeech": "Uge 53, BASE-blok uge 1/3 — genopbygning efter sygdom, cut aktiv, alkohol-klynge trykker på restitutionen. {HL} Styrke A er i hus (27 min, 13 TSS). Ugen starter med 0 planlagte pas completed — 6 pas tilbage, herunder tærskel-cyklen på 77 min i morgen. CTL er 35,8 mod mål på 38,0 — følg planen, men jag ikke.",
+  "coachHighlight": "Drik ingen alkohol i aften og resten af ugen — cut er 1,3 kg bagud og alkohol-klyngen har allerede kostet HRV.",
+  "weekFocus": "AF resten af ugen og protein ved hvert måltid",
   "today": [
     {
       "discipline": "strength",
       "title": "Styrke A · Functional 4 · 3 runder",
+      "duration": "",
+      "zone": "–",
+      "desc": "",
+      "completed": true
+    },
+    {
+      "discipline": "walk",
+      "title": "Gentofte Gang",
       "duration": "",
       "zone": "–",
       "desc": "",
@@ -147,6 +155,17 @@
       "actual_mins": 27,
       "actual_distance_m": null,
       "intervals_compliance": 61.9
+    },
+    {
+      "day": "Man",
+      "disc": "walk",
+      "label": "Gentofte Gang",
+      "done": true,
+      "extra": true,
+      "actual_tss": 6,
+      "actual_mins": 52,
+      "actual_distance_m": 4855.96,
+      "today": true
     },
     {
       "day": "Tir",
@@ -220,7 +239,7 @@
     32.3,
     36.4,
     36.5,
-    35.6
+    35.8
   ],
   "weightHistory": [
     null,
@@ -1922,7 +1941,7 @@
     },
     {
       "date": "2026-12-28",
-      "v": -9.0,
+      "v": -9.6,
       "real": true
     }
   ],
@@ -2338,6 +2357,17 @@
           "intervals_compliance": 61.9
         },
         {
+          "day": "Man",
+          "disc": "walk",
+          "label": "Gentofte Gang",
+          "done": true,
+          "extra": true,
+          "actual_tss": 6,
+          "actual_mins": 52,
+          "actual_distance_m": 4855.96,
+          "today": true
+        },
+        {
           "day": "Tir",
           "disc": "bike",
           "label": "FaF 4 Tær - 3 x 12",
@@ -2393,7 +2423,7 @@
         }
       ],
       "blockType": "BASE",
-      "focus": "AF hele ugen, protein ved hvert måltid, hold tærskelpas tirsdag"
+      "focus": "AF resten af ugen og protein ved hvert måltid"
     },
     "18": {
       "sessions": [
@@ -3001,9 +3031,10 @@
     }
   ],
   "train_mins": {
+    "walk": 52.0,
     "strength": 27.0,
     "planned": 497.0,
-    "actual_total": 27.0
+    "actual_total": 79.0
   },
   "fatHistory": [
     null,
@@ -3353,22 +3384,26 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 113 af 357 · Mandag · Uge 53</strong></p><p class=\"coach-sec coach-big\">Uge 53, BASE-blok uge 1/3 — cut er 1,3 kg bagud, og det er det der kræver mest opmærksomhed denne uge.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrketræningen i dag endte på 27 min mod planlagte 45 — det er gjort og registreret. I morgen venter ugens hårde pas: FaF 4 Tær 3×12 på 77 min; spacing er ok (168 t siden sidst hårde). CTL er 35,6 mod mål 38,0 — der er 2,4 point til target, men BASE-blokken er kun i uge 1.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit for vægt er steget 2,2 kg den seneste måned — cuttet er 1,3 kg bagud mod plan (forventet 73,9 kg). Fedtprocent på 7-dages snit er steget 1,1 procentpoint. Restitutionssignalerne er stabile, så handlingen er AF og protein — ikke at skære mere i mad.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med mange genstande (3+) og 2 dage i træk under cuttet — det rammer HRV og muskelproteinsyntese. Protein er registreret 5 ud af 7 dage, søvn ligger på 8,1 t i snit — begge dele er godt.</p>",
-  "coachAssessmentTs": "07:54",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 113 af 357 · Mandag · Uge 53</strong></p><p class=\"coach-sec coach-big\">Uge 53, BASE-blok uge 1/3 — genopbygning efter sygdom, cut aktiv, alkohol-klynge trykker på restitutionen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Styrke A er i hus (27 min, 13 TSS). Ugen starter med 0 planlagte pas completed — 6 pas tilbage, herunder tærskel-cyklen på 77 min i morgen. CTL er 35,8 mod mål på 38,0 — følg planen, men jag ikke.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit på 75,0 kg er 1,3 kg over cut-planen på 73,9 kg — retningen den seneste måned er opad med 2,2 kg, klart over tærsklen. Protein ved hvert måltid og ingen alkohol er de to handlinger der rykker.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med 3+ genstande de seneste 7 dage — det koster søvn og proteinsyntese. Protein dækket 5 ud af 7 dage, søvn på 8,1 t i snit — det er godt.</p>",
+  "coachAssessmentTs": "12:06",
   "commute_pairing_warnings": [],
   "warnings": [
     {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere"
+      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "action": null,
+      "source": "rule"
     },
     {
       "type": "alcohol_cluster",
       "level": "warn",
-      "message": "2 drikkedage i træk 24/12–25/12 — klynger rammer HRV hårdere end spredte dage."
+      "message": "2 drikkedage i træk 24/12–25/12 — klynger rammer HRV hårdere end spredte dage.",
+      "action": null,
+      "source": "rule"
     }
   ],
-  "tsb": -9.0,
+  "tsb": -9.6,
   "swimHistory": [
     {
       "week": 1,
@@ -3473,7 +3508,7 @@
       "cumulative": 8500.0
     }
   ],
-  "coachAssessmentLastActId": "i228720087",
+  "coachAssessmentLastActId": "i228809805",
   "weekFocusWeek": 17,
   "coachAssessmentPlanAtGen": "Styrke A · Functional 4 · 3 runder",
   "weightGoal": 69.5,
@@ -3727,8 +3762,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-28T08:45:28.714200",
-  "coachAssessmentTsFull": "2026-12-28T06:54:53",
+  "credentialsCheckedTs": "2026-12-28T11:07:14.203644",
+  "coachAssessmentTsFull": "2026-12-28T11:07:14",
   "coachAssessmentWeightAtGen": 75.9,
   "coachAssessmentAfAtGen": 0,
   "event_structure_warnings": [],
@@ -3831,7 +3866,7 @@
     "14": 336,
     "15": 438,
     "16": 275,
-    "17": 13
+    "17": 19
   },
   "racesUpcoming": [
     {
@@ -5461,7 +5496,7 @@
         "mesoWeek": "1/3",
         "ctlTarget": 38,
         "tssTarget": 320,
-        "tssActual": 13,
+        "tssActual": 19,
         "purpose": "Nytår hjemme: Tærskel 3×12 tir, Grundtur 80 tor, styrke 3×. Nytårsdag fre 1/1 er hviledag. Afrejse til Mallorca lør 2/1, første tur søn 3/1.",
         "note": "Nytår.",
         "quota": {
@@ -10219,6 +10254,24 @@
                 "start": "06:30",
                 "startFixed": false,
                 "completion": "partial"
+              },
+              {
+                "id": null,
+                "name": "Gentofte Gang",
+                "type": null,
+                "disc": "walk",
+                "mins": 52,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": true,
+                "actualMins": 52,
+                "actualTss": 6,
+                "note": null,
+                "isKey": false,
+                "extra": true
               }
             ],
             "restNote": null,
@@ -17618,7 +17671,7 @@
           "week": 17,
           "programId": "tds-2027",
           "start": "2026-12-28",
-          "ctl": 35.6
+          "ctl": 35.8
         }
       ],
       "projection": [
@@ -18438,46 +18491,44 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-28T06:54:53Z",
-    "inputsHash": "d9405a28bb344bb5ac21bd165725f260dee9605d",
+    "generatedAt": "2026-12-28T11:07:14Z",
+    "inputsHash": "31a4a4e2a45326d180d906c181e5d64d921e8d23",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Drik ikke alkohol i dag — og hold det igennem ugen. Du har haft 2 drikkedage i træk, og cuttet er 1,3 kg bagud.",
-      "why": "AF resten af ugen er det første skridt mod at komme tilbage på sporet — ikke mere kalorieskæring."
+      "action": "Drik ingen alkohol i aften og resten af ugen — cut er 1,3 kg bagud og alkohol-klyngen har allerede kostet HRV.",
+      "why": "2 drikkedage i træk presser HRV og muskelproteinsyntese, og cuttet er bagud — AF-dage er den mest direkte løftestang nu."
     },
     "training": {
-      "text": "Styrketræningen i dag endte på 27 min mod planlagte 45 — det er gjort og registreret. I morgen venter ugens hårde pas: FaF 4 Tær 3×12 på 77 min; spacing er ok (168 t siden sidst hårde). CTL er 35,6 mod mål 38,0 — der er 2,4 point til target, men BASE-blokken er kun i uge 1.",
+      "text": "Styrke A er i hus (27 min, 13 TSS). Ugen starter med 0 planlagte pas completed — 6 pas tilbage, herunder tærskel-cyklen på 77 min i morgen. CTL er 35,8 mod mål på 38,0 — følg planen, men jag ikke.",
       "refs": [
         27.0,
-        45.0,
+        13.0,
+        6.0,
         77.0,
-        168.0,
-        35.6,
-        38.0,
-        2.4
+        35.8,
+        38.0
       ]
     },
     "body": {
-      "text": "7-dages snit for vægt er steget 2,2 kg den seneste måned — cuttet er 1,3 kg bagud mod plan (forventet 73,9 kg). Fedtprocent på 7-dages snit er steget 1,1 procentpoint. Restitutionssignalerne er stabile, så handlingen er AF og protein — ikke at skære mere i mad.",
+      "text": "7-dages snit på 75,0 kg er 1,3 kg over cut-planen på 73,9 kg — retningen den seneste måned er opad med 2,2 kg, klart over tærsklen. Protein ved hvert måltid og ingen alkohol er de to handlinger der rykker.",
       "refs": [
-        2.2,
+        75.0,
         1.3,
         73.9,
-        1.1
+        2.2
       ]
     },
     "habits": {
-      "text": "1 dag med mange genstande (3+) og 2 dage i træk under cuttet — det rammer HRV og muskelproteinsyntese. Protein er registreret 5 ud af 7 dage, søvn ligger på 8,1 t i snit — begge dele er godt.",
+      "text": "1 dag med 3+ genstande de seneste 7 dage — det koster søvn og proteinsyntese. Protein dækket 5 ud af 7 dage, søvn på 8,1 t i snit — det er godt.",
       "refs": [
         1.0,
-        2.0,
         5.0,
         8.1
       ]
     },
-    "bigPicture": "Uge 53, BASE-blok uge 1/3 — cut er 1,3 kg bagud, og det er det der kræver mest opmærksomhed denne uge.",
-    "weekFocus": "AF hele ugen, protein ved hvert måltid, hold tærskelpas tirsdag",
+    "bigPicture": "Uge 53, BASE-blok uge 1/3 — genopbygning efter sygdom, cut aktiv, alkohol-klynge trykker på restitutionen.",
+    "weekFocus": "AF resten af ugen og protein ved hvert måltid",
     "weekFocusFor": 17,
     "warnings": [
       {
@@ -19094,14 +19145,14 @@
     }
   },
   "weekTss": {
-    "actual": 13,
+    "actual": 19,
     "planned": 322
   },
   "martinMail": {
     "week": 17,
     "isoWeek": 53,
     "lines": [
-      "Uge 53: TSS 13 af 322 (4 %) · CTL 35,6 (mål 38) · TSB −9,0",
+      "Uge 53: TSS 19 af 322 (6 %) · CTL 35,8 (mål 38) · TSB −9,6",
       "Vægt 7d 75,0 kg · fedt 14d 22,8 % · bagud 1,1 kg mod glidepath (73,9)",
       "HRV 7d 44 (28d 39) · hvilepuls 44 · søvn 7d 8,1 t",
       "AF 4/7 · protein 3/3 5/7 · aftensult —/7",
@@ -19110,7 +19161,7 @@
       "Næste uge (1, BASE): TSS-mål 495 · hårde/lange dage: man 4/1 Cykel Z2 180 min Mallorca 180 min, tir 5/1 Cykel Z2 120 min Mallorca 120 min, ons 6/1 Cykel Z2 150 min Mallorca 150 min, tor 7/1 Cykel Z2 90 min Mallorca 90 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-28T08:45:28Z"
+    "generatedAt": "2026-12-28T11:06:55Z"
   },
   "proposals": [],
   "ftp": {
@@ -19223,8 +19274,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-28",
-    "ctl": 35.6,
-    "atl": 44.6
+    "ctl": 35.8,
+    "atl": 45.4
   },
   "vo2": {
     "weeks": [
