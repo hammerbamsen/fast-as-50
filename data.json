@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-28 07:54",
+    "updated": "2026-12-28 09:45",
     "week": 17,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 2
   },
-  "coachSpeech": "Uge 53, BASE-blok uge 1/3 — cut er 1,3 kg bagud, og det er det der kræver mest opmærksomhed denne uge. {HL} Styrketræningen i dag endte på 27 min mod planlagte 45 — det er gjort og registreret. I morgen venter ugens hårde pas: FaF 4 Tær 3×12 på 77 min; spacing er ok (168 t siden sidst hårde).",
-  "coachHighlight": "Drik ikke alkohol i dag — og hold det igennem ugen. Du har haft 2 drikkedage i træk, og cuttet er 1,3 kg bagud.",
+  "coachSpeech": "Ny uge starter — uge 53. Træningsuge. {HL} Godt: Ny uge med 2 dages streak i ryggen. Hold den. Fokus: 13 af 322 TSS er i hus — 6 sessioner tilbage, heriblandt FaF 4 Tær - 3 x 12, Svøm 1500m let teknisk. Vægt på 75,9 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. Keep moving forward.  \"Keep moving forward.\"",
+  "coachHighlight": "Søvn på 8,1 timer er solid",
   "weekFocus": "AF hele ugen, protein ved hvert måltid, hold tærskelpas tirsdag",
   "today": [
     {
@@ -3360,16 +3360,12 @@
     {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
-      "action": null,
-      "source": "rule"
+      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere"
     },
     {
       "type": "alcohol_cluster",
       "level": "warn",
-      "message": "2 drikkedage i træk 24/12–25/12 — klynger rammer HRV hårdere end spredte dage.",
-      "action": null,
-      "source": "rule"
+      "message": "2 drikkedage i træk 24/12–25/12 — klynger rammer HRV hårdere end spredte dage."
     }
   ],
   "tsb": -9.0,
@@ -3731,7 +3727,7 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-28T06:54:53.389710",
+  "credentialsCheckedTs": "2026-12-28T08:45:28.714200",
   "coachAssessmentTsFull": "2026-12-28T06:54:53",
   "coachAssessmentWeightAtGen": 75.9,
   "coachAssessmentAfAtGen": 0,
@@ -5512,7 +5508,14 @@
           "Cykel Z2 180 min Mallorca",
           "Cykel Z2 120 min Mallorca"
         ],
-        "flags": [],
+        "flags": [
+          {
+            "level": "WARN",
+            "rule": "ctl_ramp",
+            "text": "CTL-ramp +5.2 i uge 1 (blødt loft 5)",
+            "historic": false
+          }
+        ],
         "races": [],
         "travel": "Mallorca nytårsblok",
         "isCurrent": false,
@@ -5619,7 +5622,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.8 i uge 4 (blødt loft 5)",
+            "text": "CTL-ramp +6.0 i uge 4 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -6126,7 +6129,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.8 i uge 19 (blødt loft 5)",
+            "text": "CTL-ramp +5.9 i uge 19 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -6295,7 +6298,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.6 i uge 24 (blødt loft 5)",
+            "text": "CTL-ramp +5.7 i uge 24 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -17621,223 +17624,223 @@
       "projection": [
         {
           "d": "2026-12-29",
-          "ctl": 38.3
+          "ctl": 36.0
         },
         {
           "d": "2026-12-30",
-          "ctl": 38.6
+          "ctl": 36.4
         },
         {
           "d": "2026-12-31",
-          "ctl": 39.0
+          "ctl": 36.8
         },
         {
           "d": "2027-01-01",
-          "ctl": 38.0
+          "ctl": 36.0
         },
         {
           "d": "2027-01-02",
-          "ctl": 38.4
+          "ctl": 36.4
         },
         {
           "d": "2027-01-03",
-          "ctl": 38.8
+          "ctl": 36.8
         },
         {
           "d": "2027-01-04",
-          "ctl": 39.8
+          "ctl": 37.9
         },
         {
           "d": "2027-01-05",
-          "ctl": 40.8
+          "ctl": 38.9
         },
         {
           "d": "2027-01-06",
-          "ctl": 41.8
+          "ctl": 40.0
         },
         {
           "d": "2027-01-07",
-          "ctl": 42.8
+          "ctl": 41.0
         },
         {
           "d": "2027-01-08",
-          "ctl": 41.8
+          "ctl": 40.0
         },
         {
           "d": "2027-01-09",
-          "ctl": 42.7
+          "ctl": 41.0
         },
         {
           "d": "2027-01-10",
-          "ctl": 43.7
+          "ctl": 42.0
         },
         {
           "d": "2027-01-11",
-          "ctl": 44.4
+          "ctl": 42.7
         },
         {
           "d": "2027-01-12",
-          "ctl": 45.0
+          "ctl": 43.4
         },
         {
           "d": "2027-01-13",
-          "ctl": 45.7
+          "ctl": 44.1
         },
         {
           "d": "2027-01-14",
-          "ctl": 46.3
+          "ctl": 44.8
         },
         {
           "d": "2027-01-15",
-          "ctl": 47.0
+          "ctl": 45.5
         },
         {
           "d": "2027-01-16",
-          "ctl": 45.8
+          "ctl": 44.4
         },
         {
           "d": "2027-01-17",
-          "ctl": 46.5
+          "ctl": 45.1
         },
         {
           "d": "2027-01-18",
-          "ctl": 47.1
+          "ctl": 45.7
         },
         {
           "d": "2027-01-19",
-          "ctl": 47.7
+          "ctl": 46.3
         },
         {
           "d": "2027-01-20",
-          "ctl": 48.2
+          "ctl": 46.9
         },
         {
           "d": "2027-01-21",
-          "ctl": 48.8
+          "ctl": 47.5
         },
         {
           "d": "2027-01-22",
-          "ctl": 49.3
+          "ctl": 48.1
         },
         {
           "d": "2027-01-23",
-          "ctl": 49.9
+          "ctl": 48.6
         },
         {
           "d": "2027-01-24",
-          "ctl": 48.7
+          "ctl": 47.5
         },
         {
           "d": "2027-01-25",
-          "ctl": 49.6
+          "ctl": 48.4
         },
         {
           "d": "2027-01-26",
-          "ctl": 50.5
+          "ctl": 49.3
         },
         {
           "d": "2027-01-27",
-          "ctl": 51.3
+          "ctl": 50.2
         },
         {
           "d": "2027-01-28",
-          "ctl": 52.1
+          "ctl": 51.1
         },
         {
           "d": "2027-01-29",
-          "ctl": 53.0
+          "ctl": 51.9
         },
         {
           "d": "2027-01-30",
-          "ctl": 53.8
-        },
-        {
-          "d": "2027-01-31",
-          "ctl": 54.5
-        },
-        {
-          "d": "2027-02-01",
-          "ctl": 54.2
-        },
-        {
-          "d": "2027-02-02",
-          "ctl": 54.0
-        },
-        {
-          "d": "2027-02-03",
           "ctl": 52.7
         },
         {
+          "d": "2027-01-31",
+          "ctl": 53.5
+        },
+        {
+          "d": "2027-02-01",
+          "ctl": 53.3
+        },
+        {
+          "d": "2027-02-02",
+          "ctl": 53.0
+        },
+        {
+          "d": "2027-02-03",
+          "ctl": 51.7
+        },
+        {
           "d": "2027-02-04",
-          "ctl": 52.4
+          "ctl": 51.5
         },
         {
           "d": "2027-02-05",
-          "ctl": 51.2
-        },
-        {
-          "d": "2027-02-06",
-          "ctl": 50.0
-        },
-        {
-          "d": "2027-02-07",
-          "ctl": 49.8
-        },
-        {
-          "d": "2027-02-08",
-          "ctl": 50.0
-        },
-        {
-          "d": "2027-02-09",
-          "ctl": 50.2
-        },
-        {
-          "d": "2027-02-10",
-          "ctl": 50.4
-        },
-        {
-          "d": "2027-02-11",
-          "ctl": 50.6
-        },
-        {
-          "d": "2027-02-12",
-          "ctl": 50.8
-        },
-        {
-          "d": "2027-02-13",
-          "ctl": 49.6
-        },
-        {
-          "d": "2027-02-14",
-          "ctl": 49.8
-        },
-        {
-          "d": "2027-02-15",
           "ctl": 50.3
         },
         {
+          "d": "2027-02-06",
+          "ctl": 49.1
+        },
+        {
+          "d": "2027-02-07",
+          "ctl": 48.9
+        },
+        {
+          "d": "2027-02-08",
+          "ctl": 49.2
+        },
+        {
+          "d": "2027-02-09",
+          "ctl": 49.4
+        },
+        {
+          "d": "2027-02-10",
+          "ctl": 49.6
+        },
+        {
+          "d": "2027-02-11",
+          "ctl": 49.8
+        },
+        {
+          "d": "2027-02-12",
+          "ctl": 50.0
+        },
+        {
+          "d": "2027-02-13",
+          "ctl": 48.8
+        },
+        {
+          "d": "2027-02-14",
+          "ctl": 49.0
+        },
+        {
+          "d": "2027-02-15",
+          "ctl": 49.6
+        },
+        {
           "d": "2027-02-16",
-          "ctl": 50.9
-        },
-        {
-          "d": "2027-02-17",
-          "ctl": 51.4
-        },
-        {
-          "d": "2027-02-18",
           "ctl": 50.2
         },
         {
-          "d": "2027-02-19",
+          "d": "2027-02-17",
           "ctl": 50.7
         },
         {
+          "d": "2027-02-18",
+          "ctl": 49.5
+        },
+        {
+          "d": "2027-02-19",
+          "ctl": 50.1
+        },
+        {
           "d": "2027-02-20",
-          "ctl": 51.3
+          "ctl": 50.6
         },
         {
           "d": "2027-02-21",
-          "ctl": 51.8
+          "ctl": 51.2
         }
       ],
       "targets": [
@@ -19107,7 +19110,7 @@
       "Næste uge (1, BASE): TSS-mål 495 · hårde/lange dage: man 4/1 Cykel Z2 180 min Mallorca 180 min, tir 5/1 Cykel Z2 120 min Mallorca 120 min, ons 6/1 Cykel Z2 150 min Mallorca 150 min, tor 7/1 Cykel Z2 90 min Mallorca 90 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-28T06:54:34Z"
+    "generatedAt": "2026-12-28T08:45:28Z"
   },
   "proposals": [],
   "ftp": {
