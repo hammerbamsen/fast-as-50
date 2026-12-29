@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-29 03:47",
+    "updated": "2026-12-29 08:31",
     "week": 17,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -22,9 +22,9 @@
   },
   "kpis": {
     "weight": {
-      "value": "75,0",
+      "value": "75,1",
       "unit": "kg",
-      "sub": "forventet 73,8 · bagud 1,2",
+      "sub": "forventet 73,8 · bagud 1,3",
       "color": "#E67E22"
     },
     "fat": {
@@ -34,21 +34,21 @@
       "color": "#E67E22"
     },
     "ctl": {
-      "value": "36,3",
+      "value": "37,0",
       "unit": "",
       "sub": "Uge 53-mål 38 · BASE",
       "color": "#27AE60"
     },
     "tsb": {
-      "value": "-10,8",
+      "value": "-13,8",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
     },
     "sleep": {
-      "value": "8,4",
+      "value": "8,5",
       "unit": "t",
-      "sub": "Snit 7d 8,1t · mål 7t",
+      "sub": "Snit 7d 8,3t · mål 7t",
       "color": "#27AE60"
     },
     "runKm": {
@@ -58,28 +58,28 @@
       "color": "#7A6A58"
     },
     "hrv": {
-      "value": "42,8",
+      "value": "42,1",
       "unit": "ms",
       "sub": "Snit 7d",
       "color": "#7A6A58"
     },
     "rhr": {
-      "value": "44",
+      "value": "45",
       "unit": "slag",
       "sub": "Hvilepuls · snit 7d",
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "19",
+      "value": "105",
       "unit": "TSS",
-      "sub": "19 af 322 planlagt TSS",
+      "sub": "105 af 322 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
-      "value": "0,0",
+      "value": "39,6",
       "unit": "km",
       "sub": "Cykel denne uge",
-      "color": "#7A6A58"
+      "color": "#C0392B"
     },
     "swimM": {
       "value": "0",
@@ -96,7 +96,7 @@
     "ftp": {
       "value": "257",
       "unit": "W",
-      "sub": "3,43 W/kg · mål 258 (Preparation) · test 16/2",
+      "sub": "3,42 W/kg · mål 258 (Preparation) · test 16/2",
       "color": "#C0392B"
     },
     "vo2": {
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 2
   },
-  "coachSpeech": "Uge 53, BASE-blok, meso 1/3: dagens tærskelpas er ugens eneste hårde — det er nøglen til ugen. {HL} Mandag: styrke gennemført på 27 min (plan 45 min). Ingen missede pas. I dag er ugens eneste hårde cykelpas — tærskelpas med ERG, 77 min. CTL er 36,3 mod mål 38,0.",
-  "coachHighlight": "Kør FaF 4 Tær - 3×12 i ERG, 77 min — den sidste blok skal føles urimelig. HRV og RHR er normale, gaten er åben.",
+  "coachSpeech": "Uge 53, BASE meso 1/3 — tærskel-passet er klaret; nu handler det om cut, protein og en alkoholfri afslutning på ugen. {HL} Tærskel-passet (77 min, 86 TSS) er i hus med ERG — godt gjort. Styrke mandag blev kortere end planlagt (27 mod 45 min). CTL er 37,0 mod et mål på 38,0 — marginalt, og i BASE er retningen rigtig.",
+  "coachHighlight": "Spis protein ved alle tre måltider resten af dagen og hold AF — cuttet er 1,4 kg bagud.",
   "weekFocus": "AF resten af ugen og protein ved hvert måltid",
   "today": [
     {
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -161,11 +161,18 @@
       "day": "Tir",
       "disc": "bike",
       "label": "FaF 4 Tær - 3 x 12",
-      "done": false,
+      "done": true,
       "planned_tss": 58,
       "planned_mins": 77,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 148,
+      "actual_tss": 86,
+      "actual_name": "FaF 4 Tær - 3 x 12",
+      "actual_mins": 77,
+      "actual_distance_m": 39574.96,
+      "intervals_compliance": 148.3
     },
     {
       "day": "Ons",
@@ -230,7 +237,7 @@
     32.3,
     36.4,
     36.5,
-    36.3
+    37.0
   ],
   "weightHistory": [
     null,
@@ -578,7 +585,11 @@
       "v": 75.9,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-29",
+      "v": 75.4,
+      "real": true
+    }
   ],
   "hrvHistory": [
     {
@@ -1026,7 +1037,11 @@
       "v": 41.0,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-29",
+      "v": 38.0,
+      "real": true
+    }
   ],
   "sleepHistory": [
     {
@@ -1474,7 +1489,11 @@
       "v": 8.4,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-29",
+      "v": 8.5,
+      "real": true
+    }
   ],
   "tsbHistory": [
     {
@@ -1924,7 +1943,7 @@
     },
     {
       "date": "2026-12-29",
-      "v": -10.8,
+      "v": -13.9,
       "real": true
     }
   ],
@@ -2352,11 +2371,18 @@
           "day": "Tir",
           "disc": "bike",
           "label": "FaF 4 Tær - 3 x 12",
-          "done": false,
+          "done": true,
           "planned_tss": 58,
           "planned_mins": 77,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 148,
+          "actual_tss": 86,
+          "actual_name": "FaF 4 Tær - 3 x 12",
+          "actual_mins": 77,
+          "actual_distance_m": 39574.96,
+          "intervals_compliance": 148.3
         },
         {
           "day": "Ons",
@@ -3013,10 +3039,11 @@
     }
   ],
   "train_mins": {
+    "bike": 77.0,
     "walk": 52.0,
     "strength": 27.0,
     "planned": 497.0,
-    "actual_total": 79.0
+    "actual_total": 156.0
   },
   "fatHistory": [
     null,
@@ -3364,10 +3391,14 @@
       "v": 22.8,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-29",
+      "v": 22.5,
+      "real": true
+    }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 114 af 357 · Tirsdag · Uge 53</strong></p><p class=\"coach-sec coach-big\">Uge 53, BASE-blok, meso 1/3: dagens tærskelpas er ugens eneste hårde — det er nøglen til ugen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Mandag: styrke gennemført på 27 min (plan 45 min). Ingen missede pas. I dag er ugens eneste hårde cykelpas — tærskelpas med ERG, 77 min. CTL er 36,3 mod mål 38,0.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 1,4 kg over plan under det aktive cut. Det seneste måneds snit peger opad — tjek alkoholvaner og protein ved hvert måltid.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med 3+ genstande og 2 drikkedage i træk denne uge — det koster HRV og muskelproteinsyntese. AF resten af ugen. Protein registreret 4 af 7 dage — der er plads til forbedring.</p>",
-  "coachAssessmentTs": "03:47",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 114 af 357 · Tirsdag · Uge 53</strong></p><p class=\"coach-sec coach-big\">Uge 53, BASE meso 1/3 — tærskel-passet er klaret; nu handler det om cut, protein og en alkoholfri afslutning på ugen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Tærskel-passet (77 min, 86 TSS) er i hus med ERG — godt gjort. Styrke mandag blev kortere end planlagt (27 mod 45 min). CTL er 37,0 mod et mål på 38,0 — marginalt, og i BASE er retningen rigtig.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snittet er steget 2,3 kg den seneste måned og ligger 1,4 kg over cut-forventningen — cuttet er bekræftet bagud. Fed-snittet er steget 0,8 procentpoint samme periode, over tærsklen på 0,5. Hold raten; ingen grund til at skærpe yderligere endnu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>2 alkoholdage på 7 dage, heraf 2 i træk — det rammer HRV og muskelproteinsyntese. Protein er registreret 4 ud af 7 dage; der er plads til forbedring resten af ugen.</p>",
+  "coachAssessmentTs": "08:31",
   "commute_pairing_warnings": [],
   "warnings": [
     {
@@ -3385,7 +3416,7 @@
       "source": "rule"
     }
   ],
-  "tsb": -10.8,
+  "tsb": -13.8,
   "swimHistory": [
     {
       "week": 1,
@@ -3490,7 +3521,7 @@
       "cumulative": 8500.0
     }
   ],
-  "coachAssessmentLastActId": "i228809805",
+  "coachAssessmentLastActId": "i229234905",
   "weekFocusWeek": 17,
   "coachAssessmentPlanAtGen": "FaF 4 Tær - 3 x 12",
   "weightGoal": 69.5,
@@ -3585,7 +3616,7 @@
     74.89,
     74.89,
     75.0,
-    75.03
+    75.09
   ],
   "fatMovingAvg7": [
     null,
@@ -3677,7 +3708,7 @@
     22.86,
     22.94,
     23.0,
-    23.05
+    22.97
   ],
   "ctlPlan": [
     47,
@@ -3744,12 +3775,12 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-29T02:48:29.427060",
-  "coachAssessmentTsFull": "2026-12-29T02:48:29",
-  "coachAssessmentWeightAtGen": 75.9,
+  "credentialsCheckedTs": "2026-12-29T07:31:33.404075",
+  "coachAssessmentTsFull": "2026-12-29T07:31:33",
+  "coachAssessmentWeightAtGen": 75.4,
   "coachAssessmentAfAtGen": 0,
   "event_structure_warnings": [],
-  "coachAssessmentFatAtGen": 22.8,
+  "coachAssessmentFatAtGen": 22.5,
   "zones": {
     "runThreshold": "4:16/km",
     "bikeFtpW": 257,
@@ -3848,7 +3879,7 @@
     "14": 336,
     "15": 438,
     "16": 275,
-    "17": 19
+    "17": 105
   },
   "racesUpcoming": [
     {
@@ -4666,7 +4697,11 @@
       "v": 45,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-29",
+      "v": 46,
+      "real": true
+    }
   ],
   "blockType": "BASE",
   "blockTypes": {
@@ -5473,7 +5508,7 @@
         "mesoWeek": "1/3",
         "ctlTarget": 38,
         "tssTarget": 320,
-        "tssActual": 19,
+        "tssActual": 105,
         "purpose": "Nytår hjemme: Tærskel 3×12 tir, Grundtur 80 tor, styrke 3×. Nytårsdag fre 1/1 er hviledag. Afrejse til Mallorca lør 2/1, første tur søn 3/1.",
         "note": "Nytår.",
         "quota": {
@@ -5524,7 +5559,7 @@
           {
             "level": "WARN",
             "rule": "ctl_ramp",
-            "text": "CTL-ramp +5.1 i uge 1 (blødt loft 5)",
+            "text": "CTL-ramp +5.2 i uge 1 (blødt loft 5)",
             "historic": false
           }
         ],
@@ -10270,14 +10305,15 @@
                 "erg": true,
                 "purpose": "Tærskel 97-100%. Her flyttes FTP. Den sidste blok skal føles urimelig.",
                 "zwiftName": "FaF 4 Tær - 3 x 12",
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 77,
+                "actualTss": 86,
                 "note": "HIT — kun hvis HRV/RHR er normal i morges. Ellers byt til Z2 grundtur 80",
                 "isKey": true,
                 "optional": false,
                 "start": "07:00",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               }
             ],
             "restNote": null,
@@ -17648,25 +17684,21 @@
           "week": 17,
           "programId": "tds-2027",
           "start": "2026-12-28",
-          "ctl": 36.3
+          "ctl": 37.0
         }
       ],
       "projection": [
         {
-          "d": "2026-12-29",
-          "ctl": 36.2
-        },
-        {
           "d": "2026-12-30",
-          "ctl": 36.6
+          "ctl": 36.7
         },
         {
           "d": "2026-12-31",
-          "ctl": 37.0
+          "ctl": 37.1
         },
         {
           "d": "2027-01-01",
-          "ctl": 36.1
+          "ctl": 36.2
         },
         {
           "d": "2027-01-02",
@@ -17678,19 +17710,19 @@
         },
         {
           "d": "2027-01-04",
-          "ctl": 38.0
+          "ctl": 38.1
         },
         {
           "d": "2027-01-05",
-          "ctl": 39.1
+          "ctl": 39.2
         },
         {
           "d": "2027-01-06",
-          "ctl": 40.1
+          "ctl": 40.2
         },
         {
           "d": "2027-01-07",
-          "ctl": 41.1
+          "ctl": 41.2
         },
         {
           "d": "2027-01-08",
@@ -17702,7 +17734,7 @@
         },
         {
           "d": "2027-01-10",
-          "ctl": 42.1
+          "ctl": 42.2
         },
         {
           "d": "2027-01-11",
@@ -17718,7 +17750,7 @@
         },
         {
           "d": "2027-01-14",
-          "ctl": 44.9
+          "ctl": 45.0
         },
         {
           "d": "2027-01-15",
@@ -17726,7 +17758,7 @@
         },
         {
           "d": "2027-01-16",
-          "ctl": 44.5
+          "ctl": 44.6
         },
         {
           "d": "2027-01-17",
@@ -17734,19 +17766,19 @@
         },
         {
           "d": "2027-01-18",
-          "ctl": 45.8
+          "ctl": 45.9
         },
         {
           "d": "2027-01-19",
-          "ctl": 46.4
+          "ctl": 46.5
         },
         {
           "d": "2027-01-20",
-          "ctl": 47.0
+          "ctl": 47.1
         },
         {
           "d": "2027-01-21",
-          "ctl": 47.6
+          "ctl": 47.7
         },
         {
           "d": "2027-01-22",
@@ -17754,7 +17786,7 @@
         },
         {
           "d": "2027-01-23",
-          "ctl": 48.7
+          "ctl": 48.8
         },
         {
           "d": "2027-01-24",
@@ -17766,7 +17798,7 @@
         },
         {
           "d": "2027-01-26",
-          "ctl": 49.4
+          "ctl": 49.5
         },
         {
           "d": "2027-01-27",
@@ -17790,7 +17822,7 @@
         },
         {
           "d": "2027-02-01",
-          "ctl": 53.3
+          "ctl": 53.4
         },
         {
           "d": "2027-02-02",
@@ -17798,7 +17830,7 @@
         },
         {
           "d": "2027-02-03",
-          "ctl": 51.8
+          "ctl": 51.9
         },
         {
           "d": "2027-02-04",
@@ -17818,7 +17850,7 @@
         },
         {
           "d": "2027-02-08",
-          "ctl": 49.2
+          "ctl": 49.3
         },
         {
           "d": "2027-02-09",
@@ -17850,7 +17882,7 @@
         },
         {
           "d": "2027-02-16",
-          "ctl": 50.2
+          "ctl": 50.3
         },
         {
           "d": "2027-02-17",
@@ -17870,7 +17902,7 @@
         },
         {
           "d": "2027-02-21",
-          "ctl": 51.2
+          "ctl": 51.3
         }
       ],
       "targets": [
@@ -18468,40 +18500,44 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-29T02:48:29Z",
-    "inputsHash": "794622fa53f262d5552c3daf6a3104170f6c4386",
+    "generatedAt": "2026-12-29T07:31:33Z",
+    "inputsHash": "790fa5d793846c12bdd73d5ae9faf4ea18f1ca6c",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Kør FaF 4 Tær - 3×12 i ERG, 77 min — den sidste blok skal føles urimelig. HRV og RHR er normale, gaten er åben.",
-      "why": "Det er ugens eneste hårde pas og det der rykker FTP. Kvoten er brugt bagefter — brug det."
+      "action": "Spis protein ved alle tre måltider resten af dagen og hold AF — cuttet er 1,4 kg bagud.",
+      "why": "7-dages snittet er 1,4 kg over forventet. Protein og alkoholfri aftener er de to håndtag du kontrollerer nu."
     },
     "training": {
-      "text": "Mandag: styrke gennemført på 27 min (plan 45 min). Ingen missede pas. I dag er ugens eneste hårde cykelpas — tærskelpas med ERG, 77 min. CTL er 36,3 mod mål 38,0.",
+      "text": "Tærskel-passet (77 min, 86 TSS) er i hus med ERG — godt gjort. Styrke mandag blev kortere end planlagt (27 mod 45 min). CTL er 37,0 mod et mål på 38,0 — marginalt, og i BASE er retningen rigtig.",
       "refs": [
+        77.0,
+        86.0,
         27.0,
         45.0,
-        77.0,
-        36.3,
+        37.0,
         38.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 1,4 kg over plan under det aktive cut. Det seneste måneds snit peger opad — tjek alkoholvaner og protein ved hvert måltid.",
+      "text": "7-dages snittet er steget 2,3 kg den seneste måned og ligger 1,4 kg over cut-forventningen — cuttet er bekræftet bagud. Fed-snittet er steget 0,8 procentpoint samme periode, over tærsklen på 0,5. Hold raten; ingen grund til at skærpe yderligere endnu.",
       "refs": [
-        1.4
+        2.3,
+        1.4,
+        0.8,
+        0.5
       ]
     },
     "habits": {
-      "text": "1 dag med 3+ genstande og 2 drikkedage i træk denne uge — det koster HRV og muskelproteinsyntese. AF resten af ugen. Protein registreret 4 af 7 dage — der er plads til forbedring.",
+      "text": "2 alkoholdage på 7 dage, heraf 2 i træk — det rammer HRV og muskelproteinsyntese. Protein er registreret 4 ud af 7 dage; der er plads til forbedring resten af ugen.",
       "refs": [
-        1.0,
+        2.0,
         2.0,
         4.0,
         7.0
       ]
     },
-    "bigPicture": "Uge 53, BASE-blok, meso 1/3: dagens tærskelpas er ugens eneste hårde — det er nøglen til ugen.",
+    "bigPicture": "Uge 53, BASE meso 1/3 — tærskel-passet er klaret; nu handler det om cut, protein og en alkoholfri afslutning på ugen.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
@@ -18522,14 +18558,7 @@
     ],
     "error": null,
     "validationError": null,
-    "validationRejected": [
-      {
-        "errors": [
-          "oneThing.action: tal ikke i konteksten: 42"
-        ],
-        "oneThing.action": "Kør FaF 4 Tær - 3 x 12 (77 min, ERG) — tærskel 97-100%. Readiness er NORMAL, HRV 41,0 er over dit 42-dages snit på 38,9 — gaten er åben."
-      }
-    ],
+    "validationRejected": null,
     "notes": null,
     "stale": false
   },
@@ -18675,14 +18704,14 @@
       "targetKg": 72.5,
       "expectedKg": 73.8,
       "corridorKg": 0.5,
-      "avg7": 75.0,
-      "avg7Date": "2026-12-28",
-      "delta": 1.2,
+      "avg7": 75.1,
+      "avg7Date": "2026-12-29",
+      "delta": 1.3,
       "status": "bagud",
       "confirmed": false,
       "note": "over korridoren — bekræftes tidligst mandag 4/1",
       "ratePerWeek": -0.35,
-      "actualRate4w": 0.56,
+      "actualRate4w": 0.57,
       "series": [
         {
           "date": "2026-12-14",
@@ -18759,8 +18788,8 @@
       "signals": {
         "rate": {
           "level": null,
-          "value": 0.35,
-          "text": "0,35 kg/uge (2 uger)"
+          "value": 0.37,
+          "text": "0,37 kg/uge (2 uger)"
         },
         "ffm": {
           "level": null,
@@ -18778,10 +18807,10 @@
         "recovery": {
           "level": null,
           "value": {
-            "rhr": -2.4,
-            "hrvPct": 15.9
+            "rhr": -2.3,
+            "hrvPct": 15.1
           },
-          "text": "hvilepuls −2 · HRV +16 % (14 dage)"
+          "text": "hvilepuls −2 · HRV +15 % (14 dage)"
         },
         "plateau": {
           "level": null,
@@ -19111,29 +19140,29 @@
     }
   },
   "weekTss": {
-    "actual": 19,
+    "actual": 105,
     "planned": 322
   },
   "martinMail": {
     "week": 17,
     "isoWeek": 53,
     "lines": [
-      "Uge 53: TSS 19 af 322 (6 %) · CTL 36,3 (mål 38) · TSB −10,8",
-      "Vægt 7d 75,0 kg · fedt 14d 22,8 % · bagud 1,2 kg mod glidepath (73,8)",
-      "HRV 7d 43 (28d 39) · hvilepuls 44 · søvn 7d 8,2 t",
+      "Uge 53: TSS 105 af 322 (33 %) · CTL 37,0 (mål 38) · TSB −13,8",
+      "Vægt 7d 75,1 kg · fedt 14d 22,8 % · bagud 1,3 kg mod glidepath (73,8)",
+      "HRV 7d 42 (28d 39) · hvilepuls 45 · søvn 7d 8,3 t",
       "AF 3/7 · protein 3/3 4/7 · aftensult —/7",
       "Styrke 3/2 · check-in —",
       "Cut-tjek: warn — 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (1, BASE): TSS-mål 495 · hårde/lange dage: man 4/1 Cykel Z2 180 min Mallorca 180 min, tir 5/1 Cykel Z2 120 min Mallorca 120 min, ons 6/1 Cykel Z2 150 min Mallorca 150 min, tor 7/1 Cykel Z2 90 min Mallorca 90 min",
       "Planændringer siden sidst: 0 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-29T02:47:52Z"
+    "generatedAt": "2026-12-29T07:31:15Z"
   },
   "proposals": [],
   "ftp": {
     "ftpW": 257,
-    "wkg": 3.43,
-    "weightAvg7": 75.0,
+    "wkg": 3.42,
+    "weightAvg7": 75.1,
     "phase": "Preparation",
     "phaseTarget": 258,
     "phaseWkgTarget": 3.6,
@@ -19240,8 +19269,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-29",
-    "ctl": 36.3,
-    "atl": 47.1
+    "ctl": 37.0,
+    "atl": 50.8
   },
   "vo2": {
     "weeks": [
