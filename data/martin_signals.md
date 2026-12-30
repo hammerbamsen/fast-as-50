@@ -599,3 +599,7 @@
 - Cut-tjek: warn — 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere
 - Næste uge (53, BASE): TSS-mål 320 · hårde/lange dage: tir 29/12 FaF 4 Tær - 3 x 12 77 min, søn 3/1 Cykel Z2 180 min Mallorca 180 min
 - Planændringer siden sidst: 0 — se martin_signals.md
+
+### Planændring 30/12 17:29
+- **mandag 2027-01-11** (uge 19, move): Styrke A · Functional 4 · 3 runder (45 min); FaF 1 Z2 - Grundtur 80 (80 min) → FaF 1 Z2 - Grundtur 80 (80 min)
+- **lørdag 2027-01-16** (uge 19, move): hviledag → Styrke A · Functional 4 · 3 runder (45 min)
