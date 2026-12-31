@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-31 06:19",
+    "updated": "2026-12-31 08:43",
     "week": 17,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -22,25 +22,25 @@
   },
   "kpis": {
     "weight": {
-      "value": "75,2",
+      "value": "75,1",
       "unit": "kg",
-      "sub": "forventet 73,7 · bagud 1,5",
+      "sub": "forventet 73,7 · bagud 1,4",
       "color": "#E67E22"
     },
     "fat": {
-      "value": "22,7",
+      "value": "22,8",
       "unit": "%",
       "sub": "14d-snit · forventet 22,2",
       "color": "#E67E22"
     },
     "ctl": {
-      "value": "37,3",
+      "value": "36,9",
       "unit": "",
       "sub": "Uge 53-mål 38 · BASE",
       "color": "#27AE60"
     },
     "tsb": {
-      "value": "-15,0",
+      "value": "-10,8",
       "unit": "",
       "sub": "Hård blok · CTL−ATL, frisk >0",
       "color": "#E67E22"
@@ -70,16 +70,16 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "123",
+      "value": "180",
       "unit": "TSS",
-      "sub": "123 af 322 planlagt TSS",
+      "sub": "180 af 322 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
-      "value": "39,6",
+      "value": "87,2",
       "unit": "km",
       "sub": "Cykel denne uge",
-      "color": "#C0392B"
+      "color": "#27AE60"
     },
     "swimM": {
       "value": "0",
@@ -88,7 +88,7 @@
       "color": "#7A6A58"
     },
     "afStreak": {
-      "value": "0",
+      "value": "1",
       "unit": "",
       "sub": "af 6 denne uge · snit 4 uger 2,8",
       "color": "#59182A"
@@ -106,19 +106,19 @@
       "color": "#7F8C8D"
     },
     "protein": {
-      "value": "3",
+      "value": "5",
       "unit": "/7",
-      "sub": "3/3-dage · 4 uger 5,0",
-      "color": "#E67E22"
+      "sub": "3/3-dage · 4 uger 5,5",
+      "color": "#27AE60"
     }
   },
   "af": {
-    "weekDone": 0,
+    "weekDone": 1,
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Torsdag — uge 53. {HL} Fokus: 123 af 322 TSS er i hus — 3 sessioner tilbage, heriblandt FaF 1 Z2 - Grundtur 80, Styrke A · Functional 4 · 2 runder. Svøm 1500m let teknisk er misset — vinduet er lukket. Vægt på 74,7 kg (målt 30/12) — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 0 AF-dage i 4 afsluttede dage — 6 mangler i 3 dage tilbage. Hård uge — men det er sådan formen bygges. Hold ved.  \"Sæt målet højt, men sæt i dag realistisk.\"",
-  "coachHighlight": "Søvn på 8,6 timer er solid",
+  "coachSpeech": "Uge 53, BASE-blok uge 1/3: cuttet er bagud, og alkohol er den primære variabel at styre nytårsaften. {HL} Grundturen på 78 minutter er i hus — ren Z2, som planlagt. Ugen har 1 misset pas (svøm 1500m teknisk) og 2 tilbage (styrke lørdag, stor Z2-tur søndag på Mallorca).",
+  "coachHighlight": "Hold dig alkoholfri i aften — nytårsaften tæller, og du har allerede 2 drikkedage i træk denne uge.",
   "weekFocus": "AF resten af ugen og protein ved hvert måltid",
   "today": [
     {
@@ -127,7 +127,7 @@
       "duration": "",
       "zone": "–",
       "desc": "",
-      "completed": false
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -221,11 +221,18 @@
       "day": "Tor",
       "disc": "bike",
       "label": "FaF 1 Z2 - Grundtur 80",
-      "done": false,
+      "done": true,
       "planned_tss": 60,
       "planned_mins": 80,
       "planned_distance_m": null,
-      "today": true
+      "today": true,
+      "completion": "done",
+      "completion_pct": 95,
+      "actual_tss": 57,
+      "actual_name": "FaF 1 Z2 - Grundtur 80",
+      "actual_mins": 78,
+      "actual_distance_m": 47674.24,
+      "intervals_compliance": 95.0
     },
     {
       "day": "Lør",
@@ -263,7 +270,7 @@
     32.3,
     36.4,
     36.5,
-    37.3
+    36.9
   ],
   "weightHistory": [
     {
@@ -619,7 +626,11 @@
       "v": 74.7,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-31",
+      "v": 74.5,
+      "real": true
+    }
   ],
   "hrvHistory": [
     {
@@ -1968,12 +1979,12 @@
     },
     {
       "date": "2026-12-30",
-      "v": -14.4,
+      "v": -9.9,
       "real": true
     },
     {
       "date": "2026-12-31",
-      "v": -15.0,
+      "v": -10.9,
       "real": true
     }
   ],
@@ -2184,7 +2195,10 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 0,
-    "2026-12-27": 0
+    "2026-12-27": 0,
+    "2026-12-28": 0,
+    "2026-12-30": 1,
+    "2026-12-31": 1
   },
   "all_weeks": {
     "15": {
@@ -2461,11 +2475,18 @@
           "day": "Tor",
           "disc": "bike",
           "label": "FaF 1 Z2 - Grundtur 80",
-          "done": false,
+          "done": true,
           "planned_tss": 60,
           "planned_mins": 80,
           "planned_distance_m": null,
-          "today": true
+          "today": true,
+          "completion": "done",
+          "completion_pct": 95,
+          "actual_tss": 57,
+          "actual_name": "FaF 1 Z2 - Grundtur 80",
+          "actual_mins": 78,
+          "actual_distance_m": 47674.24,
+          "intervals_compliance": 95.0
         },
         {
           "day": "Lør",
@@ -3089,17 +3110,17 @@
       "week": 17,
       "iso": 53,
       "monday": "2026-12-28",
-      "done": 0,
+      "done": 1,
       "total": 4,
       "label": "Uge 53"
     }
   ],
   "train_mins": {
+    "bike": 155.0,
     "walk": 157.0,
     "strength": 47.0,
-    "bike": 77.0,
     "planned": 497.0,
-    "actual_total": 281.0
+    "actual_total": 359.0
   },
   "fatHistory": [
     {
@@ -3455,13 +3476,32 @@
       "v": 22.7,
       "real": true
     },
-    null
+    {
+      "date": "2026-12-31",
+      "v": 23.4,
+      "real": true
+    }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 116 af 357 · Torsdag · Uge 53</strong></p><p class=\"coach-sec coach-big\">Uge 53, BASE-blok uge 1/3: let dag i dag, hviledag nytårsdag, afrejse til Mallorca lørdag — Z2-volumen bygges næste uge.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Tærskel-passet tirsdag leverede 86 TSS mod planlagte 58 — godt arbejde. Styrke mandag og onsdag er i hus, svømmen onsdag er misset. CTL på 37,3 er 0,7 under målet på 38,0 — inden for marginen med Mallorca-ugen forude.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit er 75,2 kg mod forventet 73,7 kg — 1,7 kg bagud på cut-planen. Fedtprocenten er steget 0,6 procentpoint de seneste fire uger. Spis protein ved hvert måltid og hold alkoholen som et bevidst valg i aften.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>Kun 2 proteindage ud af 7 registrerede — det er for lidt, særligt under et aktivt cut. Søvnen er god med 8,3 timer i snit.</p>",
-  "coachAssessmentTs": "02:14",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 116 af 357 · Torsdag · Uge 53</strong></p><p class=\"coach-sec coach-big\">Uge 53, BASE-blok uge 1/3: cuttet er bagud, og alkohol er den primære variabel at styre nytårsaften.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Grundturen på 78 minutter er i hus — ren Z2, som planlagt. Ugen har 1 misset pas (svøm 1500m teknisk) og 2 tilbage (styrke lørdag, stor Z2-tur søndag på Mallorca). CTL er 36,9 mod mål på 38,0 — marginalt under, men BASE-uge med aktiv cut: hold kursen, jag ikke stigningen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit på vægten er 1,6 kg over cut-planen (forventet 73,7 kg) — cuttet er bagud. Fedtprocenten på 7-dages snit er steget 0,7 procentpoint den seneste måned: retningen er forkert.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 AF-dag denne uge mod et mål på 6 — og 1 dag med 3+ genstande de seneste 7 dage. Søvn og energi er i orden: 8,6 timers snit og energiniveau 4,0.</p>",
+  "coachAssessmentTs": "08:43",
   "commute_pairing_warnings": [],
-  "warnings": [],
-  "tsb": -15.0,
+  "warnings": [
+    {
+      "type": "cut",
+      "level": "warn",
+      "message": "Cut-tjek: 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "action": null,
+      "source": "rule"
+    },
+    {
+      "type": "alcohol_cluster",
+      "level": "warn",
+      "message": "2 drikkedage i træk 30/12–31/12 — klynger rammer HRV hårdere end spredte dage.",
+      "action": null,
+      "source": "rule"
+    }
+  ],
+  "tsb": -10.8,
   "swimHistory": [
     {
       "week": 1,
@@ -3566,7 +3606,7 @@
       "cumulative": 8500.0
     }
   ],
-  "coachAssessmentLastActId": "i229815398",
+  "coachAssessmentLastActId": "i230272176",
   "weekFocusWeek": 17,
   "coachAssessmentPlanAtGen": "FaF 1 Z2 - Grundtur 80",
   "weightGoal": 69.5,
@@ -3661,7 +3701,7 @@
     75.0,
     75.09,
     75.09,
-    75.22
+    75.11
   ],
   "fatMovingAvg7": [
     null,
@@ -3753,7 +3793,7 @@
     23.0,
     22.97,
     22.86,
-    22.78
+    22.87
   ],
   "ctlPlan": [
     47,
@@ -3820,12 +3860,12 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2026-12-31T05:19:17.425023",
-  "coachAssessmentTsFull": "2026-12-31T01:14:34",
-  "coachAssessmentWeightAtGen": 74.7,
-  "coachAssessmentAfAtGen": 0,
+  "credentialsCheckedTs": "2026-12-31T07:43:28.282743",
+  "coachAssessmentTsFull": "2026-12-31T07:43:28",
+  "coachAssessmentWeightAtGen": 74.5,
+  "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
-  "coachAssessmentFatAtGen": 22.7,
+  "coachAssessmentFatAtGen": 23.4,
   "zones": {
     "runThreshold": "4:16/km",
     "bikeFtpW": 257,
@@ -3924,7 +3964,7 @@
     "14": 336,
     "15": 438,
     "16": 275,
-    "17": 123
+    "17": 180
   },
   "racesUpcoming": [
     {
@@ -4273,6 +4313,15 @@
         "hr": 138,
         "name": "FaF 1 Z2 - Lang Z2 2 t",
         "id": "i228292555"
+      },
+      {
+        "date": "2026-12-31",
+        "v": 1.326,
+        "real": true,
+        "mins": 78,
+        "hr": 138,
+        "name": "FaF 1 Z2 - Grundtur 80",
+        "id": "i230272176"
       }
     ]
   },
@@ -4287,10 +4336,10 @@
       "thin": false
     },
     "bike": {
-      "current": 1.371,
+      "current": 1.36,
       "previous": null,
       "pct": null,
-      "n": 7,
+      "n": 8,
       "n_prev": 2,
       "window": 42,
       "thin": false
@@ -4994,16 +5043,16 @@
     },
     {
       "date": "2026-12-30",
-      "alkohol": null,
-      "protein": null,
-      "energi": null,
+      "alkohol": 1,
+      "protein": 2,
+      "energi": 4,
       "sult": null
     },
     {
       "date": "2026-12-31",
-      "alkohol": null,
-      "protein": null,
-      "energi": null,
+      "alkohol": 2,
+      "protein": 2,
+      "energi": 4,
       "sult": null
     }
   ],
@@ -5021,7 +5070,9 @@
     "2026-12-19": "faa",
     "2026-12-20": "faa",
     "2026-12-24": "mange",
-    "2026-12-25": "faa"
+    "2026-12-25": "faa",
+    "2026-12-30": "faa",
+    "2026-12-31": "mange"
   },
   "planTab": {
     "today": "2026-12-31",
@@ -5551,7 +5602,7 @@
         "mesoWeek": "1/3",
         "ctlTarget": 38,
         "tssTarget": 320,
-        "tssActual": 123,
+        "tssActual": 180,
         "purpose": "Nytår hjemme: Tærskel 3×12 tir, Grundtur 80 tor, styrke 3×. Nytårsdag fre 1/1 er hviledag. Afrejse til Mallorca lør 2/1, første tur søn 3/1.",
         "note": "Nytår.",
         "quota": {
@@ -10464,14 +10515,15 @@
                 "erg": true,
                 "purpose": "Ren zone 2. Skal føles kedeligt. Fundamentet under alt andet — og den enkeltfaktor der bedst forudsiger hvor lidt VO2max falder med alderen.",
                 "zwiftName": "FaF 1 Z2 - Grundtur 80",
-                "done": false,
-                "actualMins": null,
-                "actualTss": null,
+                "done": true,
+                "actualMins": 78,
+                "actualTss": 57,
                 "note": "Z2 grundtur — let dag før weekenden — Må køres ude som ren Z2 i samme varighed hvis vejret tillader",
                 "isKey": false,
                 "optional": false,
                 "start": "07:00",
-                "startFixed": false
+                "startFixed": false,
+                "completion": "done"
               }
             ],
             "restNote": null,
@@ -17765,7 +17817,7 @@
           "week": 17,
           "programId": "tds-2027",
           "start": "2026-12-28",
-          "ctl": 37.3
+          "ctl": 36.9
         }
       ],
       "projection": [
@@ -18573,51 +18625,57 @@
     ]
   },
   "coach": {
-    "generatedAt": "2026-12-31T01:14:34Z",
-    "inputsHash": "02a9cc28991081b2f01a30e493644aaaa4443bc4",
+    "generatedAt": "2026-12-31T07:43:28Z",
+    "inputsHash": "e02364cec4b029a7a0e2e048e57f827e49dec396",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Ryd 80 min i dag til Z2-grundturen på ergometeren — roligt, kedeligt, ingen fristelse til at presse det fordi det er nytårsaften.",
-      "why": "Let dag før weekenden og Mallorca-ugen — Z2-fundamentet er det der tæller, ikke intensiteten."
+      "action": "Hold dig alkoholfri i aften — nytårsaften tæller, og du har allerede 2 drikkedage i træk denne uge.",
+      "why": "3 drikkedage på 7 dage og 2 i træk sætter cuttet under pres og rammer HRV hårdere end spredte dage."
     },
     "training": {
-      "text": "Tærskel-passet tirsdag leverede 86 TSS mod planlagte 58 — godt arbejde. Styrke mandag og onsdag er i hus, svømmen onsdag er misset. CTL på 37,3 er 0,7 under målet på 38,0 — inden for marginen med Mallorca-ugen forude.",
+      "text": "Grundturen på 78 minutter er i hus — ren Z2, som planlagt. Ugen har 1 misset pas (svøm 1500m teknisk) og 2 tilbage (styrke lørdag, stor Z2-tur søndag på Mallorca). CTL er 36,9 mod mål på 38,0 — marginalt under, men BASE-uge med aktiv cut: hold kursen, jag ikke stigningen.",
       "refs": [
-        86.0,
-        58.0,
-        37.3,
-        38.0,
-        0.7
+        78.0,
+        36.9,
+        38.0
       ]
     },
     "body": {
-      "text": "7-dages snit er 75,2 kg mod forventet 73,7 kg — 1,7 kg bagud på cut-planen. Fedtprocenten er steget 0,6 procentpoint de seneste fire uger. Spis protein ved hvert måltid og hold alkoholen som et bevidst valg i aften.",
+      "text": "7-dages snit på vægten er 1,6 kg over cut-planen (forventet 73,7 kg) — cuttet er bagud. Fedtprocenten på 7-dages snit er steget 0,7 procentpoint den seneste måned: retningen er forkert.",
       "refs": [
-        75.2,
+        1.6,
         73.7,
-        1.7,
-        0.6
+        0.7
       ]
     },
     "habits": {
-      "text": "Kun 2 proteindage ud af 7 registrerede — det er for lidt, særligt under et aktivt cut. Søvnen er god med 8,3 timer i snit.",
+      "text": "1 AF-dag denne uge mod et mål på 6 — og 1 dag med 3+ genstande de seneste 7 dage. Søvn og energi er i orden: 8,6 timers snit og energiniveau 4,0.",
       "refs": [
-        2.0,
-        7.0,
-        8.3
+        1.0,
+        6.0,
+        1.0,
+        8.6,
+        4.0
       ]
     },
-    "bigPicture": "Uge 53, BASE-blok uge 1/3: let dag i dag, hviledag nytårsdag, afrejse til Mallorca lørdag — Z2-volumen bygges næste uge.",
+    "bigPicture": "Uge 53, BASE-blok uge 1/3: cuttet er bagud, og alkohol er den primære variabel at styre nytårsaften.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
       {
         "type": "cut",
         "level": "warn",
-        "message": "7-dages snitvægt er 1,7 kg over cut-planen (75,2 kg mod forventet 73,7 kg). Protein ved hvert måltid er det første greb — og hold nytårsaften til ét bevidst valg.",
+        "message": "Cut-tjek: 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
         "action": null,
-        "source": "ai"
+        "source": "rule"
+      },
+      {
+        "type": "alcohol_cluster",
+        "level": "warn",
+        "message": "2 drikkedage i træk 30/12–31/12 — klynger rammer HRV hårdere end spredte dage.",
+        "action": null,
+        "source": "rule"
       }
     ],
     "error": null,
@@ -18777,14 +18835,14 @@
       "targetKg": 72.5,
       "expectedKg": 73.7,
       "corridorKg": 0.5,
-      "avg7": 75.2,
-      "avg7Date": "2026-12-30",
-      "delta": 1.5,
+      "avg7": 75.1,
+      "avg7Date": "2026-12-31",
+      "delta": 1.4,
       "status": "bagud",
       "confirmed": false,
       "note": "over korridoren — bekræftes tidligst mandag 4/1",
       "ratePerWeek": -0.35,
-      "actualRate4w": 0.6,
+      "actualRate4w": 0.58,
       "series": [
         {
           "date": "2026-12-14",
@@ -18827,7 +18885,7 @@
       ]
     },
     "fat": {
-      "avg14": 22.7,
+      "avg14": 22.8,
       "avg14Change28d": 0.6,
       "expected": 22.2,
       "target": 21.5,
@@ -18836,8 +18894,8 @@
       "note": "±0,5 pp er måleusikkerhed"
     },
     "ffm": {
-      "now": 57.9,
-      "change28d": 1.2,
+      "now": 57.8,
+      "change28d": 1.1,
       "target": 56.9,
       "status": "ok",
       "baseline": 57.5,
@@ -18856,18 +18914,18 @@
     },
     "cutCheck": {
       "active": true,
-      "level": null,
-      "text": "På plan — fortsæt",
+      "level": "warn",
+      "text": "3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "signals": {
         "rate": {
           "level": null,
-          "value": 0.33,
-          "text": "0,33 kg/uge (2 uger)"
+          "value": 0.28,
+          "text": "0,28 kg/uge (2 uger)"
         },
         "ffm": {
           "level": null,
-          "value": 1.2,
-          "text": "+1,2 kg på 4 uger"
+          "value": 1.1,
+          "text": "+1,1 kg på 4 uger"
         },
         "strength": {
           "level": null,
@@ -18887,16 +18945,16 @@
         },
         "plateau": {
           "level": null,
-          "value": 2.5,
-          "text": "+2,5 kg over 3 uger"
+          "value": 2.3,
+          "text": "+2,3 kg over 3 uger"
         },
         "alcohol": {
-          "level": null,
+          "level": "warn",
           "value": {
-            "days7": 1,
-            "run": 1
+            "days7": 3,
+            "run": 2
           },
-          "text": "1 drikkedag på 7 dage"
+          "text": "3 drikkedage på 7 dage · 2 i træk"
         }
       }
     }
@@ -19213,29 +19271,29 @@
     }
   },
   "weekTss": {
-    "actual": 123,
+    "actual": 180,
     "planned": 322
   },
   "martinMail": {
     "week": 17,
     "isoWeek": 53,
     "lines": [
-      "Uge 53: TSS 123 af 322 (38 %) · CTL 37,3 (mål 38) · TSB −15,0",
-      "Vægt 7d 75,2 kg · fedt 14d 22,7 % · bagud 1,5 kg mod glidepath (73,7)",
+      "Uge 53: TSS 180 af 322 (56 %) · CTL 36,9 (mål 38) · TSB −10,8",
+      "Vægt 7d 75,1 kg · fedt 14d 22,8 % · bagud 1,4 kg mod glidepath (73,7)",
       "HRV 7d 42 (28d 40) · hvilepuls 45 · søvn 7d 8,6 t",
-      "AF 2/7 · protein 3/3 3/7 · aftensult —/7",
+      "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
       "Styrke 4/2 · check-in —",
-      "Cut-tjek: ok — På plan — fortsæt",
+      "Cut-tjek: warn — 3 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (1, BASE): TSS-mål 495 · hårde/lange dage: man 4/1 Cykel Z2 180 min Mallorca 180 min, tir 5/1 Cykel Z2 120 min Mallorca 120 min, ons 6/1 Cykel Z2 150 min Mallorca 150 min, tor 7/1 Cykel Z2 90 min Mallorca 90 min",
       "Planændringer siden sidst: 1 — se martin_signals.md"
     ],
-    "generatedAt": "2026-12-31T05:19:17Z"
+    "generatedAt": "2026-12-31T07:43:09Z"
   },
   "proposals": [],
   "ftp": {
     "ftpW": 257,
     "wkg": 3.42,
-    "weightAvg7": 75.2,
+    "weightAvg7": 75.1,
     "phase": "Preparation",
     "phaseTarget": 258,
     "phaseWkgTarget": 3.6,
@@ -19342,8 +19400,8 @@
   },
   "fitnessLive": {
     "date": "2026-12-31",
-    "ctl": 37.3,
-    "atl": 52.3
+    "ctl": 36.9,
+    "atl": 47.7
   },
   "vo2": {
     "weeks": [
@@ -19547,5 +19605,23 @@
       }
     ],
     "kolonne": ">4t"
+  },
+  "aerobicFlag": {
+    "date": "2026-12-31",
+    "discipline": "bike",
+    "name": "FaF 1 Z2 - Grundtur 80",
+    "id": "i230272176",
+    "ef": 1.326,
+    "baseline": 1.371,
+    "pct": -3.3,
+    "n_baseline": 7,
+    "level": "ok",
+    "flagged": false,
+    "avg_hr": 138,
+    "start_hour": 7,
+    "temp_c": null,
+    "afternoon": false,
+    "warm": false,
+    "time_of_day_comparable": true
   }
 }
