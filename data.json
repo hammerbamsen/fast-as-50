@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2027-01-01 14:42",
+    "updated": "2027-01-01 20:30",
     "week": 17,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -64,7 +64,7 @@
       "color": "#7A6A58"
     },
     "rhr": {
-      "value": "49",
+      "value": "45",
       "unit": "slag",
       "sub": "Hvilepuls · snit 7d",
       "color": "#7A6A58"
@@ -117,8 +117,8 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Fredag — tre dage tilbage af uge 53. {HL} Fokus: 181 af 322 TSS er i hus — 2 sessioner tilbage, heriblandt Styrke A · Functional 4 · 2 runder, Cykel Z2 180 min Mallorca. Svøm 1500m let teknisk er misset — vinduet er lukket. Vægt på 74,8 kg — protein ved hvert måltid, alkohol som bevidst valg, søvn 7-8 t. Vægt/fedt vurderes på 7d-snit mod planen, ikke på én vejning. 1 AF-dage i 5 afsluttede dage — 5 mangler i 2 dage tilbage. Hård uge — men det er sådan formen bygges. Hold ved.  \"AF-dage er ikke et offer — de er en investering i morgendagens energi.\"",
-  "coachHighlight": "Søvn på 8,6 timer er solid",
+  "coachSpeech": "Uge 53, BASE-blok 1/3: hviledag i dag, afrejse til Mallorca i morgen — fokus er alkohol-AF og at lukke cuttet. {HL} Nytårsdag er hviledag ifølge planen. Du gennemførte en gåtur på 69 min i dag. Ugens TSS er 181 af 322 planlagte — de resterende point kommer lørdag (styrke) og søndag (Mallorca-tur).",
+  "coachHighlight": "Hviledag i dag — ingen planlagt træning. Spis protein ved hvert måltid og hold alkoholen væk resten af ugen.",
   "weekFocus": "AF resten af ugen og protein ved hvert måltid",
   "today": [
     {
@@ -3494,19 +3494,23 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 117 af 357 · Fredag · Uge 53</strong></p><p class=\"coach-sec coach-big\">bigPicture er en string, ikke et objekt</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Nytårsdag er planlagt hviledag — gangen i dag er en ekstra og tæller som bevægelse, ikke træning. Ugens TSS er 181 af 322, men kvoten på 1 hårdt pas er brugt. CTL ligger på 36,0 mod mål på 38,0, men BASE-blokken bygges videre fra Mallorca i weekenden.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snittet er steget 2,2 kg den seneste måned og ligger 1,5 kg over plan — fedttabet er bagud. Alkohol de seneste dage bremser: AF resten af ugen er det første skridt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med 3+ genstande de seneste 7 dage og 2 drikkedage i træk — det rammer HRV direkte. Protein er registreret 5 af 7 dage, søvn på 8,6 timer i snit — begge er solide.</p>",
-  "coachAssessmentTs": "13:16",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 117 af 357 · Fredag · Uge 53</strong></p><p class=\"coach-sec coach-big\">Uge 53, BASE-blok 1/3: hviledag i dag, afrejse til Mallorca i morgen — fokus er alkohol-AF og at lukke cuttet.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Nytårsdag er hviledag ifølge planen. Du gennemførte en gåtur på 69 min i dag. Ugens TSS er 181 af 322 planlagte — de resterende point kommer lørdag (styrke) og søndag (Mallorca-tur). Svømning onsdag er det eneste missede pas i ugen. CTL er 36,0 mod mål på 38,0, men BASE-blokken er kun i uge 1 af 3 — ingen hastværk.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snittet er 1,5 kg over plan — cuttet er bagud. Fedtprocenten er steget 0,6 procentpoint den seneste måned, og vægten er steget 2,2 kg. Begge retninger er bekræftede: spis protein ved hvert måltid og undgå alkohol resten af ugen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med 3+ genstande denne uge — det rammer HRV og muskelproteinsyntese. Protein er registreret 5 af 7 dage, søvn ligger på 8,6 timer i snit — det er godt.</p>",
+  "coachAssessmentTs": "20:30",
   "commute_pairing_warnings": [],
   "warnings": [
     {
       "type": "cut",
       "level": "warn",
-      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere"
+      "message": "Cut-tjek: 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
+      "action": null,
+      "source": "rule"
     },
     {
       "type": "alcohol_cluster",
       "level": "warn",
-      "message": "2 drikkedage i træk 30/12–31/12 — klynger rammer HRV hårdere end spredte dage."
+      "message": "2 drikkedage i træk 30/12–31/12 — klynger rammer HRV hårdere end spredte dage.",
+      "action": null,
+      "source": "rule"
     }
   ],
   "tsb": -5.5,
@@ -3868,8 +3872,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2027-01-01T13:42:30.554279",
-  "coachAssessmentTsFull": "2027-01-01T12:17:06",
+  "credentialsCheckedTs": "2027-01-01T19:31:04.602948",
+  "coachAssessmentTsFull": "2027-01-01T19:31:04",
   "coachAssessmentWeightAtGen": 74.8,
   "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
@@ -4792,7 +4796,7 @@
     },
     {
       "date": "2027-01-01",
-      "v": 77,
+      "v": 49,
       "real": true
     }
   ],
@@ -18638,41 +18642,41 @@
     ]
   },
   "coach": {
-    "generatedAt": "2027-01-01T12:17:06Z",
-    "inputsHash": "36577c46eb46f708c8bd3c6a95ad1834ef16a865",
+    "generatedAt": "2027-01-01T19:31:04Z",
+    "inputsHash": "aff11aad004bf562b75f685201442be3ff2ff2bc",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Hold AF i dag og i weekenden — det er nytårsdag og planlagt hviledag, og kuttet er allerede 1,5 kg bagud.",
-      "why": "2 drikkedage i træk lige op til nytår koster HRV og bremser fedttabet. AF nu er det eneste der hjælper."
+      "action": "Hviledag i dag — ingen planlagt træning. Spis protein ved hvert måltid og hold alkoholen væk resten af ugen.",
+      "why": "Cuttet er 1,5 kg bagud, og du har haft 2 drikkedage i træk — AF nu er den hurtigste vej tilbage på sporet."
     },
     "training": {
-      "text": "Nytårsdag er planlagt hviledag — gangen i dag er en ekstra og tæller som bevægelse, ikke træning. Ugens TSS er 181 af 322, men kvoten på 1 hårdt pas er brugt. CTL ligger på 36,0 mod mål på 38,0, men BASE-blokken bygges videre fra Mallorca i weekenden.",
+      "text": "Nytårsdag er hviledag ifølge planen. Du gennemførte en gåtur på 69 min i dag. Ugens TSS er 181 af 322 planlagte — de resterende point kommer lørdag (styrke) og søndag (Mallorca-tur). Svømning onsdag er det eneste missede pas i ugen. CTL er 36,0 mod mål på 38,0, men BASE-blokken er kun i uge 1 af 3 — ingen hastværk.",
       "refs": [
+        69.0,
         181.0,
         322.0,
         36.0,
-        38.0,
-        1.0
+        38.0
       ]
     },
     "body": {
-      "text": "7-dages snittet er steget 2,2 kg den seneste måned og ligger 1,5 kg over plan — fedttabet er bagud. Alkohol de seneste dage bremser: AF resten af ugen er det første skridt.",
+      "text": "7-dages snittet er 1,5 kg over plan — cuttet er bagud. Fedtprocenten er steget 0,6 procentpoint den seneste måned, og vægten er steget 2,2 kg. Begge retninger er bekræftede: spis protein ved hvert måltid og undgå alkohol resten af ugen.",
       "refs": [
-        2.2,
-        1.5
+        1.5,
+        0.6,
+        2.2
       ]
     },
     "habits": {
-      "text": "1 dag med 3+ genstande de seneste 7 dage og 2 drikkedage i træk — det rammer HRV direkte. Protein er registreret 5 af 7 dage, søvn på 8,6 timer i snit — begge er solide.",
+      "text": "1 dag med 3+ genstande denne uge — det rammer HRV og muskelproteinsyntese. Protein er registreret 5 af 7 dage, søvn ligger på 8,6 timer i snit — det er godt.",
       "refs": [
         1.0,
-        2.0,
         5.0,
         8.6
       ]
     },
-    "bigPicture": "bigPicture er en string, ikke et objekt",
+    "bigPicture": "Uge 53, BASE-blok 1/3: hviledag i dag, afrejse til Mallorca i morgen — fokus er alkohol-AF og at lukke cuttet.",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
@@ -18942,10 +18946,10 @@
         "recovery": {
           "level": null,
           "value": {
-            "rhr": 0.9,
+            "rhr": -1.1,
             "hrvPct": 9.9
           },
-          "text": "hvilepuls +1 · HRV +10 % (14 dage)"
+          "text": "hvilepuls −1 · HRV +10 % (14 dage)"
         },
         "plateau": {
           "level": null,
@@ -19284,14 +19288,14 @@
     "lines": [
       "Uge 53: TSS 181 af 322 (56 %) · CTL 36,0 (mål 38) · TSB −5,5",
       "Vægt 7d 75,0 kg · fedt 14d 22,8 % · bagud 1,4 kg mod glidepath (73,7)",
-      "HRV 7d 43 (28d 40) · hvilepuls 49 · søvn 7d 8,6 t",
+      "HRV 7d 43 (28d 40) · hvilepuls 45 · søvn 7d 8,6 t",
       "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
       "Styrke 3/2 · check-in —",
       "Cut-tjek: warn — 2 drikkedage på 7 dage · 2 i træk under cuttet — AF resten af ugen før du skærer mere",
       "Næste uge (1, BASE): TSS-mål 495 · hårde/lange dage: man 4/1 Cykel Z2 180 min Mallorca 180 min, tir 5/1 Cykel Z2 120 min Mallorca 120 min, ons 6/1 Cykel Z2 150 min Mallorca 150 min, tor 7/1 Cykel Z2 90 min Mallorca 90 min",
       "Planændringer siden sidst: 1 — se martin_signals.md"
     ],
-    "generatedAt": "2027-01-01T13:42:30Z"
+    "generatedAt": "2027-01-01T19:30:44Z"
   },
   "proposals": [],
   "ftp": {
