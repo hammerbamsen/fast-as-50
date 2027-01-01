@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2027-01-01 12:40",
+    "updated": "2027-01-01 13:16",
     "week": 17,
     "totalWeeks": 51,
     "blockType": "BASE",
@@ -40,7 +40,7 @@
       "color": "#E67E22"
     },
     "tsb": {
-      "value": "-5,4",
+      "value": "-5,5",
       "unit": "",
       "sub": "Form · CTL−ATL, frisk >0",
       "color": "#27AE60"
@@ -70,9 +70,9 @@
       "color": "#7A6A58"
     },
     "tssComp": {
-      "value": "180",
+      "value": "181",
       "unit": "TSS",
-      "sub": "180 af 322 planlagt TSS",
+      "sub": "181 af 322 planlagt TSS",
       "color": "#C0392B"
     },
     "bikeKm": {
@@ -117,17 +117,17 @@
     "target": 6,
     "streak": 0
   },
-  "coachSpeech": "Uge 53, BASE meso 1/3 — i dag er hviledag ifølge planen; Mallorca-lejr starter i morgen. {HL} I dag er hviledag per program. Ugen: 4 pas gennemført, 1 svøm misset (onsdag). TSS er 180 af planlagte 322 — men lørdag og søndag (styrke + 180 min cykel på Mallorca) mangler endnu.",
-  "coachHighlight": "Hold AF i dag og i weekenden — ingen alkohol før afrejse til Mallorca i morgen.",
+  "coachSpeech": "bigPicture er en string, ikke et objekt {HL} Nytårsdag er planlagt hviledag — gangen i dag er en ekstra og tæller som bevægelse, ikke træning. Ugens TSS er 181 af 322, men kvoten på 1 hårdt pas er brugt.",
+  "coachHighlight": "Hold AF i dag og i weekenden — det er nytårsdag og planlagt hviledag, og kuttet er allerede 1,5 kg bagud.",
   "weekFocus": "AF resten af ugen og protein ved hvert måltid",
   "today": [
     {
-      "discipline": "rest",
-      "title": "Hviledag",
+      "discipline": "walk",
+      "title": "Gentofte Gang",
       "duration": "",
       "zone": "–",
-      "desc": "Ingen planlagt træning i dag.",
-      "completed": false
+      "desc": "",
+      "completed": true
     }
   ],
   "week_sessions": [
@@ -232,6 +232,17 @@
       "actual_mins": 78,
       "actual_distance_m": 47674.24,
       "intervals_compliance": 95.0
+    },
+    {
+      "day": "Fre",
+      "disc": "walk",
+      "label": "Gentofte Gang",
+      "done": true,
+      "extra": true,
+      "actual_tss": 1,
+      "actual_mins": 69,
+      "actual_distance_m": 5698.81,
+      "today": true
     },
     {
       "day": "Lør",
@@ -1975,7 +1986,7 @@
     },
     {
       "date": "2027-01-01",
-      "v": -5.4,
+      "v": -5.5,
       "real": true
     }
   ],
@@ -2477,6 +2488,17 @@
           "actual_mins": 78,
           "actual_distance_m": 47674.24,
           "intervals_compliance": 95.0
+        },
+        {
+          "day": "Fre",
+          "disc": "walk",
+          "label": "Gentofte Gang",
+          "done": true,
+          "extra": true,
+          "actual_tss": 1,
+          "actual_mins": 69,
+          "actual_distance_m": 5698.81,
+          "today": true
         },
         {
           "day": "Lør",
@@ -3106,11 +3128,11 @@
     }
   ],
   "train_mins": {
+    "walk": 226.0,
     "bike": 155.0,
-    "walk": 157.0,
     "strength": 47.0,
     "planned": 497.0,
-    "actual_total": 359.0
+    "actual_total": 428.0
   },
   "fatHistory": [
     {
@@ -3472,8 +3494,8 @@
       "real": true
     }
   ],
-  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 117 af 357 · Fredag · Uge 53</strong></p><p class=\"coach-sec coach-big\">Uge 53, BASE meso 1/3 — i dag er hviledag ifølge planen; Mallorca-lejr starter i morgen.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>I dag er hviledag per program. Ugen: 4 pas gennemført, 1 svøm misset (onsdag). TSS er 180 af planlagte 322 — men lørdag og søndag (styrke + 180 min cykel på Mallorca) mangler endnu. CTL ligger på 36,0 mod et mål på 38,0; ramprate er -0,5, intet der kræver handling nu.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snit på 75,0 kg er 1,5 kg over planlagt 73,7 kg — cuttet er bagud. Fedtprocent på 7-dages snit er 22,7, steget 0,6 procentpoint den seneste måned: retningen er op, ikke ned.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med 3+ genstande den seneste uge — det rammer HRV og muskelproteinsyntese. Protein er registreret 5 af 7 dage; søvn ligger på 8,6 timer i snit, energi på 4,0 — ingen alarm der.</p>",
-  "coachAssessmentTs": "12:40",
+  "coachAssessmentHtml": "<p class=\"coach-head\"><strong>Dag 117 af 357 · Fredag · Uge 53</strong></p><p class=\"coach-sec coach-big\">bigPicture er en string, ikke et objekt</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Træning &amp; load</span>Nytårsdag er planlagt hviledag — gangen i dag er en ekstra og tæller som bevægelse, ikke træning. Ugens TSS er 181 af 322, men kvoten på 1 hårdt pas er brugt. CTL ligger på 36,0 mod mål på 38,0, men BASE-blokken bygges videre fra Mallorca i weekenden.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Krop &amp; kost</span>7-dages snittet er steget 2,2 kg den seneste måned og ligger 1,5 kg over plan — fedttabet er bagud. Alkohol de seneste dage bremser: AF resten af ugen er det første skridt.</p><p class=\"coach-sec\"><span class=\"coach-sec-h\">Vaner</span>1 dag med 3+ genstande de seneste 7 dage og 2 drikkedage i træk — det rammer HRV direkte. Protein er registreret 5 af 7 dage, søvn på 8,6 timer i snit — begge er solide.</p>",
+  "coachAssessmentTs": "13:16",
   "commute_pairing_warnings": [],
   "warnings": [
     {
@@ -3491,7 +3513,7 @@
       "source": "rule"
     }
   ],
-  "tsb": -5.4,
+  "tsb": -5.5,
   "swimHistory": [
     {
       "week": 1,
@@ -3596,9 +3618,9 @@
       "cumulative": 8500.0
     }
   ],
-  "coachAssessmentLastActId": "i230272176",
+  "coachAssessmentLastActId": "i230807824",
   "weekFocusWeek": 17,
-  "coachAssessmentPlanAtGen": "",
+  "coachAssessmentPlanAtGen": "Gentofte Gang",
   "weightGoal": 69.5,
   "bodyFatGoal": 19,
   "weightMovingAvg7": [
@@ -3850,8 +3872,8 @@
       "note": "Nøgle virker"
     }
   },
-  "credentialsCheckedTs": "2027-01-01T11:40:56.239368",
-  "coachAssessmentTsFull": "2027-01-01T11:40:56",
+  "credentialsCheckedTs": "2027-01-01T12:17:06.371966",
+  "coachAssessmentTsFull": "2027-01-01T12:17:06",
   "coachAssessmentWeightAtGen": 74.8,
   "coachAssessmentAfAtGen": 1,
   "event_structure_warnings": [],
@@ -3954,7 +3976,7 @@
     "14": 336,
     "15": 438,
     "16": 275,
-    "17": 180
+    "17": 181
   },
   "racesUpcoming": [
     {
@@ -5582,7 +5604,7 @@
         "mesoWeek": "1/3",
         "ctlTarget": 38,
         "tssTarget": 320,
-        "tssActual": 180,
+        "tssActual": 181,
         "purpose": "Nytår hjemme: Tærskel 3×12 tir, Grundtur 80 tor, styrke 3×. Nytårsdag fre 1/1 er hviledag. Afrejse til Mallorca lør 2/1, første tur søn 3/1.",
         "note": "Nytår.",
         "quota": {
@@ -10513,7 +10535,26 @@
           {
             "date": "2027-01-01",
             "weekday": "Fre",
-            "entries": [],
+            "entries": [
+              {
+                "id": null,
+                "name": "Gentofte Gang",
+                "type": null,
+                "disc": "walk",
+                "mins": 69,
+                "libraryId": null,
+                "load": "let",
+                "erg": null,
+                "purpose": null,
+                "zwiftName": null,
+                "done": true,
+                "actualMins": 69,
+                "actualTss": 1,
+                "note": null,
+                "isKey": false,
+                "extra": true
+              }
+            ],
             "restNote": "Nytårsdag — fri. Hviledag indsat 17/12 efter QA af KU51–KU3.",
             "restId": "e42ad0bb",
             "isToday": true
@@ -18601,44 +18642,41 @@
     ]
   },
   "coach": {
-    "generatedAt": "2027-01-01T11:40:56Z",
-    "inputsHash": "11f8192649786c80e531843774782e94509c601b",
+    "generatedAt": "2027-01-01T12:17:06Z",
+    "inputsHash": "36577c46eb46f708c8bd3c6a95ad1834ef16a865",
     "model": "claude-sonnet-4-6",
     "mode": "daily",
     "oneThing": {
-      "action": "Hold AF i dag og i weekenden — ingen alkohol før afrejse til Mallorca i morgen.",
-      "why": "Du har haft 2 drikkedage i træk (30/12–31/12), og cuttet er 1,5 kg bagud — alkohol bremser fedttabet og HRV-restitutionen."
+      "action": "Hold AF i dag og i weekenden — det er nytårsdag og planlagt hviledag, og kuttet er allerede 1,5 kg bagud.",
+      "why": "2 drikkedage i træk lige op til nytår koster HRV og bremser fedttabet. AF nu er det eneste der hjælper."
     },
     "training": {
-      "text": "I dag er hviledag per program. Ugen: 4 pas gennemført, 1 svøm misset (onsdag). TSS er 180 af planlagte 322 — men lørdag og søndag (styrke + 180 min cykel på Mallorca) mangler endnu. CTL ligger på 36,0 mod et mål på 38,0; ramprate er -0,5, intet der kræver handling nu.",
+      "text": "Nytårsdag er planlagt hviledag — gangen i dag er en ekstra og tæller som bevægelse, ikke træning. Ugens TSS er 181 af 322, men kvoten på 1 hårdt pas er brugt. CTL ligger på 36,0 mod mål på 38,0, men BASE-blokken bygges videre fra Mallorca i weekenden.",
       "refs": [
-        180.0,
+        181.0,
         322.0,
         36.0,
         38.0,
-        -0.5
+        1.0
       ]
     },
     "body": {
-      "text": "7-dages snit på 75,0 kg er 1,5 kg over planlagt 73,7 kg — cuttet er bagud. Fedtprocent på 7-dages snit er 22,7, steget 0,6 procentpoint den seneste måned: retningen er op, ikke ned.",
+      "text": "7-dages snittet er steget 2,2 kg den seneste måned og ligger 1,5 kg over plan — fedttabet er bagud. Alkohol de seneste dage bremser: AF resten af ugen er det første skridt.",
       "refs": [
-        75.0,
-        73.7,
-        1.5,
-        22.7,
-        0.6
+        2.2,
+        1.5
       ]
     },
     "habits": {
-      "text": "1 dag med 3+ genstande den seneste uge — det rammer HRV og muskelproteinsyntese. Protein er registreret 5 af 7 dage; søvn ligger på 8,6 timer i snit, energi på 4,0 — ingen alarm der.",
+      "text": "1 dag med 3+ genstande de seneste 7 dage og 2 drikkedage i træk — det rammer HRV direkte. Protein er registreret 5 af 7 dage, søvn på 8,6 timer i snit — begge er solide.",
       "refs": [
         1.0,
+        2.0,
         5.0,
-        8.6,
-        4.0
+        8.6
       ]
     },
-    "bigPicture": "Uge 53, BASE meso 1/3 — i dag er hviledag ifølge planen; Mallorca-lejr starter i morgen.",
+    "bigPicture": "bigPicture er en string, ikke et objekt",
     "weekFocus": null,
     "weekFocusFor": null,
     "warnings": [
@@ -19241,14 +19279,14 @@
     }
   },
   "weekTss": {
-    "actual": 180,
+    "actual": 181,
     "planned": 322
   },
   "martinMail": {
     "week": 17,
     "isoWeek": 53,
     "lines": [
-      "Uge 53: TSS 180 af 322 (56 %) · CTL 36,0 (mål 38) · TSB −5,4",
+      "Uge 53: TSS 181 af 322 (56 %) · CTL 36,0 (mål 38) · TSB −5,5",
       "Vægt 7d 75,0 kg · fedt 14d 22,8 % · bagud 1,4 kg mod glidepath (73,7)",
       "HRV 7d 43 (28d 40) · hvilepuls 49 · søvn 7d 8,6 t",
       "AF 3/7 · protein 3/3 5/7 · aftensult —/7",
@@ -19257,7 +19295,7 @@
       "Næste uge (1, BASE): TSS-mål 495 · hårde/lange dage: man 4/1 Cykel Z2 180 min Mallorca 180 min, tir 5/1 Cykel Z2 120 min Mallorca 120 min, ons 6/1 Cykel Z2 150 min Mallorca 150 min, tor 7/1 Cykel Z2 90 min Mallorca 90 min",
       "Planændringer siden sidst: 1 — se martin_signals.md"
     ],
-    "generatedAt": "2027-01-01T11:40:37Z"
+    "generatedAt": "2027-01-01T12:16:49Z"
   },
   "proposals": [],
   "ftp": {
@@ -19371,7 +19409,7 @@
   "fitnessLive": {
     "date": "2027-01-01",
     "ctl": 36.0,
-    "atl": 41.4
+    "atl": 41.5
   },
   "vo2": {
     "weeks": [
