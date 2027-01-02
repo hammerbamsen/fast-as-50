@@ -16,10 +16,18 @@ ca. 28 (var 40), Z2-loeb 5 pas -> median 62 (var 55). Ride 0,45 bekraeftet.
 AlpineSki 0,12 er et skoen UDEN maalinger. BackcountrySki hoejet 0,18 -> 0,20
 17/12-2026 (Kennets valg): midten af hans egne bjergvandringer, der ligger
 paa 18-23 TSS/time. Off-piste med stigninger er samme slags arbejde.
+
+Rekalibreret 2/1-2027 mod 90 dage (130 pas): Walk 0,12 -> 0,08 (42 pas, median
+7,9 TSS/time, spredning 4,3-13,8 — samme slags gaatur hver gang). VirtualRide
+0,449 paa 20 pas, styrke 0,288 paa 29 pas, loeb 0,586 paa 5, vandring 0,160 paa
+13, svoem 0,174 paa 3: alle inden for 15 %, uaendrede. Ride maalte 0,206 paa 16
+pas (-54 %) og er BEVIDST ikke rettet: de 16 er bytransport og ferieture uden
+effektmaaler, mens planens Ride-pas er struktureret lejretraening (Sa Calobra,
+Stelvio-watt). Se CHANGES-2027-01-02-loadfaktorer.md.
 """
 
 _LOAD_IF2 = {"Ride": 0.45, "VirtualRide": 0.45, "Run": 0.62, "Swim": 0.20,
-             "OpenWaterSwim": 0.20, "WeightTraining": 0.28, "Hike": 0.18, "Walk": 0.12,
+             "OpenWaterSwim": 0.20, "WeightTraining": 0.28, "Hike": 0.18, "Walk": 0.08,
              "AlpineSki": 0.12, "BackcountrySki": 0.20, "NordicSki": 0.30}
 
 

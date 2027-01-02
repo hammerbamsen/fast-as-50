@@ -41,11 +41,12 @@ def test_payload_har_external_id_og_workout_doc():
 # skrev gamle tal tilbage oven i en re-synk. Disse to tests er vaernet.
 
 def test_load_if2_vaerdier_er_laaste():
-    """Kalibreret 17/12-2026 mod faktisk Intervals-load. Aendres et tal her,
+    """Kalibreret 17/12-2026, rekalibreret 2/1-2027 mod faktisk Intervals-load.
+    Aendres et tal her,
     skal det vaere et bevidst valg med en ny kalibrering bag — ikke et uheld."""
     assert ie._LOAD_IF2 == {
         "Ride": 0.45, "VirtualRide": 0.45, "Run": 0.62, "Swim": 0.20,
-        "OpenWaterSwim": 0.20, "WeightTraining": 0.28, "Hike": 0.18, "Walk": 0.12,
+        "OpenWaterSwim": 0.20, "WeightTraining": 0.28, "Hike": 0.18, "Walk": 0.08,
         "AlpineSki": 0.12, "BackcountrySki": 0.20, "NordicSki": 0.30,
     }
 
